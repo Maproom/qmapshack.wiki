@@ -23,7 +23,7 @@ This installation guide is based on a fresh new installation of Ubuntu 18.04. It
 ## Initial build Routino and QMapShack
 
 ### Create installation folder
-Create a installation folder for all QMS data (ex. ~/GPS) 
+Create an installation folder for all QMS data (ex. ~/GPS) 
 ```
 mkdir ~/GPS
 cd ~/GPS
@@ -33,10 +33,12 @@ cd ~/GPS
 ### Installation of needed build packages
 
 ```
-sudo apt-get install cmake build-essential subversion git qt5-default qttools5-dev libqt5webkit5-dev qtscript5-dev qttools5-dev-tools libgdal-dev libproj-dev libghc-bzlib-dev libgraphics-magick-perl libquazip5-dev libqt5sql5-mysql gdal-bin qtwebengine5-dev
+sudo apt-get install cmake build-essential subversion git \
+qt5-default qttools5-dev libqt5webkit5-dev qtscript5-dev \
+qttools5-dev-tools libgdal-dev libproj-dev libghc-bzlib-dev \
+libgraphics-magick-perl libquazip5-dev libqt5sql5-mysql \
+gdal-bin qtwebengine5-dev default-libmysqlclient-dev
 ```
-
-
 
 
 **Remarks:**
@@ -116,7 +118,7 @@ qmapshack
 
 
 ## Setup development environment
-To code at your own you can easily build a development environment by using "QtCreator" for coding. 
+To code on your own, you can easily build a development environment by using "QtCreator" for coding. 
 ```
 sudo apt-get install qtcreator 
 ```
