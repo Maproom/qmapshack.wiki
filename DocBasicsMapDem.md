@@ -126,6 +126,10 @@ If your WMTS provider needs some custom HTTP headers you can specify them in the
 </Capabilities>
 ```
 
+For more information compare also the page ["Frequently Asked Questions - Maps"][DocFaqMaps].
+
+[DocFaqMaps]: DocFaqMaps  "Frequently Asked Questions - Maps"
+
 ## TMS Maps
 
 To access TMS servers you have to define a few properties via XML file.  This is an example for definition file with two layers.

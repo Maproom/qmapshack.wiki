@@ -177,6 +177,7 @@ ___Do not edit - automatically created from DocMain!___
         * [Is it possible to use several VRT files?](DocFaqMaps#user-content-is-it-possible-to-use-several-vrt-files)
         * [When to use GDALWarp to get VRT file?](DocFaqMaps#user-content-when-to-use-gdalwarp-to-get-vrt-file)
         * [Is it possible to use EPSG codes for the coordinate system setup?](DocFaqMaps#user-content-is-it-possible-to-use-epsg-codes-for-the-coordinate-system-setup)
+        * [What requirements must a WMTS file fulfill?](DocFaqMaps#user-content-what-requirements-must-a-wmts-file-fulfill)
         * [How to use WMTS files without ResourceURL?](DocFaqMaps#user-content-how-to-use-wmts-files-without-resourceurl)
         * [How to build the URL when using WMS via TMS?](DocFaqMaps#user-content-how-to-build-the-url-when-using-wms-via-tms)
         * [What are the differences between the WMTS and the WMS approach in QMS?](DocFaqMaps#user-content-what-are-the-differences-between-the-wmts-and-the-wms-approach-in-qms)

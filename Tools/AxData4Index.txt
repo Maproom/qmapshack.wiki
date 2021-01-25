@@ -1416,6 +1416,10 @@ Toolbar
                 1. EPSG|use for coordinate system setup
                 1. Setup|coordinate system
                 1. Coordinate system|setup with EPSG code
+                
+            * [What requirements must a WMTS file fulfill?](DocFaqMaps#user-content-what-requirements-must-a-wmts-file-fulfill)
+            + WMTS requirements
+                1. WMTS|QMS requirements
             
             * [How to use WMTS files without ResourceURL?](DocFaqMaps#user-content-how-to-use-wmts-files-without-resourceurl)
             + Add URL to WMTS

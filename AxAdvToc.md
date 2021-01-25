@@ -480,6 +480,7 @@ ___Do not edit - automatically created from DocMain!___
         * [Is it possible to use several VRT files?](DocFaqMaps#user-content-is-it-possible-to-use-several-vrt-files)
         * [When to use GDALWarp to get VRT file?](DocFaqMaps#user-content-when-to-use-gdalwarp-to-get-vrt-file)
         * [Is it possible to use EPSG codes for the coordinate system setup?](DocFaqMaps#user-content-is-it-possible-to-use-epsg-codes-for-the-coordinate-system-setup)
+        * [What requirements must a WMTS file fulfill?](DocFaqMaps#user-content-what-requirements-must-a-wmts-file-fulfill)
         * [How to use WMTS files without ResourceURL?](DocFaqMaps#user-content-how-to-use-wmts-files-without-resourceurl)
             * [Add missing resource URL to WMTS file](DocFaqMaps#user-content-add-missing-resource-url-to-wmts-file)
             * [Build TMS file for WMTS file](DocFaqMaps#user-content-build-tms-file-for-wmts-file)

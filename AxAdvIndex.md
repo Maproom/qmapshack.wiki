@@ -1783,6 +1783,9 @@ _The symbol_ " ⊞ " _is used as a separator in the case that several links belo
 **WMTS, map**
 :  [Online Maps](DocBasicsMapDem#user-content-online-maps "Online Maps") ⊞ [WMTS Maps](DocBasicsMapDem#user-content-wmts-maps "WMTS Maps")
 
+**WMTS, QMS requirements**
+:  [WMTS requirements](DocFaqMaps#user-content-what-requirements-must-a-wmts-file-fulfill "WMTS requirements")
+
 **WMTS, recommended map scale**
 :  [Map scale type](AdvMapDetails#user-content-map-scale-type "Map scale type")
 

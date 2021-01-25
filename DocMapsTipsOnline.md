@@ -75,6 +75,10 @@ QMS does support TMS.
 * In some cases the user can select different layers included in the map. To do so, click the small triangle in front of the map name in the map window and select the required layers as shown in the following image:
 
     ![Layer selection](images/DocBasicsMapDem/MapLayerSelect.jpg "Layer selection")
+    
+For more information compare also the page ["Frequently Asked Questions - Maps"][DocFaqMaps].
+
+[DocFaqMaps]: DocFaqMaps  "Frequently Asked Questions - Maps"
 
 ## Overview of map regions mentioned on this page
 

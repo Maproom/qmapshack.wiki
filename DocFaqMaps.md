@@ -19,6 +19,7 @@
     * [Is it possible to use several VRT files?](#is-it-possible-to-use-several-vrt-files)
     * [When to use GDALWarp to get VRT file?](#when-to-use-gdalwarp-to-get-vrt-file)
     * [Is it possible to use EPSG codes for the coordinate system setup?](#is-it-possible-to-use-epsg-codes-for-the-coordinate-system-setup)
+    * [What requirements must a WMTS file fulfill?][user-content-what-requirements-must-a-wmts-file-fulfill)
     * [How to use WMTS files without ResourceURL?](#user-content-how-to-use-wmts-files-without-resourceurl)
         * [Add missing resource URL to WMTS file](#user-content-add-missing-resource-url-to-wmts-file)
         * [Build TMS file for WMTS file](#user-content-build-tms-file-for-wmts-file)
@@ -46,9 +47,9 @@ The possibility to control the POI visibility in QMS map windows depends on the 
         * _Zoom levels for map display_. Select minimum resp. maximum zoom level of map display by clicking the small buttons at the left resp. right of the scale.
           If the zoom level slider is in the green interval, then the map is displayed.
         * _Type of displayed map objects_. Use the checkboxes to switch on or off the display of areas, lines, and points (POI).  
-        * _Details level_. Use levels between -5 and 5 to select the amount of map objects for a given zoom level. 
+        * _Details level_. Use levels between -5 and 5 to select the number of map objects for a given zoom level. 
     * _Using the main menu_. 
-        * The menu entry `View - POI Text` is a toggle. If it is selected, then the name of a POI (if available in the map) is displayed. The font used can be changed
+        * The menu entry `View - POI Text` is a toggle. If it is selected, then the name of a POI (if available on the map) is displayed. The font used can be changed
           with the help of the menu entry `View - Setup Map Font.`
         * The menu entry `View - Map Tooltip` is a toggle. If it is selected, then after moving the mouse pointer to a map object (POI, line, area) in a vector map a small tooltip window pops-up with information about the object (typically, the name of the object is shown).
  
@@ -261,7 +262,7 @@ Here is an overview of some web services (composed by Mitxel in the [QMapShack n
  
 ## What is the difference between `Copy position` and `Copy position (Grid)`?
 
-A right-click in a map window at a certain position opens a context menu which offers (among others) the 2 choices:
+A right-click in a map window at a certain position opens a context menu that offers (among others) the 2 choices:
 
 * `Copy position`
 * `Copy position (grid)`
@@ -273,7 +274,7 @@ In the second case, the position is copied as a pure grid coordinate.
 For long/lat coordinates it is degrees (`49.599924 10.599991` or `-15.065344 -39.915421`). For northing/easting
 coordinates it is meters. (`6307013m, 1415953m`)
 
-_Remark:_ The copied position is the position selected with the mouse pointer in the map window. Its accuracy depends on the zoom level of the map. It is __not__ the position of a POI, waypoint, or trackpoint at the same location!
+_Remark:_ The copied position is the position selected with the mouse pointer on the map window. Its accuracy depends on the zoom level of the map. It is __not__ the position of a POI, waypoint, or trackpoint at the same location!
 
 
 ## Is there a possibility to display small roads/tracks in a vector map without zooming in too much?
@@ -296,7 +297,7 @@ Users reported the following ways to improve the visibility of small roads:
 ## Does QMS support the use of single Garmin-style map tiles?
 
 A map in the Garmin format consists of single map tiles plus a so-called _type file_ that describes how the elements
-in the map should be displayed. The map tiles for a given area are typically packed together with a type file
+on the map should be displayed. The map tiles for a given area are typically packed together with a type file
 into a special container format. A typical name for such a container file is `gmapsupp_xxx.img.
 
 QMS does support maps loaded from gmapsupp container files. It doesn't allow the use of single tiles.
@@ -524,8 +525,40 @@ Examples:
 
         +proj=merc +a=6378137 +b=6378137 +lat_ts=0.0 +lon_0=0.0 +x_0=0.0 +y_0=0 +k=1.0 +units=m +nadgrids=@null +wktext +no_defs  
 
-Parts of the coordinate system (projection, datum ellipsoid) can be described in a similarly if the EPSG code is known.  
+Parts of the coordinate system (projection, datum ellipsoid) can be described similarly if the EPSG code is known.  
 
+## What requirements must a WMTS file fulfill?
+
+The [WMTS specification][WMTSSpec] offers a wide range of possibilities to describe the necessary map information in a WMTS capabilities file. QMS can handle only some of them. It assumes that the following requirements are fulfilled in a WMTS file:
+
+* The filename extension of a WMTS capabilities file must be `wmts`.
+* The WMTS server must support RESTful `Get` operations.
+* A `ResourceURL` entry can be found for each layer in the WMTS capabilities file. QMS can't display a map without such a piece of information. WMTS services with the support of RESTful operations provide this information whereas services that support only KVP operations in most cases don't provide it explicitly.
+* The coordinate reference systems (CRS) of all tile matrix sets in the WMTS capabilities file must be known to the Proj.4 version used in QMS.
+* The CRS of the first tile matrix set linked to a layer must have coordinate axes measured in meters. EPSG:3857 and EPSG:25830 - EPSG:25833 are examples of such coordinate systems (check the proj.4 description of the CRS for `+units=m`). 
+* The tile size of each tile matrix in the first tile matrix set of a layer must be 256 * 256. 
+* WMTS server access should be without user authentication (username/password).
+
+If a WMTS capabilities file doesn't satisfy these requirements, it can't be used directly for map display in QMS. The [next section][WMTSNoURL] describes some ways to use such files anyway. But not each of these ways will be successful!
+
+Many WMTS files satisfy the mentioned requirements and can be used immediately and successfully in QMS. Nevertheless, some of them may cause difficulties or fail. Here are some known reasons:
+
+* The WMTS capabilities file can be broken:
+    * XML structure of the file is incorrect or broken.
+    * Resource URL are missing or broken (wrong URL structure, `http` instead of `https`).
+    * Branches in the `OperationsMetadata` part of the file can be missing.
+* Map data is provided only for an unknown and restricted area.
+* The type of the map data is unclear or can't be visualized on a map.
+* A layer without content covers an underlying layer and makes it invisible.
+* A layer is visible only on a small range of QMS zoom levels.
+* There can be an extremely large number of layers and tiles which require extremely long processing times.
+* Access to the tile server is forbidden.
+* A CRS in some tile matrix set is not known.
+* Some tile matrix in the used tile matrix set has a size different from 256 * 256.
+
+QMS cannot detect each of the difficulties listed. Therefore, in the worst case, it may even happen that a map is displayed in QMS but it is in the wrong position and/or has the wrong size.
+
+The use of a TMS wrapper for a WMTS file as described in the [next section][WMTSNoURL] nevertheless makes the rendering of WMTS map layers possible in many cases.
 
 
 ## How to use WMTS files without ResourceURL?
@@ -539,23 +572,16 @@ The [WMTS standard][WMTSSpec] specifies several exchange mechanisms between clie
 * `RESTful` operations (a resource-oriented architectural style),
 * `KVP` operations (a procedure-oriented architectural style, KVP = Key-Value-Pair).
 
-The WMTS specification allows a wide range of possibilities to describe the necessary map information in a WMTS capabilities file. QMS can handle only some of them.
-It assumes that the following requirements are fulfilled:
-
-* The filename extension of a WMTS capabilities file must be `wmts`.
-* The server supports RESTful `Get` operations.
-* A `ResourceURL` entry can be found for each layer in the WMTS capabilities file. QMS can't display a map without such a piece of information. WMTS services with the support of RESTful operations provide this information whereas services that support only KVP operations in most cases don't provide it explicitly.
-* The coordinate reference systems (CRS) linked in all tile matrix sets in the WMTS capabilities file must be known to the Proj.4 version used in QMS.
-* WMTS server access should be without user authentication (username/password).
-
-If a WMTS capabilities file doesn't satisfy these requirements, it can't be used directly for map display in QMS. However, there are several ways to meet the above requirements and display the map anyway. But not each of these ways will be successful!
-
-* In the case that Restful operations are not supported, a missing `ResourceURL` can be built from other pieces of information in the WMTS file and inserted into the WMTS file. In many cases, QMS can successfully load online maps with such an updated WMTS file. 
+If a WMTS file fulfills some [QMS-specific requirements][WMTSRequ] it can be used immediately. In some other cases, it is still possible to render the maps defined in a WMTS file:
+* In the case that `Restful` operations are not supported, a missing `ResourceURL` can be built from other pieces of information in the WMTS file and inserted into the WMTS file. In many cases, QMS can successfully load online maps with such an updated WMTS file. 
 * A layer can have several linked tile matrix sets. If the CRS of the first one can't be handled by QMS/Proj.4, but another one can, then put the link to this tile matrix set to the first position in the WMTS file.
 * If the server requires user authentication, then insert the authentication data manually into the resource URL in the WMTS file. An example is shown in the section ["How to build the URL when using WMS via TMS"][TMS4WMS1].
 * Instead of modifying the WMTS file, it is possible to build a TMS file with the necessary resource URL and load the online map with the help of this TMS wrapper. This approach is described in this section for layers that support CRS EPSG:3857. The resource URL in a TMS file is bound to one layer and one of the tile matrix sets linked to the layer. Authentication information can be included in the resource URL, too. 
 
-The possibility to use TMS files instead of WMTS ones leads to yet another advantage: A WMTS service can load and display several layers but in a given fixed order only. A user may want to display only a certain part of these layers in an order different from the one used in the WMTS file. With the help of a TMS file, this can be achieved easily.
+The possibility to use TMS files instead of WMTS ones leads to yet other advantages:
+* QMS loads and displays all layers in a WMTS file at once and in a given fixed order. The user can make a selection in QMS but without the possibility to change the order of the layers. A user may want to display only a certain part of these layers in an order different from the one used in the WMTS file. With the help of a TMS file, this can be achieved easily. 
+* When using a WMTS file its content is parsed completely. Using a TMS wrapper avoids this parsing step. Thus, a TMS file may work successfully even if the associated WMTS file fails to work due to failures in the XML structure of the file. 
+* Some of the possible obstacles in WMTS files can be removed by manipulating the XML structure of this file. This step is relatively error-prone and can be avoided by using a TMS file.
 
 Remember when using a WMTS or TMS file that only certain areas and zoom levels might be supported by the server.
 
@@ -670,7 +696,7 @@ Since many servers support the world-wide coordinate reference system EPSG:3857 
 
 Each layer used in a TMS wrapper for a WMTS file has to be linked with one of the tile matrix sets belonging to this layer. This tile matrix set must support the CRS EPSG:3857 and each tile matrix in this set must have a width and a height of 256. If none of the tile matrix sets of a layer supports EPSG:3857 or if the tile size is not 256, then building of a TMS file is not possible.
 
-One of the parameters for a TMS tile is its zoom level described by an integer number. A zoom level in WMTS belongs to a tile matrix in the selected tile matrix set. The identifier of a tile matrix can be a string. If so, a rule for getting the TMS zoom level from the tile matrix identifier must be found and used. Tile numbering of the WMTS service and of the TMS one must be same. Otherwise, a TMS wrapper doesn't work as expected.
+One of the parameters for a TMS tile is its zoom level described by an integer number. A zoom level in WMTS belongs to a tile matrix in the selected tile matrix set. The identifier of a tile matrix can be a string. If so, a rule for getting the TMS zoom level from the tile matrix identifier must be found and used. Tile numbering of the WMTS service and the TMS one must be the same. Otherwise, a TMS wrapper doesn't work as expected.
 
 Thus, the approach described in this section is some guideline for building a TMS wrapper for a WMTS. It is not guaranteed, that for any WMTS service the TMS wrapper works as expected.
 
@@ -1240,11 +1266,13 @@ Map information can be obtained with the following steps (details can be found i
     
     If bounding box data is not found or not found for the CRS under consideration, then use the area you are interested in as a bounding box. Use the coordinates of the considered CRS! Prefer CRS EPSG:4326 where geographic coordinates can be used.
 
-[TMS4WMS]:        DocMapsTipsOnline#user-content-use-wms-server-as-tms-server  "WMS with TMS"
+[TMS4WMS]:        DocMapsTipsOnline#user-content-use-wms-server-as-tms-server   "WMS with TMS"
 [TMS4WMTS]:       DocMapsTipsOnline#user-content-use-wmts-server-as-tms-server  "WMTS with TMS"
-[Debug]:          DocCmdOptions#user-content-commandline-parameters  "Debug log"
-[TMS4WMS1]:       #user-content-how-to-build-the-url-when-using-wms-via-tms "TMS for WMS"
+[Debug]:          DocCmdOptions#user-content-commandline-parameters             "Debug log"
+[TMS4WMS1]:       #user-content-how-to-build-the-url-when-using-wms-via-tms     "TMS for WMS"
 [NoURL]:          #user-content-add-missing-resource-url-to-wmts-file
+[WMTSNoURL]:      #user-content-how-to-use-wmts-files-without-resourceurl       "How to use WMTS files without ResourceURL?"
+[WMTSRequ]:       #user-content-what-requirements-must-a-wmts-file-fulfill      "What requirements must a WMTS file fulfill?"
  
 [BBCapabilities]: https://isk.geobasis-bb.de/mapproxy/dtk50farbe_wmts/service?service=WMTS&request=GetCapabilities "Brandenburg WMTS capabilities"
 [BBserver]:       https://geobasis-bb.de/lgb/de/ "Landesvermessung Brandenburg"
