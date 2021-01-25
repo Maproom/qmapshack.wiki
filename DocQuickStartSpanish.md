@@ -60,7 +60,7 @@ __Mapas:__
 
 * [Mapa alternativaslibres.org](https://alternativaslibres.org/es/downloads.php "Alternativas Libres Garmin").  Busca en la lista la fila España y elige la opción  "Topográfico" en su versión "Archivo para copiar en el GPS". Esto bajara un archivo `.zip`  Para España aproximadamente unos 750 Mb
 
-* [Mapas y ortofoto online (IGN_España y otros)](https://mega.nz/file/wQNTSA7Y#EylkAiopjif0qe0BFD-yL9bcO6tYSSsXM3bhdjjypjQ "ESP_QMS_onlinemaps"). Desde este enlace se descarga el fichero `ESP_QMS_onlinemaps.zip`.
+* [Mapas y ortofoto online (IGN_España y otros)](https://mega.nz/file/JA8GHByZ#RrN-H7Oulg4erUKsu08GXw95y33kNe2nwfeaYS_1Z4s "ESP_QMS_onlinemaps"). Desde este enlace se descarga el fichero `ESP_QMS_onlinemaps.zip`.
 * [Mapas y ortofoto online (mundo)](http://www.mtb-touring.net/qms/onlinekarten-einbinden/ "On-line maps"). En esta pagina, pincha`Download online maps`, y se descarga el fichero `Onlinemaps.zip`.
     
 __Ficheros OSM__ 
