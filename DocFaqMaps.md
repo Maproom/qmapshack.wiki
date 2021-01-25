@@ -19,7 +19,7 @@
     * [Is it possible to use several VRT files?](#is-it-possible-to-use-several-vrt-files)
     * [When to use GDALWarp to get VRT file?](#when-to-use-gdalwarp-to-get-vrt-file)
     * [Is it possible to use EPSG codes for the coordinate system setup?](#is-it-possible-to-use-epsg-codes-for-the-coordinate-system-setup)
-    * [What requirements must a WMTS file fulfill?][user-content-what-requirements-must-a-wmts-file-fulfill)
+    * [What requirements must a WMTS file fulfill?](#user-content-what-requirements-must-a-wmts-file-fulfill)
     * [How to use WMTS files without ResourceURL?](#user-content-how-to-use-wmts-files-without-resourceurl)
         * [Add missing resource URL to WMTS file](#user-content-add-missing-resource-url-to-wmts-file)
         * [Build TMS file for WMTS file](#user-content-build-tms-file-for-wmts-file)
