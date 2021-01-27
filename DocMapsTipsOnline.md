@@ -110,7 +110,7 @@ Some ready made WMTS and TMS files for different regions and for different purpo
     * Geoland.at: Basemap, Basemap Overlay, Basemap Gray, Basemap High DPI & Basemap Orthophoto (Austria)
     * Kartverket.no: Kartverket N50 Topo4, Kartverket Toporaster3 (Norway)
 
-* [Package 2 (contributed by Mitxel):](https://mega.nz/file/JA8GHByZ#RrN-H7Oulg4erUKsu08GXw95y33kNe2nwfeaYS_1Z4s) Maps using Spanish map servers.
+* [Package 2 (contributed by Mitxel):](https://www.dropbox.com/s/tzxif55vhv49891/ESP_QMS_onlinemaps.zip?dl=1) Maps using Spanish map servers.
     * ESP IGN:  Ortofoto, Topo map, Historical maps
     * Other: Topo Euskal Herria, Gipuzkoa_5bm , Catalunya topo
 
