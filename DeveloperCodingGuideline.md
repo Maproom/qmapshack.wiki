@@ -91,6 +91,9 @@ With introduction of c++11 it's also fine to use `enum stuct|class`. In that cas
   
 * The use of `QStringLiteral` is kind of depreciated. On a PC system with a lot of memory and a powerful CPU the benefits are quite negligible. On the other hand side it spams the code, making it more tiring to read. Additionally the QT API is not very homogeneous in supplying overrides strictly for const QString& or  const char \*. You have to figure it out for each API method. That is why we drop the use of QStringLiteral. But of course if you use literals in a quite frequent or large loop the use of QStringLiteral is recommended.
 
+* All signals defined in the project have to start with `sig`, e.g. `sigChanged()`
+
+* All slots defined in the project have to start with `slot`, e.g. `slotItemDoubleClicked()`
 
 - - -
 [Prev](RequestFeatures) (Requesting a feature) | [Home](Home) | [Manual](DocMain) | [Index](AxAdvIndex) | [Top](#) | (Contribute Code) [Next](DeveloperCommitCode)
