@@ -867,6 +867,8 @@ ___Basic usage___
         * [General description](DocGisDevices#user-content-general-description)
             1. GPS device|use of
             1. GPS device|copy from/to
+            1. GPS device|automatic synchronization
+            1. Workspace|automatic synchronization with device
 
         * [Remark about Garmin GPSmap 60CSx and similar devices](DocGisDevices#user-content-remark-about-garmin-gpsmap-60csx-and-similar-devices)
         Use of legacy GPS devices
