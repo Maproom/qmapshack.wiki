@@ -538,6 +538,9 @@ _The symbol_ " ⊞ " _is used as a separator in the case that several links belo
 **GPS device, as data source**
 :  [GPS devices](DocGisItems#user-content-gps-devices "GPS devices")
 
+**GPS device, automatic synchronization**
+:  [General description](DocGisDevices#user-content-general-description "General description")
+
 **GPS device, copy from/to**
 :  [General description](DocGisDevices#user-content-general-description "General description")
 
@@ -1794,6 +1797,9 @@ _The symbol_ " ⊞ " _is used as a separator in the case that several links belo
 
 **Workspace**
 :  [Database](DocGisDatabase "Database")
+
+**Workspace, automatic synchronization with device**
+:  [General description](DocGisDevices#user-content-general-description "General description")
 
 **Workspace, data view**
 :  [Data view](DocHandleGpxFiles#user-content-data-view "Data view")
