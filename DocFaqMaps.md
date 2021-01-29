@@ -573,12 +573,14 @@ The [WMTS standard][WMTSSpec] specifies several exchange mechanisms between clie
 * `KVP` operations (a procedure-oriented architectural style, KVP = Key-Value-Pair).
 
 If a WMTS file fulfills some [QMS-specific requirements][WMTSRequ] it can be used immediately. In some other cases, it is still possible to render the maps defined in a WMTS file:
+
 * In the case that `Restful` operations are not supported, a missing `ResourceURL` can be built from other pieces of information in the WMTS file and inserted into the WMTS file. In many cases, QMS can successfully load online maps with such an updated WMTS file. 
 * A layer can have several linked tile matrix sets. If the CRS of the first one can't be handled by QMS/Proj.4, but another one can, then put the link to this tile matrix set to the first position in the WMTS file.
 * If the server requires user authentication, then insert the authentication data manually into the resource URL in the WMTS file. An example is shown in the section ["How to build the URL when using WMS via TMS"][TMS4WMS1].
 * Instead of modifying the WMTS file, it is possible to build a TMS file with the necessary resource URL and load the online map with the help of this TMS wrapper. This approach is described in this section for layers that support CRS EPSG:3857. The resource URL in a TMS file is bound to one layer and one of the tile matrix sets linked to the layer. Authentication information can be included in the resource URL, too. 
 
 The possibility to use TMS files instead of WMTS ones leads to yet other advantages:
+
 * QMS loads and displays all layers in a WMTS file at once and in a given fixed order. The user can make a selection in QMS but without the possibility to change the order of the layers. A user may want to display only a certain part of these layers in an order different from the one used in the WMTS file. With the help of a TMS file, this can be achieved easily. 
 * When using a WMTS file its content is parsed completely. Using a TMS wrapper avoids this parsing step. Thus, a TMS file may work successfully even if the associated WMTS file fails to work due to failures in the XML structure of the file. 
 * Some of the possible obstacles in WMTS files can be removed by manipulating the XML structure of this file. This step is relatively error-prone and can be avoided by using a TMS file.
