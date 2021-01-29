@@ -93,6 +93,7 @@ This page gives an overview of all QMS actions that can be triggered via the mai
 | | Save as... | - | - | - | - |
 | | Save as GPX 1.1 w/o ext... | - | - | - | - |
 | | Send to Devices | - | - | - | - |
+| | Autom. Sync. w. Device | - | true | - | - |
 | | Sync. with Database | - | - | - | - |
 | | Close | - | - | - | - |
 | **Device in workspace** | . | . | . | . | . |  
@@ -244,7 +245,7 @@ This page gives an overview of all QMS actions that can be triggered via the mai
 
 
 
-(_Overview derived from commit af90f636 - 2020-11-27 08:06:29 +0100)_ 
+(_Overview derived from commit 5f968891 - 2021-01-29 09:21:07 +0100)_ 
 
 
 
