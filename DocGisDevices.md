@@ -19,6 +19,12 @@ QMapShack supports data exchange with several GPS outdoor units. All newer Garmi
 
 **Windows:** Supported from version 1.0.0 on.
 
+**MacOS:** Make sure that QMapShack has access to removable volumes. In order to check it, take the following steps:
+1. Go into "System Preferences" -> "Security & Privacy".
+2. Select tab "Privacy". Select "Files and Folders" (on the left side).
+3. Look for QMapShack.app (on the right side).
+4. Tick the checkbox "Removable Volumes".
+
 **Garmin**: If you want to see your device's SD memory card you have to copy the file _GarminDevice.xml_ from the internal _Garmin_ folder to the _Garmin_ folder on your SD memory card.
 
 Before using your GPS device in QMapShack check in the workspace setup, if device support is enabled. To do so
