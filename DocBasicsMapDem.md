@@ -280,7 +280,7 @@ pause
 
 Alternatively, a wrapper script based on above information can make Mapsforge maps available in QMapShack, amongst others OpenAndroMaps maps. In addition, it allows for initially selecting a Mapsforge map and theme and later on switching easily map and theme while QMapShack keeps running. Script _Mapsforge_for_QMapShack.tcl_ is written in Tcl/Tk command language and is executable on Microsoft Windows and Linux operating system. Execution requires Tcl/Tk 8.6 or newer command interpreter to be installed. Tcl/Tk binaries for Microsoft Windows can be downloaded e.g. from [this repository](https://bitbucket.org/tombert/tcltk/downloads/), binaries for Linux are part of distribution and can be installed by corresponding package manager.
 
-Recent Mapsforge tile server as of August 10th, 2020 ...
+Recent Mapsforge tile server as of December 10th, 2020 ...
 
 * is able to serve multiple maps. Thus adjacent maps overlap seamlessly and allow for cross-regional planning.
 * accepts Mapsforge rendertheme version 4 XML files containing styles and overlays.
@@ -299,8 +299,8 @@ Select Mapsforge preferred maps language, renderer, map(s), theme, style and ove
 
 For a screenshot (no more up to date) of wrapper's GUI see [here](https://user-images.githubusercontent.com/62614244/88279597-a1f4b480-cce4-11ea-8a4d-d81bd1c449de.png "Mapsforge for QMS").
 
-Script _Mapsforge_for_QMapShack.tcl_ in English language (as of August 11th, 2020) can be downloaded from [here](https://github.com/Maproom/qmapshack/files/5057249/Mapsforge_for_QMapShack.zip).   
-Script _Mapsforge_für_QMapShack.tcl_ in German language (as of August 11th, 2020) can be downloaded from [here](https://github.com/Maproom/qmapshack/files/5057253/Mapsforge_fur_QMapShack.zip).  
+Script _Mapsforge_for_QMapShack.tcl_ in English language (as of January 13th, 2021) can be downloaded from [here](https://github.com/Maproom/qmapshack/files/5975819/Mapsforge_for_QMapShack.zip).   
+Script _Mapsforge_für_QMapShack.tcl_ in German language (as of January 13th, 2021) can be downloaded from [here](https://github.com/Maproom/qmapshack/files/5975820/Mapsforge_fur_QMapShack.zip).  
 Script expects recent Mapsforge tile server to be installed or will fail otherwise.
 
 How to install _Mapsforge for QMapShack_ wrapper in Microsoft Windows:
@@ -313,7 +313,7 @@ How to install _Mapsforge for QMapShack_ wrapper in Microsoft Windows:
 3. Download Mapsforge maps, e.g. [OpenAndroMaps](https://www.openandromaps.org/), and download Mapsforge themes, e.g. OpenAndroMaps map styles _Elevate_ or _Elements_.
 4. Download and install Tcl/Tk scripting language version 8.6 or newer binaries.  
 
-    Binaries may be found and downloaded from [this site](https://bitbucket.org/tombert/tcltk/downloads/). Unpack recent archive file _[tcltk86-8.6.10-1.tcl86.Win10.x86_64.tgz](https://bitbucket.org/tombert/tcltk/downloads/tcltk86-8.6.10-1.tcl86.Win10.x86_64.tgz)_ and copy contents of subfolder _tcltk86-8.6.10-1.tcl86.Win10.x86_64_ into your Tcl/Tk installation folder, e.g. _%programfiles%/Tcl_
+    Binaries may be found and downloaded from [this site](https://bitbucket.org/tombert/tcltk/downloads/). Unpack recent archive file _[tcltk86-8.6.11-1.tcl86.Win10.x86_64.tgz](https://bitbucket.org/tombert/tcltk/downloads/tcltk86-8.6.11-1.tcl86.Win10.x86_64.tgz)_ and copy contents of subfolder _tcltk86-8.6.11-1.tcl86.Win10.x86_64_ into your Tcl/Tk installation folder, e.g. _%programfiles%/Tcl_
     
 5. Download English wrapper script _Mapsforge_for_QMapShack.tcl_ or German wrapper script _Mapsforge_für_QMapShack.tcl_. 
  
