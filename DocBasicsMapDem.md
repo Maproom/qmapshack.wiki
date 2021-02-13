@@ -297,7 +297,7 @@ wish Mapsforge_for_QMapShack.tcl
 
 Select Mapsforge preferred maps language, renderer, map(s), theme, style and overlays, press wrapper's _QMapShack_ button to start QMapShack and activate selected map(s) by QMapShack's maps list _Mapsforge_ item. After changing any setting, first press _QMapShack_ button, then right-click QMapShack's maps list and force QMapShack to reload maps.
 
-For a screenshot (no more up to date) of wrapper's GUI see [here](https://user-images.githubusercontent.com/62614244/88279597-a1f4b480-cce4-11ea-8a4d-d81bd1c449de.png "Mapsforge for QMS").
+For a screenshot of wrapper's GUI see [here](https://user-images.githubusercontent.com/62614244/107853192-de206b80-6e14-11eb-81d2-128ad7205050.png "Mapsforge for QMS").
 
 Script _Mapsforge_for_QMapShack.tcl_ in English language (as of February 13th, 2021) can be downloaded from [here](https://github.com/Maproom/qmapshack/files/5975819/Mapsforge_for_QMapShack.zip).   
 Script _Mapsforge_für_QMapShack.tcl_ in German language (as of February 13th, 2021) can be downloaded from [here](https://github.com/Maproom/qmapshack/files/5975820/Mapsforge_fur_QMapShack.zip).  
