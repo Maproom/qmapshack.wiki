@@ -68,6 +68,9 @@ map server.
 **Planetsplitter**
 : Part of the Routino offline router package. Planetsplitter creates an efficient routing database from OpenStreetMap data.
 
+**POI**
+: A POI (point of interest) is a data object defined by a single geographical position/location loaded from a POI file. It doesn't belong to a workspace project and can't be edited or saved. In QMS POIs and waypoints are different objects.
+
 **Polyline**
 : Also denoted as _Line_ or _GIS item with multiple points_. A series of connected straight line intervals linking
 given points. Tracks, routes, and area boundaries are polylines.
@@ -151,6 +154,9 @@ of some track data.
 : The __VRT__ file format is a format used for describing virtual geospatial data composed from various
   other geospatial data such as elevation data. QMapShack can use elevation data if it is provided as VRT file.
   _Warning:_ VRT files use relative path names to point to other files. Never move them to another location!
+  
+**Waypoint**
+: A waypoint is a data object defined by a single geographical position/location. It belongs to a workspace project and can be edited and saved. In QMS waypoints and POIs are different objects.
 
 **Waypoint, attached to track**
 : A waypoint that is at the same time a trackpoint of a track. With the help of waypoints attached to a track the user

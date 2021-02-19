@@ -33,7 +33,7 @@ QMapShack (called QMS for short) deals with
 
 Together these data are called __GIS data__ (GIS: __G__eographic __I__nformation __S__ystem). 
 
-A waypoint is defined by a single geographical position/location. 
+A waypoint is defined by a single geographical position/location. Similar to waypoints are POI (points of interest). The main difference is that POIs can not belong to a workspace and that they can not be edited or saved.
 
 Tracks, routes and areas consist of several positions/locations joined in different ways by line (road) segments. Such data items are called *multi-point items*.
 
@@ -45,6 +45,7 @@ Details about each data type can be found in the following pages:
 * [Tracks](DocGisItemsTrk)
 * [Routes](DocGisItemsRte)
 * [Areas](DocGisItemsArea)
+* [POIs](DocGisItemsPOI)
 
 ## Sources of data
 

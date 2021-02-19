@@ -1,4 +1,4 @@
-[Prev](DocGisItemsRouting) (Routing in QMapShack) | [Home](Home) | [Manual](DocMain) | [Index](AxAdvIndex) | (Areas) [Next](DocGisItemsArea)
+[Prev](DocGisItemsRouting) (Routing in QMapShack) | [Home](Home) | [Manual](DocMain) | [Index](AxAdvIndex) | (Points of interest (POI)) [Next](DocGisItemsPOI)
 - - -
 
 ***Table of contents***
@@ -63,6 +63,7 @@ If a vector map is used, then a waypoint can be created from a point of interest
 
 ![Waypoint from POI](images/DocFaq/WPTFromPOI1.jpg "POI used as waypoint")
  
+One more way to create waypoints is the use of [POI files](DocGisItemsPOI). Each POI loaded from such a file can be converted into a waypoint.
 
 ## View & edit details
 
@@ -208,4 +209,4 @@ _Remarks:_
 
 
 - - -
-[Prev](DocGisItemsRouting) (Routing in QMapShack) | [Home](Home) | [Manual](DocMain) | [Index](AxAdvIndex) | [Top](#) | (Areas) [Next](DocGisItemsArea)
+[Prev](DocGisItemsRouting) (Routing in QMapShack) | [Home](Home) | [Manual](DocMain) | [Index](AxAdvIndex) | [Top](#) | (Points of interest (POI)) [Next](DocGisItemsPOI)

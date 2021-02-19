@@ -1,0 +1,106 @@
+[Prev](DocGisItemsWpt) (Waypoints) | [Home](Home) | [Manual](DocMain) | [Index](AxAdvIndex) | (Areas) [Next](DocGisItemsArea)
+- - -
+
+***Table of contents***
+
+* [POI files and POI](#user-content-poi-files-and-poi)
+    * [Introduction](#user-content-introduction)
+    * [Load and display POIs](#user-content-load-and-display-pois)
+    * [Copy POIs to waypoints](#user-content-copy-pois-to-waypoints)
+
+
+* * * * * * * * * * 
+
+
+# POI files and POI
+
+(Valid from commit e9e80b6d - 2021-01-04 17:47:21 +0100)
+
+## Introduction
+
+When planning outdoor activities, POI (**P**oints **O**f **I**nterest like restaurants, bus stops, supermarkets, ...) are an important source of information. You can find various POI sources on the Internet. Some of the best known are offered by [Mapsforge][Mapsforge] and [GWDG][OpenAndroMaps], which are based on [OpenStreetMap][OSM] data. There, large POI files in [SQLite][SQLite] format are made available for many countries. POI files from other sources, like [PocketNavigation][POIPocketNav] or [GPS Data Team][POIGPSData], are not considered in this section.
+
+POIs are GIS data objects with a given geographic position, category and other data (name, address, ...).
+
+## Load and display POIs
+
+The QMS user can 
+
+* load and activate POI files having the file name extension `.poi` and the Mapsforge SQLite database structure,
+* select POI categories and subcategories for display in a QMS map window,
+* copy POIs as waypoints in workspace projects (POIs and waypoints in QMS are different objects. POIs can't be part of a project. They are not shown in the workspace!).
+
+Loading of POI files and the selection of POI categories is carried out in a special `POI` collections dock window. Setup and handling in this window are similar to the one in the [maps or DEM][MapWndSetup] dock windows:
+
+* _Open the POI collections window (if not yet open):_ Click the main menu entry `Window - POI collections` (toggle!).
+* _Define source paths for POI files:_ Right-click in the POI collections window to open a context menu and press `Setup POI paths`. In the following window add your POI file paths (or remove them). Click `Ok` to confirm your selection. All files in the selected paths with filename extension `.poi` will be loaded in the POI collection window. The name of each loaded POI file is shown in a list in the POI window.
+* _Reload POI file list:_ After a change in the available POI files right-click in the POI collections window and press `Reload POI` to reload all POI files.
+* _Activate POI file:_ Right-click the name of a POI file in the POI collections window and press `Activate`. The menu text is changed to `Deactivate` and clicking this menu entry again deactivates the POI file.
+* _Select categories and subcategories of activated POI files for display:_ POI categories and subcategories are shown in a tree-like structure below the POI filename. Select those to be displayed. 
+
+    ![POI selection][POIFiles]
+    
+    The blue slider between the POI file name and its category tree can be used to change the opacity of the POI layer on the map.
+
+    **Hints and remarks:**
+
+    * POI files can contain a tremendous amount of POIs. The POI categories displayed in the POI window can also contain a large number of points. For performance reasons, it is therefore recommended to choose the used map area as small as possible and also to limit the selected categories to as few as possible. If you select too many categories and thus too many POIs, the QMS performance can deteriorate considerably! 
+    * The database structure of POI files is using a [r-tree][rtree] index for doing fast range queries. Performance of POI handling is low if the SQLite version linked to QMS doesn't support this feature.
+    * Often POIs are very close together or even on top of each other. Zooming into the map allows you to separate the POIs in such clusters.
+    * Different POI files may use different category names and category structures.
+    * Category names in POI files are in English. They depend even on the POI file. Therefore, they are shown in English in QMS, too.
+    * POIs may have several language-specific names. An attempt is made to use the name that corresponds to the language of the used operating system. If this fails, then an existing English name is preferred. Otherwise, one of the other available names is given to the POI. If this fails too, then the name of the POI category is used as POI name.
+    * Not all POI categories have its own icon. In some cases a default icon ![default POI icon][DfltIcon]  is used when displaying the POI.
+    * A POI can belong to several categories. If so, the POI is only shown once on the map with one category.
+    * Depending on the zoom level of the map POIs can accumulate to such an extent that it is no longer possible to distinguish between them on the map. In such a case the default icon is shown with the number of POIs in the cluster added as shown here: 
+    
+        ![default POI for POI cluster][ClusterIcon]
+        
+        If there are less than 10 POIs in the cluster, then a tooltip lists the names of the POIs in the cluster.
+    * There can be POIs in a POI file with categories not known to QMS. These POIs can't be used in QMS.
+
+## Copy POIs to waypoints
+
+Copying of POIs is carried out on a map and is similar to copying waypoints:
+
+* _Copy a single POI:_ Find it on the map, right-click to open the context menu, and select `Add POI as waypoint`. A POI is hit by the mouse if there is a red frame around the POI icon. At the same time, all available information about the POI is presented in a tooltip:
+
+    ![POI hit][POIhit]
+    
+* _Copy POIs in an area:_ 
+    * Right-click an empty location in the map,
+    * select menu entry `Select items on map`,
+    * be sure, the `Add POIs to selection` toolbar icon ![toolbar icon][SelectPOIs] is active,
+    * proceed as described in section ["Data selection and handling in map views"][SearchInMap].  
+    * *Remark:* The `Delete all selected items` icon ![Delete selected items][DeleteMultiple] does delete only data items in the workspace! POIs are not contained in the workspace. 
+    
+    A tooltip at the top-right corner of the map window shows, among others, the number of selected POIs:
+
+    ![selectedpois][SelPOI]
+
+
+[SelectPOIs]:     images/icons/MimePoiPOI.png                                              "Select POIs on map"
+[DeleteMultiple]: images/icons/DeleteMultiple.png                                          "Delete all selected items"
+[SelPOI]:         images/DocGisItems/SelectedPOI.png                                       "No. of selected POIs"
+[POIFiles]:       images/DocGisItems/POICatSelect.png                                      "POI category selection"
+[POIhit]:         images/DocGisItems/POIHit.png                                            "Mouse over POI"
+[DfltIcon]:       images/icons/poi_point_of_interest.n.32.png                              "POI default icon"
+[ClusterIcon]:    images/DocGisItems/POICluster.png                                        "POI icon for cluster"
+
+[MapWndSetup]:    AdvSetup#user-content-map-and-dem-setup                                  "Setup of map and DEM"
+[SearchInMap]:    DocDataSearch#user-content-data-selection-and-handling-in-map-views      "Data selection in map window"
+
+[Mapsforge]:      http://download.mapsforge.org/pois/europe/                               "Mapsforge POI collection"
+
+[OSM]:            https://www.openstreetmap.org                                            "OpenStreetMap"
+[SQLite]:         https://sqlite.org/index.html                                            "SQLite"
+
+[POIGPSData]:     https://poi.gps-data-team.com/                                           "GPS Data Team POIs"
+[POIPocketNav]:   https://www.pocketnavigation.de/poidownload/pocketnavigation/de/?device-format-id=4&country=DE#selection-step2 "POI Pocketnavigation"
+
+[OpenAndroMaps]:  https://ftp.gwdg.de/pub/misc/openstreetmap/openandromaps/                "OSM OpenAndroMaps"
+
+[rtree]:          https://sqlite.org/rtree.html                                            "SQLite R*Tree Module"
+
+- - -
+[Prev](DocGisItemsWpt) (Waypoints) | [Home](Home) | [Manual](DocMain) | [Index](AxAdvIndex) | [Top](#) | (Areas) [Next](DocGisItemsArea)

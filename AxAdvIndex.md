@@ -975,8 +975,20 @@ _The symbol_ " ⊞ " _is used as a separator in the case that several links belo
 **Planetsplitter, Routino**
 :  [Does QMapShack/Routino support cross-border routing?](DocFaqRouting#user-content-does-qmapshackroutino-support-cross-border-routing "Does QMapShack/Routino support cross-border routing?")
 
+**POI, and QMS waypoint**
+:  [Points of interest (POI)](DocGisItemsPOI "-")
+
 **POI, control of visibility**
 :  [How to control visibility of POI info?](DocFaqMaps#user-content-how-to-control-visibility-of-poi-info "How to control visibility of POI info?")
+
+**POI, copy to waypoint**
+:  [Copy POIs to waypoints](DocGisItemsPOI#user-content-copy-pois-to-waypoints "Copy POIs to waypoints")
+
+**POI, handling**
+:  [Points of interest (POI)](DocGisItemsPOI "-")
+
+**POI, load POI file**
+:  [Load and display POIs](DocGisItemsPOI#user-content-load-and-display-pois "Load and display POIs")
 
 **POI, use as waypoint**
 :  [How to create waypoint from POI (point of interest) in map?](DocFaqHandling#user-content-how-to-create-waypoint-from-poi-point-of-interest-in-map "-")
@@ -1686,6 +1698,9 @@ _The symbol_ " ⊞ " _is used as a separator in the case that several links belo
 
 ## W
 
+
+**Waypoint, and POI**
+:  [Points of interest (POI)](DocGisItemsPOI "-")
 
 **Waypoint, assign DEM elevation**
 :  [Assign elevation using DEM data](DocGisItemsTrkElevation#user-content-assign-elevation-using-dem-data "Assign elevation using DEM data")

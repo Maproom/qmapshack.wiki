@@ -129,11 +129,11 @@ The following links are recommendations for files which allow comfortable work w
 * The empty QMS user interface (GUI) appears. QMS tries to use the language of the operating system. If this language is not supported
   by QMS, then English is used as language of the QMS interface.  
  
-    ![QMS GUI](images/DocAdv/InstallGuiEn.jpg "QMS Initial GUI")
+    ![QMS GUI](images/DocGettingStarted/QMSStartGui0.png "QMS Initial GUI")
 
     The middle part of the user interface is designed for map display, for data editing windows, and for some other purposes. At the first start a welcome page is shown here, as mentioned above.
   
-    Each of the 6 subwindows on the left and right edges (`Maps`, ` Dig.Elev.Model(DEM)`, `Workspace`, `Database`, `Routing`, `Realtime`) can be moved and
+    Each of the subwindows on the left and right edges (`Maps`, ` Dig.Elev.Model(DEM)`, `Workspace`, `Database`, `Routing`, `Realtime`, `POI collections`) can be moved and
     docked at the left resp. right edge of the main window or used as floating window (so-called docked windows). You can open and close these windows using the `Window` menu item or the corresponding icons in the toolbar. The toolbar is a docked window, too. It can be moved to new locations.
 
 * The welcome page allows you to perform some of the installation steps described here directly from the QMS GUI. The welcome page disappears as soon as a map is activated. It can be made visible again by deactivating all activated maps. 

@@ -1,4 +1,4 @@
-#user-content- Data for wiki index creation
+
 
 ___Basic usage___
 
@@ -770,7 +770,18 @@ ___Basic usage___
                     1. Geocache|as waypoint
                     1. Geocache|status
 
-                
+        * [Points of interest (POI)](DocGisItemsPOI)
+            1. POI|handling
+            1. POI|and QMS waypoint
+            1. Waypoint|and POI
+            
+            * [Introduction](DocGisItemsPOI#user-content-introduction)
+            * [Load and display POIs](DocGisItemsPOI#user-content-load-and-display-pois)
+                1. POI|load POI file
+
+            * [Copy POIs to waypoints](DocGisItemsPOI#user-content-copy-pois-to-waypoints)
+                1. POI|copy to waypoint
+        
         * [Areas](DocGisItemsArea)
             1. Area|definition
             
@@ -1147,6 +1158,7 @@ Setup options
         * [Map paths](AdvSetup#user-content-map-paths)
         * [Map cache path for online maps](AdvSetup#user-content-map-cache-path-for-online-maps)
         * [DEM file paths](AdvSetup#user-content-dem-file-paths)
+        * [POI file paths](AdvSetup#user-content-poi-file-paths)
         * [Map window display switches (toggles)](AdvSetup#user-content-map-window-display-switches-toggles)
         * [Map window display setup](AdvSetup#user-content-map-window-display-setup)
         * [Single map display options](AdvSetup#user-content-single-map-display-options)

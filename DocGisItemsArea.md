@@ -1,4 +1,4 @@
-[Prev](DocGisItemsWpt) (Waypoints) | [Home](Home) | [Manual](DocMain) | [Index](AxAdvIndex) | (Realtime data) [Next](DocRealtime)
+[Prev](DocGisItemsPOI) (Points of interest (POI)) | [Home](Home) | [Manual](DocMain) | [Index](AxAdvIndex) | (Realtime data) [Next](DocRealtime)
 - - -
 
 ***Table of contents***
@@ -99,4 +99,4 @@ _Remarks on other toolbar actions:_
 
 
 - - -
-[Prev](DocGisItemsWpt) (Waypoints) | [Home](Home) | [Manual](DocMain) | [Index](AxAdvIndex) | [Top](#) | (Realtime data) [Next](DocRealtime)
+[Prev](DocGisItemsPOI) (Points of interest (POI)) | [Home](Home) | [Manual](DocMain) | [Index](AxAdvIndex) | [Top](#) | (Realtime data) [Next](DocRealtime)

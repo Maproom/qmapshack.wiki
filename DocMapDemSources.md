@@ -59,7 +59,7 @@ Some more maps can be found in the [package online.zip](https://www.mtb-touring.
 |:-------------|:--------|:------|:---------|:--------------|
 | **Europe** | 
 | Leisure map | [Leisure map](http://download.freizeitkarte-osm.de/garmin/latest/) | offline, vector | select country or region and use `gmapsupp.img` format |  |
-| European online DEM | [OpenTopoMap contour line overlay](http://garmin.opentopomap.org/#download) | offline, vector | select your region and download the file in the Garmin format. The downloaded file contains both a base map and a contour line overlay map in the `gmapsupp.img` format. |  |
+| European online DEM | [OpenTopoMap contour line overlay](https://garmin.opentopomap.org/#download) | offline, vector | select your region and download the file in the Garmin format. The downloaded file contains both a base map and a contour line overlay map in the `gmapsupp.img` format. |  |
 | Alps| file `Alpenkarte.tms` in [package online.zip](https://www.mtb-touring.net/wp-content/uploads/Onlinemaps.zip) | online, raster created from vector data | covers the whole Alps region, 2 layers for summer and winter |   |
 | Austria | file `BasemapAT.wmts` in [package online.zip](https://www.mtb-touring.net/wp-content/uploads/Onlinemaps.zip) | online, raster | 5 different layers including street map and orthophotos |  |
 | Czech Republic | file `MTBMapCZ.tms` in [package online.zip](https://www.mtb-touring.net/wp-content/uploads/Onlinemaps.zip) | online, raster | mountain bike and cycle tracks for Czech Republic and large parts of __Europe__. | If map doesn't load, try to replace server URL with __http://tile.mtbmap.cz:81/mtbmap_tiles/%1/%2/%3.png__ |

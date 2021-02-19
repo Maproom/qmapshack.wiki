@@ -46,6 +46,7 @@ The user can select the actions shown in the toolbar with the help of the mein m
  ![Min./Max. Labels](images/icons/Label.png) | Min./Max. Labels | Show the minimum and maximum values of the track properties along the track in the map view. | true |  
  ![Night / Day](images/icons/NightDay.png) | Night / Day | Night / Day | true |  
  ![Online Wiki](images/icons/Help.png) | Online Wiki | Online Wiki | - |  
+ ![POI Collections](images/icons/TogglePoi.png) | POI Collections | POI Collections | true |  
  ![POI Text](images/icons/POIText.png) | POI Text | POI Text | true |  
  ![Quickstart Help](images/icons/Help.png) | Quickstart Help | Quickstart Help | - |  
  ![Realtime](images/icons/ToggleRealTime.png) | Realtime | Realtime | true |  
@@ -59,6 +60,7 @@ The user can select the actions shown in the toolbar with the help of the mein m
  ![Setup Map Font](images/icons/Font.png) | Setup Map Font | Setup Map Font | - |  
  ![Setup Map Paths](images/icons/FolderMap.png) | Setup Map Paths | Setup Map Paths | - |  
  ![Setup Map View](images/icons/SetupMapWorkspace.png) | Setup Map View | Setup Map View | - |  
+ ![Setup POI Paths](images/icons/Poi.png) | Setup POI Paths | Setup paths to POI collections | - |  
  ![Setup Timezone](images/icons/TimeZoneSetup.png) | Setup Timezone | Setup Timezone | - |  
  ![Setup Toolbar](images/icons/ToolBarSetup.png) | Setup Toolbar | Setup Toolbar | - |  
  ![Setup Units](images/icons/UnitSetup.png) | Setup Units | Setup Units | - |  
@@ -83,7 +85,7 @@ The user can select the actions shown in the toolbar with the help of the mein m
 
 
 
-(_Overview derived from commit f9f956ee - 2020-07-30 16:59:24 +0200_) 
+(_Overview derived from commit 50a2b375 - 2021-02-13 10:52:38 +0100_) 
 
 _Remarks:_
 

@@ -20,6 +20,7 @@ This page gives an overview of all QMS actions that can be triggered via the mai
 | | Store Map View | - | - | - | Write current active map and DEM list including the properties to a file |
 | | Setup Map Paths | - | - | - | Setup Map Paths |
 | | Setup DEM Paths | - | - | - | - |
+| | Setup POI Paths | - | - | - | Setup paths to POI collections |
 | | Save(Print) Map | Ctrl+P | - | - | Print a selected area of the map |
 | | Take Screenshot | Ctrl+Alt+P | - | - | Take a screenshot from the current active map view. |
 | | Close | Ctrl+Q | - | - | - |
@@ -59,6 +60,7 @@ This page gives an overview of all QMS actions that can be triggered via the mai
 | | Toolbar | - | true | - | - |
 | | Maps | - | true | - | - |
 | | Dig. Elev. Model (DEM) | - | true | - | - |
+| | POI collections | - | true | - | - |
 | | Workspace | - | true | - | - |
 | | Realtime | - | true | - | - |
 | | Database | - | true | - | - |
@@ -245,7 +247,7 @@ This page gives an overview of all QMS actions that can be triggered via the mai
 
 
 
-(_Overview derived from commit 5f968891 - 2021-01-29 09:21:07 +0100)_ 
+(_Overview derived from commit 50a2b375 - 2021-02-13 10:52:38 +0100)_ 
 
 
 

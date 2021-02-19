@@ -56,6 +56,7 @@ Users can find short quickstart help here:
         * [Routes and routing](DocGisItemsRte)
             * [Routing in QMapShack](DocGisItemsRouting)
         * [Waypoints](DocGisItemsWpt)
+        * [Points of interest (POI)](DocGisItemsPOI)
         * [Areas](DocGisItemsArea)
         * [Realtime data](DocRealtime)   
     * [Database](DocGisDatabase)

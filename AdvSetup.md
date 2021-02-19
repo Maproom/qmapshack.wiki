@@ -13,6 +13,7 @@
         * [Map paths](#map-paths)
         * [Map cache path for online maps](#map-cache-path-for-online-maps)
         * [DEM file paths](#dem-file-paths)
+        * [POI file paths](#poi-file-paths)
         * [Map window display switches (toggles)](#map-window-display-switches-toggles)
         * [Map window display setup](#map-window-display-setup)
         * [Single map display options](#single-map-display-options)
@@ -48,7 +49,7 @@ More details of the topics mentioned on this page can be found elsewhere in this
 * To control the visibility of parts of the workspace go to menu `Window`
     * `Toggle docks:` change visibility of all docked window parts at once.
     * `Toolbar:` change visibility of toolbar.
-    * `Maps, Dig.Elev.Model (DEM), Workspace, Database, Routing:` change visibility of single docked window part.
+    * `Maps, Dig.Elev.Model (DEM), Workspace, Database, Routing, POI collections, Realtime:` change visibility of single docked window part.
     
 ### Waypoint icons setup
 
@@ -114,6 +115,14 @@ For more details about the installation of maps and DEM data compare also the [Q
 * Right-click in the window to open the context menu
 * Select `Setup DEM paths` (alternatively: select menu `File - Setup DEM paths`)
 * In the pop-up window add or remove paths with digital elevation (DEM) data 
+
+### POI file paths
+
+* _Assumption:_ [POI files](DocGisItemsPOI) are available.
+* Go to the `POI collections` tab (docked window, if not visible, then open it with the menu entry `Window - POI collections`)
+* Right-click in the window to open the context menu
+* Select `Setup POI paths`
+* In the pop-up window add or remove paths with POI files 
 
 
 ### Map window display switches (toggles)

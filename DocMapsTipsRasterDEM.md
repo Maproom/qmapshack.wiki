@@ -127,7 +127,7 @@ Some maps for Garmin devices provide a separate `gmapsupp.img` file with contour
 
 Some sources for vector contour line maps in this format are:
 
-* [OpenTopoMap](http://garmin.opentopomap.org/#download): Select your region and download the file in the Garmin format. The downloaded file contains both a base map and a contour line map in the `gmapsupp.img` format.
+* [OpenTopoMap](https://garmin.opentopomap.org/#download): Select your region and download the file in the Garmin format. The downloaded file contains both a base map and a contour line map in the `gmapsupp.img` format.
 * [BBBike](https://extract.bbbike.org/?lang=en): allows to create a contour line file for a custom area.
     * Follow the instructions shown on the linked page,
     * select as output format `SRTM World Contours Garmin (40m)`,

@@ -488,7 +488,7 @@ The following table describes the slugify action to be taken for characters in t
 [GFM]:        https://GitHub.GitHub.com/gfm/ "GitHub Flavored Markdown Specification"
 [WIKI]:       https://github.com/Maproom/qmapshack/wiki "QMS Wiki on GitHub"
 [MSYS]:       https://www.msys2.org/ "MSYS installation"
-[UCDcats]:    http://www.fileformat.info/info/unicode/category/index.htm "Unicode categories"
+[UCDcats]:    https://www.fileformat.info/info/unicode/category/index.htm "Unicode categories"
 
 [General]:      #user-content-general-recommendations-for-editing-qms-wiki-pages "General recommendations"
 [NewMD]:        #user-content-rules-for-new-pages                                "Rules for new pages"

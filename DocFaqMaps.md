@@ -37,7 +37,7 @@
 
 (_Inspired by_ [newsgroup discussion](https://www.naviboard.de/thread/61038-detailgrad-hier-freizeitkarte/))
 
-The possibility to control the POI visibility in QMS map windows depends on the type of the displayed map:
+The possibility to control the waypoint visibility in QMS map windows depends on the type of the displayed map:
 
 * _Raster and online maps:_ All map info is hard-coded in the map. Visibility of map elements (POI, roads, ...) can't be changed within QMS.
 * _Vector maps:_ The QMS user has various ways to control the display of the information contained in a map:
