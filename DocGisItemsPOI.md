@@ -41,6 +41,8 @@ Loading of POI files and the selection of POI categories is carried out in a spe
     ![POI selection][POIFiles]
     
     The blue slider between the POI file name and its category tree can be used to change the opacity of the POI layer on the map.
+    
+    Use the main menu `View - POI text` to switch on or off the display of the POI name in the map.
 
     **Hints and remarks:**
 
@@ -56,21 +58,23 @@ Loading of POI files and the selection of POI categories is carried out in a spe
     
         ![default POI for POI cluster][ClusterIcon]
         
-        If there are less than 10 POIs in the cluster, then a tooltip lists the names of the POIs in the cluster.
+        If there are less than 10 POIs in the cluster, then a tooltip lists the names of the POIs in the cluster. If the POIs belong to different categories, then remove the selection of some of these categories to distinguish them better.
     * There can be POIs in a POI file with categories not known to QMS. These POIs can't be used in QMS.
 
 ## Copy POIs to waypoints
 
 Copying of POIs is carried out on a map and is similar to copying waypoints:
 
-* _Copy a single POI:_ Find it on the map, right-click to open the context menu, and select `Add POI as waypoint`. A POI is hit by the mouse if there is a red frame around the POI icon. At the same time, all available information about the POI is presented in a tooltip:
+* _Copy a single POI:_ Find it on the map, right-click to open the context menu, and select `Add POI poi_name as waypoint` (*poi_name* is the POI name!). A POI is hit by the mouse if there is a red frame around the POI icon. At the same time, all available information about the POI is presented in a tooltip and added to the waypoint description:
 
     ![POI hit][POIhit]
+    
+    If there is a POI cluster with up to 5 POIs, then the `Add POI ...` menu entry is shown for each of the POIs. If the number of POIs in the cluster is greater than 5, then zoom in to distinguish more POIs.
     
 * _Copy POIs in an area:_ 
     * Right-click an empty location in the map,
     * select menu entry `Select items on map`,
-    * be sure, the `Add POIs to selection` toolbar icon ![toolbar icon][SelectPOIs] is active,
+    * be sure, the `Add POIs to selection` toolbar icon ![toolbar icon][SelectPOIs] is active (has a green dot in the lower right corner),
     * proceed as described in section ["Data selection and handling in map views"][SearchInMap].  
     * *Remark:* The `Delete all selected items` icon ![Delete selected items][DeleteMultiple] does delete only data items in the workspace! POIs are not contained in the workspace. 
     
@@ -79,7 +83,7 @@ Copying of POIs is carried out on a map and is similar to copying waypoints:
     ![selectedpois][SelPOI]
 
 
-[SelectPOIs]:     images/icons/MimePoiPOI.png                                              "Select POIs on map"
+[SelectPOIs]:     images/icons/MimePoiPOIActive.png                                        "Select POIs on map"
 [DeleteMultiple]: images/icons/DeleteMultiple.png                                          "Delete all selected items"
 [SelPOI]:         images/DocGisItems/SelectedPOI.png                                       "No. of selected POIs"
 [POIFiles]:       images/DocGisItems/POICatSelect.png                                      "POI category selection"

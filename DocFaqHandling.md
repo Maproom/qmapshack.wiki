@@ -19,10 +19,10 @@
 
 ## How to create waypoint from POI (point of interest) in map?
 
-If the mouse pointer is moved on a POI in a vector map, a small blue circle around this POI pops-up. Right-click to open the context menu and select the menu entry
-`Add POI as waypoint`. The POI name and its coordinates are used in the new waypoint.
+If the mouse pointer is moved on a POI in a vector map, a small red square around this POI pops-up. Right-click to open the context menu and select the menu entry
+`Add POI poi_name as waypoint` (*poi_name* is the POI name!). The POI name and its coordinates are used in the new waypoint.
 
-![Waypoint from POI](images/DocFaq/WPTfromPOI.jpg "Waypoint created from POI")
+![Waypoint from POI](images/DocFaq/WPTfromPOI.png "Waypoint created from POI")
 
 ## How to find distance between waypoints
 

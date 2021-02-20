@@ -58,10 +58,10 @@ To create a new waypoint proceed as follows:
     
 If a vector map is used, then a waypoint can be created from a point of interest (POI) in the map:
 
-* move the mouse pointer on a POI in a vector map, a small blue circle around this POI pops-up,
-* right-click to open the context menu and select the menu entry `Add POI as waypoint`. The POI name and its coordinates are used in the new waypoint.
+* move the mouse pointer on a POI in a vector map, a small red square around this POI pops-up,
+* right-click to open the context menu and select the menu entry `Add POI poi_name as waypoint` (*poi_name* is the POI name!). The POI name and its coordinates are used in the new waypoint.
 
-![Waypoint from POI](images/DocFaq/WPTFromPOI1.jpg "POI used as waypoint")
+![Waypoint from POI](images/DocFaq/WPTFromPOI1.png "POI used as waypoint")
  
 One more way to create waypoints is the use of [POI files](DocGisItemsPOI). Each POI loaded from such a file can be converted into a waypoint.
 
