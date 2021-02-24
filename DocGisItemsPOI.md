@@ -14,7 +14,7 @@
 
 # POI files and POI
 
-(Valid from commit e9e80b6d - 2021-01-04 17:47:21 +0100)
+_(Valid from commit e9e80b6d - 2021-01-04 17:47:21 +0100)_
 
 ## Introduction
 
@@ -80,7 +80,18 @@ Copying of POIs is carried out on a map and is similar to copying waypoints:
     
     A tooltip at the top-right corner of the map window shows, among others, the number of selected POIs:
 
-    ![selectedpois][SelPOI]
+    ![selected POIs][SelPOI]
+    
+Both variants of POI copying use a special rule for assigning icons to the created waypoints:
+
+* If the icons of the copied POIs are available as waypoint icons, then assign the icons to the waypoint.
+* Otherwise, the user can either
+    * assign manually an icon to each new waypoint in the waypoint edit window or
+    * assign the last used waypoint to each new waypoint.
+    
+The following window is used for making this decision:
+
+![select icons][SelIcons] 
 
 
 [SelectPOIs]:     images/icons/MimePoiPOIActive.png                                        "Select POIs on map"
@@ -90,6 +101,8 @@ Copying of POIs is carried out on a map and is similar to copying waypoints:
 [POIhit]:         images/DocGisItems/POIHit.png                                            "Mouse over POI"
 [DfltIcon]:       images/icons/poi_point_of_interest.n.32.png                              "POI default icon"
 [ClusterIcon]:    images/DocGisItems/POICluster.png                                        "POI icon for cluster"
+[SelIcons]:       images/DocGisItems/SelectIcons.png                                       "Choose icon strategy"
+
 
 [MapWndSetup]:    AdvSetup#user-content-map-and-dem-setup                                  "Setup of map and DEM"
 [SearchInMap]:    DocDataSearch#user-content-data-selection-and-handling-in-map-views      "Data selection in map window"
