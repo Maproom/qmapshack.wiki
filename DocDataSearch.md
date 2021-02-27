@@ -337,7 +337,7 @@ In this section details for a waypoint, a track, and a geocache are shown togeth
 
 | Query | Comment |
 |-------|---------|
-| `time moving less than 100 min ` | Track satisfies condition |
+| `time moving less than 100 min` | Track satisfies condition |
 | `total time > 10 min` | Track satisfies condition |
 | `duration greater than 0.20 h` | Unit conversion, leading zero required. Track satisfies condition |
 | `total time > 700 s`| Unit conversion. Track satisfies condition |

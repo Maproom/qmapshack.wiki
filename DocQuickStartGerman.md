@@ -21,6 +21,7 @@ Prev () | [Home](Home) | [Manual](DocMain) | [Index](AxAdvIndex) | () Next
 * * * * * * * * * *
  
 # Schnellstart
+
 ___(deutsche Anleitung für Windows-Nutzer)___
 
 _gültig ab QMapShack commit 8ddec3217899 (Wed Apr 04 17:38:39 2018 +0200)_
@@ -94,6 +95,7 @@ heruntergeladen werden können.
     _Hinweis:_ Es sollten alle für die gewählte Region erforderlichen Dateien heruntergeladen werden!
     
 ## Installation
+
 * Alle heruntergeladenen Dateien sind normalerweise im Download-Verzeichnis des Nutzers zu finden.
 * Finde die Datei `QMapShack_Install_Windows64bit__1.14.0.exe` im Download-Verzeichnis.
 * Starte diese Installationsdatei durch einen Doppelklick auf den Dateinamen.

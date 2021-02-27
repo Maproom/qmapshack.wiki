@@ -163,6 +163,7 @@ region_abbr-relations.mem
 region_abbr-segments.mem
 region_abbr-ways.mem
 ```
+
 Replace the "region_abbr" part with a descriptive name of the region to which the database belongs, e.g. "Europe" or "North_America". This will be the name displayed on the QMS GUI when selecting a routing database. An underscore in the name **"_"** will be replaced by a space **" "**.
 
 To create a database use the `planetsplitter` tool from the Routino package. Currently, this tool is installed during the QMapShack installation. Please refer to the [Routino online documentation](http://routino.org/documentation/usage.html) on how to use planetsplitter.

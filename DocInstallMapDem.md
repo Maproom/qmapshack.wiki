@@ -53,10 +53,12 @@ If you want to know more about the details of creating a \*.vrt file jump [here]
 ## Sources of Maps and DEM files
 
 ### Maps
+
 * A nice collection of Garmin vector maps can be found at [_Freizeitkarte OSM_](http://www.freizeitkarte-osm.de/). Next to ready to use maps they publish their tool chain, too. With the tool chain you can produce your own OSM based maps for any region. 
 * You can use the [\*.tms files](https://sourceforge.net/projects/qlandkartegt/files/WMS%20Maps/) from QLandkarte GT (Note: the \*.xml ones won't work)
 
 ### DEM
+
 * Still the best place to look for DEM data is [VIEWFINDER PANORAMAS](http://www.viewfinderpanoramas.org/). 
 * For Europe the EEA offers [DEM files with quite good resolution](https://www.eea.europa.eu/data-and-maps/data/eu-dem). 
 * For Austria you can download quite high detailed data [here](https://www.data.gv.at/katalog/dataset/d88a1246-9684-480b-a480-ff63286b35b7).

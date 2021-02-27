@@ -59,10 +59,10 @@ map server.
 **Maps window/tab**
 : Window/tab in QMapShack where the user can define and activate the vector, raster or online maps for a map view.
 
-** No-go area**
+**No-go area**
 : An area that can't be crossed by a route or a track. In QMS no-go areas can be created from normal areas. The BRouter routing engine can process no-go areas.
 
-** No-go line**
+**No-go line**
 : A line that can't be crossed by a route or a track. In QMS no-go lines can be created from routes or tracks. The BRouter routing engine can process no-go lines.
 
 **Planetsplitter**

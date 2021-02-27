@@ -444,6 +444,7 @@ The following TMS file allows loading New Zealand topo maps into QMS (download f
     </Layer>
 </TMS>
 ```
+
 The script inside the TMS file prepares the correct URL form in accordance with [OSGEO TMS](https://www.maptiler.com/google-maps-coordinates-tile-bounds-projection/)
 (Optimized by KartenFreak).
 

@@ -96,7 +96,7 @@ To move a project from the workspace into a group in a database and keep the wor
     The part of the project data not selected for display is not saved by this method!
     
     * Right-click on the project name in the workspace
-    * Select one of the `Save ... ` menu entries in the context menu of the project
+    * Select one of the `Save ...` menu entries in the context menu of the project
     
         * If `Save` is selected then the project is saved in the form selected when the project was created
            (`QMS` or `GPX` file or database file).

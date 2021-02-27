@@ -285,7 +285,7 @@ _Hints:_
 
 * Predefined types are suitable for mountaineers with reasonable fitness and under normal conditions.  If you have a very good fitness you might consider to shift one type up and probably it will suit for you. In the other hand, if you are hiking with a big group, with kids, or with a big backpack you might consider to shift one type down to get a more realistic estimation. Each predefined type is about a 20% slower than the precedent one.
 
-*  When predefined types don't suit your needs you can take an user-defined one and set the values based on your own experience. QMapShack can also help you to know your usual values (if you don't know them yet):
+* When predefined types don't suit your needs you can take an user-defined one and set the values based on your own experience. QMapShack can also help you to know your usual values (if you don't know them yet):
     * Take a real track registered by yourself on a hike you know well and  Open the _Profile_ and _Progress over time_ graphs.
     * To get your values uphill select a representative range where the slope is over 25% and there is no gaps (stops) in the _Progress over time_ graph.
     * The pop-up will show the accumulated data for that range. In the second line you can read elevation gain, average slope, and ascending m/h
@@ -302,7 +302,7 @@ _Hints:_
 
 _Some background information about the filter:_
    
-*  The algorithm estimates one by one the speed and time from one point to the next one. It takes into account the distance and slope between them to use the values _Flat speed_, _Ascending_, or _Descending_  according to these criteria:
+* The algorithm estimates one by one the speed and time from one point to the next one. It takes into account the distance and slope between them to use the values _Flat speed_, _Ascending_, or _Descending_  according to these criteria:
    
 
 || | |

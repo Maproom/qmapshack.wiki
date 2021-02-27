@@ -21,6 +21,7 @@ Prev () | [Home](Home) | [Manual](DocMain) | [Index](AxAdvIndex) | () Next
 * * * * * * * * * *
  
 # Quickstart
+
 ___(Short summary for Windows users)___
 
 _Valid from QMapShack commit 8ddec3217899 (Wed Apr 04 17:38:39 2018 +0200)._
@@ -90,6 +91,7 @@ The following links are recommendations for files which allow comfortable work w
     _Hint:_ Download as many files as needed for your region!  
       
 ## Installation
+
 * All downloaded files are normally saved in the user's download directory.
 * Find the file `QMapShack_Install_Windows64bit__1.14.0.exe` in the download directory.
 * Start this installation file by double-clicking the filename.
@@ -117,7 +119,7 @@ The following links are recommendations for files which allow comfortable work w
 * Rename the file `gmapsupp.img` to `LeisureMap_DE.img`.
 * _Optional:_ Open the file `Onlinemaps.zip` and copy the files contained in it into the `Maps` folder.
 * _Optional:_ Move the file `berlin-latest.osm.pbf` (or the Routino data you downloaded) to the `Routino` folder.
-* _Optional:_ Open the file `N51E012.hgt.zip` or ` N32.zip` and copy the files in it into the `DEM` folder.
+* _Optional:_ Open the file `N51E012.hgt.zip` or `N32.zip` and copy the files in it into the `DEM` folder.
 
 
 ## Steps after the first start
@@ -133,7 +135,7 @@ The following links are recommendations for files which allow comfortable work w
 
     The middle part of the user interface is designed for map display, for data editing windows, and for some other purposes. At the first start a welcome page is shown here, as mentioned above.
   
-    Each of the subwindows on the left and right edges (`Maps`, ` Dig.Elev.Model(DEM)`, `Workspace`, `Database`, `Routing`, `Realtime`, `POI collections`) can be moved and
+    Each of the subwindows on the left and right edges (`Maps`, `Dig.Elev.Model(DEM)`, `Workspace`, `Database`, `Routing`, `Realtime`, `POI collections`) can be moved and
     docked at the left resp. right edge of the main window or used as floating window (so-called docked windows). You can open and close these windows using the `Window` menu item or the corresponding icons in the toolbar. The toolbar is a docked window, too. It can be moved to new locations.
 
 * The welcome page allows you to perform some of the installation steps described here directly from the QMS GUI. The welcome page disappears as soon as a map is activated. It can be made visible again by deactivating all activated maps. 
@@ -165,7 +167,7 @@ The following links are recommendations for files which allow comfortable work w
 * _Optional: Activate Routino routing support:_
     * Choose menu entry `Tool - Create Routino Database`.
     * A new window will open.
-    * Select `QMS\Routino\berlin-latest.osm.pbf` as source file and ` QMS\Routino` as target path (_Paths shown in the snapshot are different!_).
+    * Select `QMS\Routino\berlin-latest.osm.pbf` as source file and `QMS\Routino` as target path (_Paths shown in the snapshot are different!_).
     * Type `BE` as file prefix.
     * Click the `Start` button.
     * In the right column of the window you can follow the executed actions. This process can take some time!
@@ -223,7 +225,7 @@ With these steps, a workable state of QMS is reached.
 * _Assumption:_ There exists a GPX file `QMS\GPX\MyProject.gpx`.
 * __Remark:__ Files with GIS data in some other formats (TCX, FIT, ...) can be loaded in a similar way!
 * Choose the menu entry `File - Load GIS Data` and select `QMS\GPX\MyProject.gpx` in the file selection window.
-* In the workspace window appears a new project entry with name ` MyProject`.
+* In the workspace window appears a new project entry with name `MyProject`.
 * After opening the project, the waypoints and tracks present in the GPX file (that is, the project) are displayed.
 * If you move the mouse pointer to one of the displayed lines, you get some information about the selected object.
 * A double-click on a waypoint or track centers the selected map around this object.

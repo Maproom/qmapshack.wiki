@@ -408,7 +408,7 @@ georeference data can't be found within the MAP files.
         * It is unclear why `GDALBuildVRT` does not find the georeference information.
         * If there is a need to move the files discussed in this topic to a different location then repeat this procedure! The VRT file has a pointer to the relative or absolute path of the MAP file.
 
-*  Raster maps may have borders. Use QMapTool to cut the map to the wanted shape without borders. For details compare section
+* Raster maps may have borders. Use QMapTool to cut the map to the wanted shape without borders. For details compare section
    ["Raster maps"](DocMapsTipsRasterDEM#user-content-russian-army-maps)
 
 ## Why is a raster map not displayed?
@@ -786,6 +786,7 @@ return "http://opencache.statkart.no/gatekeeper/gk/gk.open_wmts?SERVICE=WMTS&req
 }
 )]]></Script>
 ```
+
 #### Resource-oriented style (`RESTful` style)
 
 In this case, each layer should have a `ResourceURL` in the capabilities file pointing to a URL with the structure:

@@ -21,6 +21,7 @@ Prev () | [Home](Home) | [Manual](DocMain) | [Index](AxAdvIndex) | () Next
 * * * * * * * * * *
              
 # Démarrage rapide
+
 ___(Instructions en français pour les utilisateurs de Windows)___
 
 *Valide à partir du commit QMapShack 8ddec3217899 (mercredi 04 avril 17:38:39 2018 +0200).*
@@ -219,6 +220,7 @@ Avec ces étapes, QMS est prêt à fonctionner.
 ## Quelques étapes de travail typiques
 
 ### Déplacer et agrandir la carte
+
 * Avec le clavier :
 
     * Les touches fléchées déplacent la carte dans la direction sélectionnée.

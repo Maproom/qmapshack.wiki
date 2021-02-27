@@ -34,7 +34,8 @@ For all these questions you can get in touch with development.
 * IRC freenode, channel [#qlandkarte](https://webchat.freenode.net/?channels=#qlandkarte)
 * Reading the [FAQ](DocMain#user-content-getting-help) never hurts.
 
-## Unsupported Systems:
+## Unsupported Systems
+
 Due to limited resources a few operating system versions are not supported:
 
 * Linux 32bit versions

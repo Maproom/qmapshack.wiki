@@ -141,7 +141,7 @@ If the track was not recorded by a GPS device, then some of this information can
 
 ### Select display of track information in main menu
 
-Additional track information (mainly summary information) can be displayed in a map view for a highlighted track with the help of the submenu of the menu entry `View - Track info `.
+Additional track information (mainly summary information) can be displayed in a map view for a highlighted track with the help of the submenu of the menu entry `View - Track info`.
 
 ![Track info submenu](images/DocAdv/TrkInfoSubmenu.png "Track info submenu")
 
@@ -169,6 +169,7 @@ There are more ways to get information about a track. Some of these are describe
 ### Track information in normal state
 
 #### Using the workspace window
+
 * Move mouse on the name of a track
 * An info window pops up. This window gives summary information about the track:
     * Track name
@@ -184,6 +185,7 @@ There are more ways to get information about a track. Some of these are describe
     ![Track info in workspace](images/DocAdv/TrackInfo1.jpg "Track info in workspace")
 
 #### Using the track edit/info window
+
 * Open the track edit window with a right-click on the track name in the workspace window and select the `Edit...`
   menu entry in the context menu.
 * In the graphs tab select with the help of comboboxes up to 3 track properties (speed, slope, elevation, fitness data, ...) to be displayed as graphs.

@@ -133,6 +133,7 @@ To finish the range selection click the menu entry `Reset range` in the context 
 
 
 ## Actions for a track range
+
 ### Hide or show trackpoints in range
 
 * Clicking the hide trackpoints icon ![Hide range][RngHide] replaces the part of the track between start and end of the range by a straight line. The hidden part of the track is shown as a gray track while in range selection mode. Hidden trackpoints are shown with gray color in the trackpoint list.

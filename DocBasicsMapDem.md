@@ -308,12 +308,13 @@ How to install _Mapsforge for QMapShack_ wrapper in Microsoft Windows:
 1. If not yet installed, download and install Java.
 2. Download [Mapsforge Tile Server](https://github.com/telemaxx/mapsforgesrv_with_gradle) as ZIP file by clicking green _Code_ button.  
 
-    Extract subfolder _jars_ready2use_ from downloaded ZIP file _mapsforgesrv_with_gradle-master.zip_ and copy subfolder _jars_ready2use_ into your Mapsforge Tile Server installation folder, e.g. _%programfiles%/MapsforgeTileServer_
+   Extract subfolder _jars_ready2use_ from downloaded ZIP file _mapsforgesrv_with_gradle-master.zip_ and copy subfolder _jars_ready2use_ into your Mapsforge Tile Server installation folder, e.g. _%programfiles%/MapsforgeTileServer_
     
 3. Download Mapsforge maps, e.g. [OpenAndroMaps](https://www.openandromaps.org/), and download Mapsforge themes, e.g. OpenAndroMaps map styles _Elevate_ or _Elements_.
 4. Download and install Tcl/Tk scripting language version 8.6 or newer binaries.  
 
     Binaries may be found and downloaded from [this site](https://bitbucket.org/tombert/tcltk/downloads/). Unpack recent archive file _[tcltk86-8.6.11.1.tcl86.Win10.x86_64.tgz](https://bitbucket.org/tombert/tcltk/downloads/tcltk86-8.6.11.1.tcl86.Win10.x86_64.tgz)_ and copy contents of subfolder _tcltk86-8.6.11.1.tcl86.Win10.x86_64_ into your Tcl/Tk installation folder, e.g. _%programfiles%/Tcl_
+
     
 5. Download English wrapper script _Mapsforge_for_QMapShack.tcl_ or German wrapper script _Mapsforge_für_QMapShack.tcl_. 
  

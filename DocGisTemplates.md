@@ -73,6 +73,7 @@ When starting Designer, you will be asked to create a new form. You want to crea
 ![Designer New Form](images/DocGisTemplates/DesignerNewForm.png "Designer New Form")
 
 ### Widgets Overview
+
 On the left you will see the "Widget Box". The elements that interest you most are:
 
 ![Designer Widget Box1](images/DocGisTemplates/DesignerWidgetBox1.png "Designer Widget Box1") 

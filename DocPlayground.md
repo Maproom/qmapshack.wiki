@@ -7,7 +7,7 @@
 
 * * * * * * * * * *
  
-# The Playground #
+# The Playground
 
 This page references all articles being currently developed that are not yet referenced by any other page. If you want to start a new page/article, start here.
 

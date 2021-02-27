@@ -51,6 +51,7 @@ No need to do a "make install". To create a backtrace you have to start QMapShac
 ```bash
 gdb bin/qmapshack
 ```
+
 At gdb's commandline prompt enter 'r' to run QMapShack. Now you can provoke the crash. After the crash enter 'bt' on gdb's commandline. This will output the backtrace. Copy the lines and attach them to your bug report.
 
 
