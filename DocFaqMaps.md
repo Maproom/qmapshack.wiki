@@ -1,4 +1,4 @@
-[Prev](DocFaqRouting) (Routing) | [Home](Home) | [Manual](DocMain) | [Index](AxAdvIndex) | (Troubleshooting QMapShack) [Next](TroubleShooting)
+[Prev](DocFaqRouting) (Routing) | [Home](Home) | [Manual](DocMain) | [Index](AxAdvIndex) | (Elevation (DEM) data) [Next](DocFaqDEM)
 - - -
 
 ***Table of contents***
@@ -1300,4 +1300,4 @@ Map information can be obtained with the following steps (details can be found i
 [statkart.no]:    https://opencache.statkart.no/gatekeeper/gk/gk.open_wmts?Version=1.0.0&service=wmts&request=getcapabilities "Norway WMTS"
     
 - - -
-[Prev](DocFaqRouting) (Routing) | [Home](Home) | [Manual](DocMain) | [Index](AxAdvIndex) | [Top](#) | (Troubleshooting QMapShack) [Next](TroubleShooting)
+[Prev](DocFaqRouting) (Routing) | [Home](Home) | [Manual](DocMain) | [Index](AxAdvIndex) | [Top](#) | (Elevation (DEM) data) [Next](DocFaqDEM)

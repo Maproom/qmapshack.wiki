@@ -494,6 +494,8 @@ ___Do not edit - automatically created from DocMain!___
         * [How to build the URL when using WMS via TMS?](DocFaqMaps#user-content-how-to-build-the-url-when-using-wms-via-tms)
         * [What are the differences between the WMTS and the WMS approach in QMS?](DocFaqMaps#user-content-what-are-the-differences-between-the-wmts-and-the-wms-approach-in-qms)
         * [How to get information about a WMTS or WMS service?](DocFaqMaps#user-content-how-to-get-information-about-a-wmts-or-wms-service)
+    * [Elevation (DEM) data](DocFaqDEM)
+        * [How to use DEM data in GeoTIFF or ESRI Grid ASCII format?](DocFaqDEM#user-content-how-to-use-dem-data-in-geotiff-or-esri-grid-ascii-format)
 * [Troubleshooting QMapShack](TroubleShooting)
     * [Create a backtrace of a crash on Linux](TroubleShooting#user-content-create-a-backtrace-of-a-crash-on-linux)
     * [Limitations of QMapShack for Windows, short: QMS](TroubleShooting#user-content-limitations-of-qmapshack-for-windows-short-qms)

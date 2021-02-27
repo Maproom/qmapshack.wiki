@@ -1,4 +1,4 @@
-[Prev](DocFaqMaps) (Maps) | [Home](Home) | [Manual](DocMain) | [Index](AxAdvIndex) | (Reporting a bug) [Next](ReportBugs)
+[Prev](DocFaqDEM) (Elevation (DEM) data) | [Home](Home) | [Manual](DocMain) | [Index](AxAdvIndex) | (Reporting a bug) [Next](ReportBugs)
 - - -
 
 ***Table of contents***
@@ -104,4 +104,4 @@ Proposals for extending the standard GDAL distribution for Windows with some add
 on the ["Tips & tricks for raster maps"](DocMapsTipsRasterDEM) page. 
 
 - - -
-[Prev](DocFaqMaps) (Maps) | [Home](Home) | [Manual](DocMain) | [Index](AxAdvIndex) | [Top](#) | (Reporting a bug) [Next](ReportBugs)
+[Prev](DocFaqDEM) (Elevation (DEM) data) | [Home](Home) | [Manual](DocMain) | [Index](AxAdvIndex) | [Top](#) | (Reporting a bug) [Next](ReportBugs)

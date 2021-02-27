@@ -53,12 +53,13 @@ Loading of POI files and the selection of POI categories is carried out in a spe
     * Category names in POI files are in English. They depend even on the POI file. Therefore, they are shown in English in QMS, too.
     * POIs may have several language-specific names. An attempt is made to use the name that corresponds to the language of the used operating system. If this fails, then an existing English name is preferred. Otherwise, one of the other available names is given to the POI. If this fails too, then the name of the POI category is used as POI name.
     * Not all POI categories have its own icon. In some cases a default icon ![default POI icon][DfltIcon]  is used when displaying the POI.
-    * A POI can belong to several categories. If so, the POI is only shown once on the map with one category.
-    * Depending on the zoom level of the map POIs can accumulate to such an extent that it is no longer possible to distinguish between them on the map. In such a case the default icon is shown with the number of POIs in the cluster added as shown here: 
+    * A POI can belong to several categories. If so, the POI is only shown once on the map with one category. This explains why a POI may have an icon not suitable for the selected category.
+    * Depending on the zoom level of the map POIs can accumulate to such an extent that it is no longer possible to distinguish between them on the map. In such a case the default icon is shown with the number of POIs in the cluster added at its lower right corner as shown here: 
     
         ![default POI for POI cluster][ClusterIcon]
         
         If there are less than 10 POIs in the cluster, then a tooltip lists the names of the POIs in the cluster. If the POIs belong to different categories, then remove the selection of some of these categories to distinguish them better.
+        
     * There can be POIs in a POI file with categories not known to QMS. These POIs can't be used in QMS.
 
 ## Copy POIs to waypoints
@@ -72,7 +73,7 @@ Copying of POIs is carried out on a map and is similar to copying waypoints:
     If there is a POI cluster with up to 5 POIs, then the `Add POI ...` menu entry is shown for each of the POIs. If the number of POIs in the cluster is greater than 5, then zoom in to distinguish more POIs.
     
 * _Copy POIs in an area:_ 
-    * Right-click an empty location in the map,
+    * right-click an empty location in the map,
     * select menu entry `Select items on map`,
     * be sure, the `Add POIs to selection` toolbar icon ![toolbar icon][SelectPOIs] is active (has a green dot in the lower right corner),
     * proceed as described in section ["Data selection and handling in map views"][SearchInMap].  
@@ -99,7 +100,7 @@ The following window is used for making this decision:
 [SelPOI]:         images/DocGisItems/SelectedPOI.png                                       "No. of selected POIs"
 [POIFiles]:       images/DocGisItems/POICatSelect.png                                      "POI category selection"
 [POIhit]:         images/DocGisItems/POIHit.png                                            "Mouse over POI"
-[DfltIcon]:       images/icons/poi_point_of_interest.n.32.png                              "POI default icon"
+[DfltIcon]:       images/icons/poi_point_of_interest.n.32.png                              "POI default icon"   
 [ClusterIcon]:    images/DocGisItems/POICluster.png                                        "POI icon for cluster"
 [SelIcons]:       images/DocGisItems/SelectIcons.png                                       "Choose icon strategy"
 

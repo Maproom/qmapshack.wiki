@@ -1463,6 +1463,15 @@ Toolbar
             * [How to get information about a WMTS or WMS service?](DocFaqMaps#user-content-how-to-get-information-about-a-wmts-or-wms-service)
                 1. WMTS|get GDAL information
                 1. WMS|get GDAL information
+                
+        * [Elevation (DEM) data](DocFaqDEM)
+            * [How to use DEM data in GeoTIFF or ESRI Grid ASCII format?](DocFaqDEM#user-content-how-to-use-dem-data-in-geotiff-or-esri-grid-ascii-format)    
+                1. GeoTIFF|use as DEM
+                1. ESRI grid|use as DEM
+                1. DEM|from GeoTIFF
+                1. DEM|from ESRI grid
+                1. VRT|get file info with gdalinfo     
+                1. VRT builder|optional parameter                
             
             
 * [Troubleshooting QMapShack](TroubleShooting)

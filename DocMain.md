@@ -86,6 +86,7 @@ Users can find short quickstart help here:
     * [Data handling](DocFaqHandling)
     * [Routing](DocFaqRouting)
     * [Maps](DocFaqMaps)
+    * [Elevation (DEM) data](DocFaqDEM)
 * [Troubleshooting QMapShack](TroubleShooting)
 * [Reporting a bug](ReportBugs)
 * [Requesting a feature](RequestFeatures)

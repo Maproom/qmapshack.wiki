@@ -313,6 +313,12 @@ _The symbol_ " ⊞ " _is used as a separator in the case that several links belo
 **DEM, folder organization**
 :  [Organization of Maps & DEM](DocInstallMapDem#user-content-organization-of-maps--dem "Organization of Maps & DEM")
 
+**DEM, from ESRI grid**
+:  [How to use DEM data in GeoTIFF or ESRI Grid ASCII format?](DocFaqDEM#user-content-how-to-use-dem-data-in-geotiff-or-esri-grid-ascii-format "How to use DEM data in GeoTIFF or ESRI Grid ASCII format?")
+
+**DEM, from GeoTIFF**
+:  [How to use DEM data in GeoTIFF or ESRI Grid ASCII format?](DocFaqDEM#user-content-how-to-use-dem-data-in-geotiff-or-esri-grid-ascii-format "How to use DEM data in GeoTIFF or ESRI Grid ASCII format?")
+
 **DEM, hill shading**
 :  [Adjustable elevation properties](AdvMapDetails#user-content-adjustable-elevation-properties "Adjustable elevation properties") ⊞ [DEM Files](DocControlMapDem#user-content-dem-files "DEM Files")
 
@@ -422,6 +428,9 @@ _The symbol_ " ⊞ " _is used as a separator in the case that several links belo
 **EPSG, use for coordinate system setup**
 :  [Is it possible to use EPSG codes for the coordinate system setup?](DocFaqMaps#user-content-is-it-possible-to-use-epsg-codes-for-the-coordinate-system-setup "Is it possible to use EPSG codes for the coordinate system setup?")
 
+**ESRI grid, use as DEM**
+:  [How to use DEM data in GeoTIFF or ESRI Grid ASCII format?](DocFaqDEM#user-content-how-to-use-dem-data-in-geotiff-or-esri-grid-ascii-format "How to use DEM data in GeoTIFF or ESRI Grid ASCII format?")
+
 **Export as GPX file, database**
 :  [Export database to GPX file](AdvProjActions#user-content-export-database-to-gpx-file "Export database to GPX file")
 
@@ -519,6 +528,9 @@ _The symbol_ " ⊞ " _is used as a separator in the case that several links belo
 
 **Geosearch, with Google, Geonames, Nomatim**
 :  [Geosearch](DocSearchGoogle "Geosearch")
+
+**GeoTIFF, use as DEM**
+:  [How to use DEM data in GeoTIFF or ESRI Grid ASCII format?](DocFaqDEM#user-content-how-to-use-dem-data-in-geotiff-or-esri-grid-ascii-format "How to use DEM data in GeoTIFF or ESRI Grid ASCII format?")
 
 **GIS data, create**
 :  [Create data](DocGisItems#user-content-create-data "Create data")
@@ -1671,6 +1683,9 @@ _The symbol_ " ⊞ " _is used as a separator in the case that several links belo
 **Visibility range, of maps**
 :  [Use of map visibility range](AdvMapDetails#user-content-use-of-map-visibility-range "Use of map visibility range")
 
+**VRT builder, optional parameter**
+:  [How to use DEM data in GeoTIFF or ESRI Grid ASCII format?](DocFaqDEM#user-content-how-to-use-dem-data-in-geotiff-or-esri-grid-ascii-format "How to use DEM data in GeoTIFF or ESRI Grid ASCII format?")
+
 **VRT, DEM**
 :  [DEM Files](DocBasicsMapDem#user-content-dem-files "DEM Files") ⊞ [Installing Raster Maps or DEM Data](DocInstallMapDem#user-content-installing-raster-maps-or-dem-data "Installing Raster Maps or DEM Data")
 
@@ -1681,7 +1696,7 @@ _The symbol_ " ⊞ " _is used as a separator in the case that several links belo
 :  [How to find the location of a raster map?](DocFaqMaps#user-content-how-to-find-the-location-of-a-raster-map "How to find the location of a raster map?") ⊞ [How to use Russian military and similar raster maps with QMapShack?](DocFaqMaps#user-content-how-to-use-russian-military-and-similar-raster-maps-with-qmapshack "How to use Russian military and similar raster maps with QMapShack?")
 
 **VRT, get file info with gdalinfo**
-:  [How to find the location of a raster map?](DocFaqMaps#user-content-how-to-find-the-location-of-a-raster-map "How to find the location of a raster map?")
+:  [How to find the location of a raster map?](DocFaqMaps#user-content-how-to-find-the-location-of-a-raster-map "How to find the location of a raster map?") ⊞ [How to use DEM data in GeoTIFF or ESRI Grid ASCII format?](DocFaqDEM#user-content-how-to-use-dem-data-in-geotiff-or-esri-grid-ascii-format "How to use DEM data in GeoTIFF or ESRI Grid ASCII format?")
 
 **VRT, map**
 :  [Raster Maps](DocBasicsMapDem#user-content-raster-maps "Raster Maps")
