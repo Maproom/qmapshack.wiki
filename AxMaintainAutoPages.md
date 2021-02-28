@@ -7,7 +7,7 @@
     * [General recommendations for editing the manual](#general-recommendations-for-editing-the-manual)
     * [More recommendations](#more-recommendations)
     * [Workflow after editing page](#workflow-after-editing-page)
-    * [Formatting rules:](#formatting-rules)
+    * [Formatting rules](#formatting-rules)
     * [Comments on some script-created pages in the Appendix part](#comments-on-some-script-created-pages-in-the-appendix-part)
         * [BuildToc.py and AxAdvToc.md](#buildtocpy-and-axadvtocmd)
         * [SortGlossary.py and AxGlossary.md](#sortglossarypy-and-axglossarymd)

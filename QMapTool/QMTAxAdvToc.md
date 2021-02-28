@@ -8,25 +8,25 @@ ___Do not edit - automatically created from DocMain!___
 
 
 * [Installation and setup](InstallSetup)
-    * [Installation ](InstallSetup#user-content-installation)
+    * [Installation](InstallSetup#user-content-installation)
         * [Windows](InstallSetup#user-content-windows)
-        * [Linux ](InstallSetup#user-content-linux)
+        * [Linux](InstallSetup#user-content-linux)
     * [Running](InstallSetup#user-content-running)
         * [List of commandline options](InstallSetup#user-content-list-of-commandline-options)
     * [Setup](InstallSetup#user-content-setup)
 * Using QMapTool
     * [Overview tool](OverviewTool)
         * [Basic information](OverviewTool#user-content-basic-information)
-        * [More details   ](OverviewTool#user-content-more-details)
+        * [More details](OverviewTool#user-content-more-details)
     * [Cut tool](CutTool)
         * [Basic information](CutTool#user-content-basic-information)
-            * [More details   ](CutTool#user-content-more-details)
+            * [More details](CutTool#user-content-more-details)
         * [Example 1: Cutting of Russian military maps](CutTool#user-content-example-1-cutting-of-russian-military-maps)
         * [Example 2: Repeated use of a cut map](CutTool#user-content-example-2-repeated-use-of-a-cut-map)
     * [Reference tool](ReferenceTool)
         * [Reference tool](ReferenceTool#user-content-reference-tool)
             * [Basic information](ReferenceTool#user-content-basic-information)
-            * [More details   ](ReferenceTool#user-content-more-details)
+            * [More details](ReferenceTool#user-content-more-details)
         * [Example: Referencing of Russian military maps](ReferenceTool#user-content-example-referencing-of-russian-military-maps)
     * [Grid tool](GridTool)
         * [Basic information](GridTool#user-content-basic-information)
@@ -36,7 +36,7 @@ ___Do not edit - automatically created from DocMain!___
             * [Example 2](GridTool#user-content-example-2)
     * [Color palette tool](PaletteTool)
         * [Basic information](PaletteTool#user-content-basic-information)
-        * [More details   ](PaletteTool#user-content-more-details)
+        * [More details](PaletteTool#user-content-more-details)
 
 
 ## Appendix

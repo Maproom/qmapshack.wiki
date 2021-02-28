@@ -9,7 +9,7 @@
         * [Waypoint icons setup](#waypoint-icons-setup)
         * [Toolbar setup](#toolbar-setup)
     * [Map and DEM setup](#map-and-dem-setup)
-        * [Download and install ](#download-and-install)
+        * [Download and install](#download-and-install)
         * [Map paths](#map-paths)
         * [Map cache path for online maps](#map-cache-path-for-online-maps)
         * [DEM file paths](#dem-file-paths)
@@ -69,7 +69,7 @@ The toolbar allows quick access to important QMS actions.
 
 ## Map and DEM setup
 
-### Download and install 
+### Download and install
 
 QMS can render vector maps in the Garmin format and various types of raster and online maps.
 

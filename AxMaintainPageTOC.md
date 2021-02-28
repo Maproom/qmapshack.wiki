@@ -102,7 +102,7 @@ For handling non-ASCII header lines in GitHub correctly the usual method for anc
 
 
 
-## Differences in rendering TOCs 
+## Differences in rendering TOCs
 
 Markdown files (Wiki pages) can be rendered using various rendering engines: GitHub, BitBucket, Google Chrome with markdown extension, ...
 

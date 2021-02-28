@@ -29,7 +29,7 @@ forcing the user to save it as permanent data QMS uses the `workspace.db` databa
 current QMS workspace. Thus, this state of the workspace can be restored after a
 restart of QMS.
 
-The database setup is part of the configuration and saved in a configuration file (*.config or *.ini file, Windows registry). The workspace setup
+The database setup is part of the configuration and saved in a configuration file (`*.config` or `*.ini` file, Windows registry). The workspace setup
 is considered as temporary and therefore not part of the configuration.
 
 **Warnings:**

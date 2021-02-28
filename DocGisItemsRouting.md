@@ -16,7 +16,7 @@
         * [Purpose of no-go areas and lines](#purpose-of-no-go-areas-and-lines)
         * [Defining no-go areas/lines](#defining-no-go-areaslines)
             * [Disc-shaped no-go areas](#disc-shaped-no-go-areas)
-            * [Polygon-shaped no-go areas  ](#polygon-shaped-no-go-areas)
+            * [Polygon-shaped no-go areas](#polygon-shaped-no-go-areas)
             * [No-go lines](#no-go-lines)
         * [Activate no-go areas/lines](#activate-no-go-areaslines)
             * [Routing with no-go areas/lines](#routing-with-no-go-areaslines)     
@@ -333,7 +333,7 @@ Several no-go areas and lines can be active at the same time.
   
     ![Mouse handling](images/DocAdv/WPTMouseEdit.jpg "No-go area toolbar")    
  
-#### Polygon-shaped no-go areas  
+#### Polygon-shaped no-go areas
 
 * Define a normal QMS area (routing options can be used). _Remark:_ The boundary of an area is a polygon (a closed polyline). 
 

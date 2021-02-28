@@ -16,7 +16,7 @@
     * [Public Transport    = 1000    (formerly Train)](#public-transport-----1000----formerly-train)
     * [REMARKS and REFERENCES](#remarks-and-references)
         * [Hiking](#hiking)
-        * [Running ](#running)
+        * [Running](#running)
 
 * * * * * * * * * *
  
@@ -153,7 +153,7 @@ Additionally it could be a place for other Hiking flavors:
 * Hiking DAV-OEAV (related to  DIN-33466)
 * ...
 
-### Running 
+### Running
 
 The Hiking schema can be cloned:
 

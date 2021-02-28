@@ -141,7 +141,7 @@ In the upper part of this window you can edit
 
 _Hint:_ Be sure the lock in the toolbar at the upper right part of the window is open!
 
-## Working with project roadbook    
+## Working with project roadbook
 
 _Valid starting with commit 9c99c4dee222 (2019-07-11)_ 
 

@@ -5,7 +5,7 @@
 
 * [The overview tool](#the-overview-tool)
     * [Basic information](#basic-information)
-    * [More details   ](#more-details)
+    * [More details](#more-details)
 
 * * * * * * * * * *
  
@@ -40,7 +40,7 @@ _Remark:_ In the 3 other QMT tools (cut tool, overview tool, reference tool) a `
   using these tools. When one of these tools calls GDAL for some operation, then GDAL doesn't read the overview information contained in the raster map file. Thus, overview 
   information should be recreated after such a GDAL operation and this is supported in each of the tools.
 
-## More details   
+## More details
 
 * In addition to the basic steps described in the previous section some more actions with maps can be carried out in the overview tool:
 

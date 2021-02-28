@@ -91,9 +91,9 @@ ___Basic usage___
       * [D5.) Run/Debug](BuildWindowsVisualStudio#user-content-d5-rundebug)
       
     * [GDAL support for additional map formats](BuildWindowsGdalWithAdditionalFormats)
-        * [zlib ](BuildWindowsGdalWithAdditionalFormats#user-content-zlib)
-        * [cURL ](BuildWindowsGdalWithAdditionalFormats#user-content-curl)
-        * [sqlite ](BuildWindowsGdalWithAdditionalFormats#user-content-sqlite)
+        * [zlib](BuildWindowsGdalWithAdditionalFormats#user-content-zlib)
+        * [cURL](BuildWindowsGdalWithAdditionalFormats#user-content-curl)
+        * [sqlite](BuildWindowsGdalWithAdditionalFormats#user-content-sqlite)
         * [Additional binaries needed to compile PROJ.4 version 6](BuildWindowsGdalWithAdditionalFormats#user-content-additional-binaries-needed-to-compile-proj4-version-6)  
          
     * [Ubuntu-14.04](Ubuntu-14.04-HowTo)
@@ -103,7 +103,7 @@ ___Basic usage___
             * [Routino](Ubuntu-14.04-HowTo#user-content-routino)
             * [QuaZip](Ubuntu-14.04-HowTo#user-content-quazip)
             * [Use Qt 5.4 instead of 5.2 (it's only temporary and for the current terminal)](Ubuntu-14.04-HowTo#user-content-use-qt-54-instead-of-52-its-only-temporary-and-for-the-current-terminal)
-        * [Running the software:](Ubuntu-14.04-HowTo#user-content-running-the-software)
+        * [Running the software](Ubuntu-14.04-HowTo#user-content-running-the-software)
           
     * [Ubuntu-18, Ubuntu-20](Ubuntu-HowTo)
         1. Compilation|Ubuntu-18.04
@@ -465,7 +465,7 @@ ___Basic usage___
             1. Track|history tab
 
             
-        * [Handling of track segments ](DocGisItemsTrk#user-content-handling-of-track-segments)
+        * [Handling of track segments](DocGisItemsTrk#user-content-handling-of-track-segments)
             1. Track segments|handling of
             1. Segments|of track
             
@@ -735,7 +735,7 @@ ___Basic usage___
                 1. No-go area|define
                 
                 * [Disc-shaped no-go areas](DocGisItemsRouting#user-content-disc-shaped-no-go-areas)
-                * [Polygon-shaped no-go areas  ](DocGisItemsRouting#user-content-polygon-shaped-no-go-areas)
+                * [Polygon-shaped no-go areas](DocGisItemsRouting#user-content-polygon-shaped-no-go-areas)
                 * [No-go lines](DocGisItemsRouting#user-content-no-go-lines)
             * [Activate no-go areas/lines](DocGisItemsRouting#user-content-activate-no-go-areaslines)
                 1. No-go area|(de-)activate
@@ -809,11 +809,11 @@ ___Basic usage___
             * [General remarks](DocRealtime#user-content-general-remarks)
                 1. NMEA|realtime data
                 
-            * [GPS Tether on Android smartphones ](DocRealtime#user-content-gps-tether-on-android-smartphones)
+            * [GPS Tether on Android smartphones](DocRealtime#user-content-gps-tether-on-android-smartphones)
                 1. GPS tether|realtime data
                 1. Realtime data|GPS tether
 
-            * [Using serial interface and Ncat (Windows OS)    ](DocRealtime#user-content-using-serial-interface-and-ncat-windows-os)
+            * [Using serial interface and Ncat (Windows OS)](DocRealtime#user-content-using-serial-interface-and-ncat-windows-os)
             * [Python server for Linux-like OS](DocRealtime#user-content-python-server-for-linux-like-os)
             * [Track replay](DocRealtime#user-content-track-replay)
                 1. GPX|data replay
@@ -966,7 +966,7 @@ ___Basic usage___
             * [Edit project metadata](AdvProjActions#user-content-edit-project-metadata)
                 1. Project|edit metadata
 
-            * [Working with project roadbook    ](AdvProjActions#user-content-working-with-project-roadbook)
+            * [Working with project roadbook](AdvProjActions#user-content-working-with-project-roadbook)
                 1. Project|roadbook
                 1. Project|summary
                 1. Track|summary
@@ -1154,7 +1154,7 @@ Setup options
         1. Map|overview of setup
         1. DEM|overview of setup
         
-        * [Download and install ](AdvSetup#user-content-download-and-install)
+        * [Download and install](AdvSetup#user-content-download-and-install)
         * [Map paths](AdvSetup#user-content-map-paths)
         * [Map cache path for online maps](AdvSetup#user-content-map-cache-path-for-online-maps)
         * [DEM file paths](AdvSetup#user-content-dem-file-paths)
@@ -1542,7 +1542,7 @@ ___Developing QMapShack___
         * [General recommendations for editing the manual](AxMaintainAutoPages#user-content-general-recommendations-for-editing-the-manual)
         * [More recommendations](AxMaintainAutoPages#user-content-more-recommendations)
         * [Workflow after editing page](AxMaintainAutoPages#user-content-workflow-after-editing-page)
-        * [Formatting rules:](AxMaintainAutoPages#user-content-formatting-rules)
+        * [Formatting rules](AxMaintainAutoPages#user-content-formatting-rules)
         * [Comments on some script-created pages in the Appendix part](AxMaintainAutoPages#user-content-comments-on-some-script-created-pages-in-the-appendix-part)
             * [BuildToc.py and AxAdvToc.md](AxMaintainAutoPages#user-content-buildtocpy-and-axadvtocmd)
             * [SortGlossary.py and AxGlossary.md](AxMaintainAutoPages#user-content-sortglossarypy-and-axglossarymd)
@@ -1568,7 +1568,7 @@ ___Developing QMapShack___
         * [Using the script in a client-side hook](AxMaintainPageTOC#user-content-using-the-script-in-a-client-side-hook)
         * [Limitations of the script](AxMaintainPageTOC#user-content-limitations-of-the-script)
         * [Used anchor building (slugify) method](AxMaintainPageTOC#user-content-used-anchor-building-slugify-method)
-        * [Differences in rendering TOCs ](AxMaintainPageTOC#user-content-differences-in-rendering-tocs)
+        * [Differences in rendering TOCs](AxMaintainPageTOC#user-content-differences-in-rendering-tocs)
 
 ___Quickstart pages:___
 
@@ -1604,7 +1604,7 @@ ___No indices maintained in the following sections:___
     * [Public Transport    = 1000    (formerly Train)](DocActivityPlanning#user-content-public-transport-----1000----formerly-train)
     * [REMARKS and REFERENCES](DocActivityPlanning#user-content-remarks-and-references)
         * [Hiking](DocActivityPlanning#user-content-hiking)
-        * [Running ](DocActivityPlanning#user-content-running)
+        * [Running](DocActivityPlanning#user-content-running)
 
 * [Playground - start your new Wiki page](DocPlayground)
 * [How to piss off open source developers](DocPissOffDevelopers)

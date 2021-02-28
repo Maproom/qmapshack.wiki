@@ -13,10 +13,10 @@ Prev () | [Home](Home) | [Manual](DocMain) | [Index](AxAdvIndex) | () Next
         * [Load GPX file and show data](#load-gpx-file-and-show-data)
         * [Create new database](#create-new-database)
         * [Data organization in the database](#data-organization-in-the-database)
-        * [Create track ](#create-track)
+        * [Create track](#create-track)
         * [Display track information](#display-track-information)
         * [Create track (route) through waypoints](#create-track-route-through-waypoints)
-        * [Find waypoint ](#find-waypoint)
+        * [Find waypoint](#find-waypoint)
 
 * * * * * * * * * *
  

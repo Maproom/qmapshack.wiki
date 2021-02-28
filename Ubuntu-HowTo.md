@@ -23,7 +23,9 @@ This installation guide is based on a fresh new installation of Ubuntu 18.04. It
 ## Initial build Routino and QMapShack
 
 ### Create installation folder
+
 Create an installation folder for all QMS data (ex. ~/GPS) 
+
 ```
 mkdir ~/GPS
 cd ~/GPS
@@ -73,6 +75,7 @@ gdal-bin qtwebengine5-dev default-libmysqlclient-dev
         
 
 ### Initial build of Routino
+
 ```
 svn co http://routino.org/svn/trunk routino
 cd routino
@@ -80,9 +83,11 @@ make
 sudo make install
 cd ..
 ```
+
 Note: If you see an error message when starting QMapShack stating something like `... routino lib not found ...` maybe you have to modify Makefile.conf. Change line 48 from `prefix=/usr/local` to `prefix=/usr` and rerun the building steps of Routino.
 
 #### Update of Routino when something has changed in future
+
 ```
 cd ~/GPS/routino
 svn update
@@ -92,6 +97,7 @@ cd
 ```
 
 ### Initial build of QMapShack
+
 ```
 git clone https://github.com/Maproom/qmapshack.git QMapShack
 mkdir build_QMapShack
@@ -102,6 +108,7 @@ sudo make install
 ```
 
 #### Update of QMapShack when something has changed in future
+
 ```
 cd ~/GPS/QMapShack
 git pull
@@ -112,13 +119,16 @@ cd
 ```
 
 ### Start QMapShack
+
 ```
 qmapshack
 ```
 
 
 ## Setup development environment
+
 To code on your own, you can easily build a development environment by using "QtCreator" for coding. 
+
 ```
 sudo apt-get install qtcreator 
 ```

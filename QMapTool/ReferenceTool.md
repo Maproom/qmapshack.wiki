@@ -6,7 +6,7 @@
 * [Referencing maps](#user-content-referencing-maps)
     * [Reference tool](#user-content-reference-tool)
         * [Basic information](#user-content-basic-information)
-        * [More details   ](#user-content-more-details)
+        * [More details](#user-content-more-details)
     * [Example: Referencing of Russian military maps](#user-content-example-referencing-of-russian-military-maps)
 
 * * * * * * * * * *
@@ -56,7 +56,7 @@ To work with the QMT reference tool proceed as follows:
 
     ![Reference tool with referenced map](QMapTool/images/RefTool.jpg "Reference tool with referenced map")
 
-### More details   
+### More details
 
 In addition to the basic steps described in the previous section some more actions with maps and reference points can be carried out in the reference tool:
 

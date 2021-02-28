@@ -5,7 +5,7 @@
 
 * [Cutting maps](#user-content-cutting-maps)
     * [Basic information](#user-content-basic-information)
-        * [More details   ](#user-content-more-details)
+        * [More details](#user-content-more-details)
     * [Example 1: Cutting of Russian military maps](#user-content-example-1-cutting-of-russian-military-maps)
     * [Example 2: Repeated use of a cut map](#user-content-example-2-repeated-use-of-a-cut-map)
     
@@ -45,7 +45,7 @@ An advantage of the use of cut maps is that several neighboring ones can be rend
 
 ![Maps cut and joined](QMapTool/images/JoinMaps.jpg "Maps cut and joined")
 
-### More details   
+### More details
 
 In addition to the basic steps described in the previous section some more actions can be carried out in the cut tool:
 

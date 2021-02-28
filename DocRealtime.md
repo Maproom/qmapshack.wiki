@@ -8,8 +8,8 @@
     * [OpenSky flight data](#opensky-flight-data)
     * [GPS location data](#gps-location-data)
         * [General remarks](#general-remarks)
-        * [GPS Tether on Android smartphones ](#gps-tether-on-android-smartphones)
-        * [Using serial interface and Ncat (Windows OS)    ](#using-serial-interface-and-ncat-windows-os)
+        * [GPS Tether on Android smartphones](#gps-tether-on-android-smartphones)
+        * [Using serial interface and Ncat (Windows OS)](#using-serial-interface-and-ncat-windows-os)
         * [Python server for Linux-like OS](#python-server-for-linux-like-os)
         * [Track replay](#track-replay)
         * [Using Garmin devices with Windows 10](#using-garmin-devices-with-windows-10)
@@ -104,7 +104,7 @@ Tested **GPS receivers** are
 
 The hardware of a GPS receiver connected to a PC can appear in various forms. Older devices are connected using a serial interface. Other devices have their own proprietary device type (e.g. Garmin GPSMap 64s). Different operating systems handle the hardware attached to the PC differently. Various **NMEA data transmitters** (TCP servers) can be used with GPS receivers. As a consequence, there is no unique approach for using different GPS receivers. This page describes in the following sections a few typical and tested use cases.
 
-### GPS Tether on Android smartphones 
+### GPS Tether on Android smartphones
  
 In this use case, it is assumed that the smartphone has a GPS receiver. The NMEA data transmitter is located on the smartphone itself.
  
@@ -141,7 +141,7 @@ This TCP server together with QMS as TCP client needs a few installation and con
     * Click the connect icon (![Connect icon](images/DocAdv/Disconnected.png "Connect")). The connection between QMS and `GPS Tether` on the smartphone will be established and the icon changes to show the connection (![Connect icon](images/DocAdv/Connected.png "Connected")).
     
     
-### Using serial interface and Ncat (Windows OS)    
+### Using serial interface and Ncat (Windows OS)
 
 _(Contributed by Helmut Schmidt)_
 

@@ -4,11 +4,11 @@ ___Basic usage___
 
 * [Installation and setup](InstallSetup)
  
-    * [Installation ](InstallSetup#user-content-installation)
+    * [Installation](InstallSetup#user-content-installation)
         1. QMapTool|installation
            
         * [Windows](InstallSetup#user-content-windows)
-        * [Linux ](InstallSetup#user-content-linux)
+        * [Linux](InstallSetup#user-content-linux)
         
     * [Running](InstallSetup#user-content-running)
         * [List of commandline options](InstallSetup#user-content-list-of-commandline-options)
@@ -24,14 +24,14 @@ ___Basic usage___
     1. Raster map|add overview map
     
     * [Basic information](OverviewTool#user-content-basic-information)
-    * [More details   ](OverviewTool#user-content-more-details)
+    * [More details](OverviewTool#user-content-more-details)
 
 * [Cut tool](CutTool)
     1. Cut tool|description
     1. Raster map|cut with QMapTool
     
     * [Basic information](CutTool#user-content-basic-information)
-        * [More details   ](CutTool#user-content-more-details)
+        * [More details](CutTool#user-content-more-details)
     * [Example 1: Cutting of Russian military maps](CutTool#user-content-example-1-cutting-of-russian-military-maps)
         1. Raster map|cut Russian military map
         
@@ -46,7 +46,7 @@ ___Basic usage___
 
     * [Reference tool](ReferenceTool#user-content-reference-tool)
         * [Basic information](ReferenceTool#user-content-basic-information)
-        * [More details   ](ReferenceTool#user-content-more-details)
+        * [More details](ReferenceTool#user-content-more-details)
     * [Example: Referencing of Russian military maps](ReferenceTool#user-content-example-referencing-of-russian-military-maps)
 
 * [Grid tool](GridTool)
@@ -63,7 +63,7 @@ ___Basic usage___
     1. Raster map|add color palette
     
     * [Basic information](PaletteTool#user-content-basic-information)
-    * [More details   ](PaletteTool#user-content-more-details)
+    * [More details](PaletteTool#user-content-more-details)
 
 * [Properties of some commonly used coordinate systems](EpsgOverview)
     1. Coordinate systems|commonly used

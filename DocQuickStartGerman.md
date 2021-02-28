@@ -16,7 +16,7 @@ Prev () | [Home](Home) | [Manual](DocMain) | [Index](AxAdvIndex) | () Next
         * [Track erzeugen](#track-erzeugen)
         * [Trackinformationen anzeigen](#trackinformationen-anzeigen)
         * [Track (Route) durch Wegpunkte erzeugen](#track-route-durch-wegpunkte-erzeugen)
-        * [Wegpunkt suchen  ](#wegpunkt-suchen)
+        * [Wegpunkt suchen](#wegpunkt-suchen)
 
 * * * * * * * * * *
  

@@ -4,9 +4,9 @@
 ***Table of contents***
 
 * [Installation and Setup](#installation-and-setup)
-    * [Installation ](#installation)
+    * [Installation](#installation)
         * [Windows](#windows)
-        * [Linux ](#linux)
+        * [Linux](#linux)
     * [Running](#running)
         * [List of commandline options](#list-of-commandline-options)
     * [Setup](#setup)
@@ -15,7 +15,7 @@
  
 # Installation and Setup
 
-## Installation 
+## Installation
 
 ### Windows
 
@@ -29,7 +29,7 @@ The Windows installer makes the following changes to environment variables:
 
 32-bit Windows systems are not supported.
 
-### Linux 
+### Linux
 
 Download, unpack and compile the [latest stable release from the download page](https://github.com/Maproom/qmapshack/releases). 
 

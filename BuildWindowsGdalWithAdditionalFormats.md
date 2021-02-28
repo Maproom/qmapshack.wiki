@@ -21,7 +21,7 @@ The following instructions show how to provide these dependencies.
 
 Finally don't forget to activate the usage of those libraries in the nmake.opt from GDAL before compiling GDAL.
 
-## zlib 
+## zlib
 
 * download https://zlib.net/zlib1211.zip
 * Read zlib-1.2.11\contrib\vstudio\readme.txt
@@ -36,7 +36,7 @@ Finally don't forget to activate the usage of those libraries in the nmake.opt f
 * create a subdirectory include where you copy all the *.h files from the source
 * create a subdirectory lib where you store the zlibwapi.lib created during build
 
-## cURL 
+## cURL
 
 * from https://curl.haxx.se/download.html download the latest source, e.g. curl-7.61.0.zip
 * read https://curl.haxx.se/docs/install.html how to install curl and libcurl
@@ -49,7 +49,7 @@ Finally don't forget to activate the usage of those libraries in the nmake.opt f
 ```
 * from curl-7.61.0\builds\libcurl-vc-x64-release-dll-zlib-dll-ipv6-sspi-winssl, copy the 3 sub-directories to M:\lib2017\cURL
 
-## sqlite 
+## sqlite
 
 * Here we are lazy and don't compile
 https://dcravey.wordpress.com/2011/03/21/using-sqlite-in-a-visual-c-application/

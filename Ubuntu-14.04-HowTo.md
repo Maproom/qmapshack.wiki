@@ -11,7 +11,7 @@
         * [Routino](#routino)
         * [QuaZip](#quazip)
         * [Use Qt 5.4 instead of 5.2 (it's only temporary and for the current terminal)](#use-qt-54-instead-of-52-its-only-temporary-and-for-the-current-terminal)
-    * [Running the software:](#running-the-software)
+    * [Running the software](#running-the-software)
 
 * * * * * * * * * *
  
@@ -48,6 +48,7 @@ cd routino
 make
 sudo make install
 ```
+
 ### QuaZip
 
 ```bash
@@ -60,10 +61,11 @@ sudo apt-get install libquazip5-headers libquazip5-1 libquazip5-dev
 ```bash
 source /opt/qt54/bin/qt54-env.sh
 ```
+
 [go on with the build instructions](DocGetQMapShack#user-content-linux)
 
 
-## Running the software:
+## Running the software
 
 ```bash
 source /opt/qt54/bin/qt54-env.sh # to use Qt 5.4 instead of 5.2, this is only for the current terminal

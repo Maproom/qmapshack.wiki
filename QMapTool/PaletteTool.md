@@ -5,7 +5,7 @@
 
 * [Add color palette](#user-content-add-color-palette)
     * [Basic information](#user-content-basic-information)
-    * [More details   ](#user-content-more-details)
+    * [More details](#user-content-more-details)
 
 * * * * * * * * * *
  
@@ -65,7 +65,7 @@ The following image shows the complete palette tool with 2 maps and the tooltip 
 
 ![Palette tool](QMapTool/images/PaletteTool.jpg "Palette tool")
 
-## More details   
+## More details
 
 * In addition to the basic steps described in the previous section some more actions with maps can be carried out in the palette tool:
 

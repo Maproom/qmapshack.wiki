@@ -223,7 +223,7 @@ Here is an overview of the information displayed in this window:
     ![History tab](images/DocGisItemsTrk/HistoryTab.png)
 
 
-## Handling of track segments 
+## Handling of track segments
 
 As mentioned in the [first section][TrkDef] disruption of data recording in a GPS may result in a recorded track consisting of several track segments. Each track segment is a continuation of the previous one. Therefore, when visualizing such a track in a map view QMS joins the track segments with a straight line.
 
