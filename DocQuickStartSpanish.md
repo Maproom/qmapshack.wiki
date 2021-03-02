@@ -61,7 +61,7 @@ __Mapas:__
 * [Mapa alternativaslibres.org](https://alternativaslibres.org/es/downloads.php "Alternativas Libres Garmin").  Busca en la lista la fila España y elige la opción  "Topográfico" en su versión "Archivo para copiar en el GPS". Esto bajara un archivo `.zip`  Para España aproximadamente unos 750 Mb
 
 * [Mapas y ortofoto online (IGN_España y otros)](https://www.dropbox.com/s/tzxif55vhv49891/ESP_QMS_onlinemaps.zip?dl=1). Desde este enlace se descarga el fichero `ESP_QMS_onlinemaps.zip`.
-* [Mapas y ortofoto online (mundo)](http://www.mtb-touring.net/qms/onlinekarten-einbinden/ "On-line maps"). En esta pagina, pincha`Download online maps`, y se descarga el fichero `Onlinemaps.zip`.
+* [Mapas y ortofoto online (mundo)](http://www.mtb-touring.net/qms/onlinekarten-einbinden/ "On-line maps"). En esta pagina, pincha `Download online maps`, y se descarga el fichero `Onlinemaps.zip`.
     
 __Ficheros OSM__ 
 ( son la base para el calculo automático de rutas y tracks)
@@ -106,8 +106,8 @@ Es muy recomendable crear una estructura de carpetas para almacenar de forma org
 * Dentro del directorio `DEM` también se crean subcarpetas para guardar ordenados tus ficheros DEM según su origen y resolución, y sin mezclarlos. Inicialmente podemos crear las siguientes: 
     * `Viewfinder3` para los ficheros de resolucion 3 arc sec de _Viefinderpanoramas_
     * `Viewfinder1` para los ficheros de resolucion 1 arc sec de _Viefinderpanoramas_
-    * `IGN-MDT05` para  los ficheros `.asc`correspondientes al  DEM de resolución 5m del IGN
-    * `IGN-MDT25` para  los ficheros `.asc`correspondientes al  DEM de resolución 25m del IGN
+    * `IGN-MDT05` para  los ficheros `.asc` correspondientes al  DEM de resolución 5m del IGN
+    * `IGN-MDT25` para  los ficheros `.asc` correspondientes al  DEM de resolución 25m del IGN
 
     *Además puedes crear subcarpetas dentro de estás para organizar regiones, pero recuerda , siempre sin mezclar origen ni resolución*
 
@@ -179,12 +179,12 @@ Una vez creada la estructura vamos a poner los mapas y datos que hemos descargad
 * La parte central (con fondo amarillento en la imagen de ejemplo) es la ventana principal donde se muestran los mapas, y se dibujan y editan los tracks.  
 * Alrededor aparecen distribuidos estos paneles:
     * `Mapas` para activar y desactivar mapas.
-    * `MDT(DEM)`para activar y desactivar los MDT o DEM que contienen los datos de elevación.
+    * `MDT(DEM)` para activar y desactivar los MDT o DEM que contienen los datos de elevación.
     * `Espacio de Trabajo` para gestionar los Proyectos, tipicamente archivos GPX con tracks y waypoints.
     * `Bases de Datos` para gestionar las Bases de Datos.
     * `Enrutamiento` para configurar el cálculo automático de rutas.
 * Puedes colocar los paneles en cualquier zona del área de trabajo; para ello pincha con el botón izquierdo del ratón sobre su barra de título y arrastralo a la zona que prefieras. Los puedes acoplar a la derecha, a la izquierda, arriba, o abajo; y tambíen puedes modificar sus dimensiones desplazando el borde del panel. Además puedes apilar varios paneles en la misma zona arrastrando y soltando uno sobre otro. Si no vas utilizar alguno de estos paneles puedes ocultarlo y dejar un área de trabajo más simple.    
-* Una configuración muy práctica consiste en colocar en la parte superior izda. el panel `Espacio de Trabajo`,  y por debajo de este colocar apilados los paneles `Mapas`, `MDT(DEM)`,`Enrutamiento`, y `Bases de Datos`, tal y como se muestra en la imagen. También puedes colocar la Barra de Herramientas a la izquierda.
+* Una configuración muy práctica consiste en colocar en la parte superior izda. el panel `Espacio de Trabajo`,  y por debajo de este colocar apilados los paneles `Mapas`, `MDT(DEM)`, `Enrutamiento`, y `Bases de Datos`, tal y como se muestra en la imagen. También puedes colocar la Barra de Herramientas a la izquierda.
 
 ![QMS PANELES](images/DocAdv/InstallGuiPanelEs.jpg "QMS Paneles GUI")
 
@@ -201,12 +201,12 @@ _En este paso vamos a indicarle a QMS en que carpetas guardamos los mapas y QMS 
 * Sitúa el cursor en el panel `Mapas` y haz click con el botón derecho sobre el espacio vacío.
 * Se abre un menú:  elige "Configurar Rutas de Mapas" 
 * Pincha el icono `+` para añadir las carpetas en las que almacenas los mapas.
-    * _Siguiendo la estructura de esta guía añadiríamos las carpetas:_ `GARMIN-IMG` , `WMTS-TMS` , `MBTILES` ,`ECW`,`JNX`, y `RMAP`.
+    * _Siguiendo la estructura de esta guía añadiríamos las carpetas:_ `GARMIN-IMG` , `WMTS-TMS` , `MBTILES` , `ECW`, `JNX`, y `RMAP`.
 * En el panel de mapas aparecen ahora los mapas disponibles, acompañados de un icono que indica el tipo de mapa.
 * Los mapas raster en formatos tales como `.MBTILES`   `.TIFF` `.ECW` no aparecen en la lista directamente sino que lo hacen a través de un fichero raster virtual `.VRT`. No te asustes, un fichero .VRT es básicamente una lista de mapas, ocupa muy pocos Kb, y QMS tiene un asistente para generar estos ficheros fácilmente:
     * Abrimos en el _Menú Herramientas_ el _Asistente VRT_ y se abre una nueva ventana
     * Pinchando en la carpeta VERDE seleccionamos los ficheros de origen. Puedes probar con algún `.MBTILES`   `.TIFF` o `.ECW` que tengas por ahí. 
-    * Pinchando en el icono de la carpeta AZUL le indicamos la ruta al fichero `VRT`que vamos a crear y su nombre (la extensión `.vrt` se añade automáticamente). Habitualmente querremos guardarlo en la misma carpeta que los mapas que lo forman.
+    * Pinchando en el icono de la carpeta AZUL le indicamos la ruta al fichero `VRT` que vamos a crear y su nombre (la extensión `.vrt` se añade automáticamente). Habitualmente querremos guardarlo en la misma carpeta que los mapas que lo forman.
     * El apartado de `opciones avanzadas` es para casos especiales y normalmente se deja en blanco. 
     * Pulsamos en `Comenzar` y la ventana muestra el progreso. El proceso es muy rápido y en segundos tendremos creado el nuevo .VRT .
     * Finalmente hacemos click derecho sobre el panel de mapas y elegimos `Recargar Mapas`. La lista de mapas se refresca y aparece disponible el nuevo .VRT.
@@ -218,19 +218,19 @@ El proceso es idéntico al de las carpetas de mapas.
 * Sitúa el cursor sobre el espacio vacío en el panel `MDT (DEM)` y haz click con el botón derecho sobre el espacio vacío.
 * Se abre un menú:  elige "Configurar Rutas a los DEM"
 
-* _Siguiendo la estructura de esta guía añadiríamos las carpetas:_ `DEM`,`Viewfinder3` , `Viewfinder1` , `IGN-MDT05` , y  `IGN-MDT25`
+* _Siguiendo la estructura de esta guía añadiríamos las carpetas:_ `DEM`, `Viewfinder3` , `Viewfinder1` , `IGN-MDT05` , y  `IGN-MDT25`
 
 De igual forma QMS también carga los archivos DEM a través de un fichero virtual `.VRT`
 
-* Abre en el _Menú Herramientas_ el _Asistente VRT_, elige como origen `IGN-MDT25_Peninsula.tiff` y crea su correspondiente `VRT`en la misma carpeta `DEM`.
+* Abre en el _Menú Herramientas_ el _Asistente VRT_, elige como origen `IGN-MDT25_Peninsula.tiff` y crea su correspondiente `VRT` en la misma carpeta `DEM`.
 
-Una de las ventajas del `VRT`es que puedes agrupar virtualmente varios ficheros de origen en un `VRT` y luego se maneja ese`VRT` como un fichero único. Para poder agruparlos deben tener el mismo Sistema de Referencia (Proyección/Datum) y ser de la misma fuente (p. ej. no mezclar los del IGN con otros).
+Una de las ventajas del `VRT` es que puedes agrupar virtualmente varios ficheros de origen en un `VRT` y luego se maneja ese `VRT` como un fichero único. Para poder agruparlos deben tener el mismo Sistema de Referencia (Proyección/Datum) y ser de la misma fuente (p. ej. no mezclar los del IGN con otros).
 Aquí tienes un ejemplo paso a paso utilizando los ficheros de ViewfinderPanoramas de resolucion 1 arc sec correspondientes al Pirineo:
 ![QMS DEM ASISTENTE](images/DocAdv/InstallDem2VrtEs.jpg "Asistente VRT - DEM")
 
 * Menu Herramientas - Asistente VRT
 * Pincha en el icono de la carpeta VERDE y selecciona los 22 ficheros `.hgt` de la carpeta `/CARTO/DEM/Viewfinder1/Pirineo` que has descargado para la zona del Pirineo.(Utiliza la tecla Mayusc. para hacer la selección múltiple)
-* Pincha en el icono de la carpeta AZUL para indicar la ruta y el nombre del fichero `VRT`que vamos a crear : Elige la carpeta `Viewfinder1` y el nombre  `VF1_Pirineos` (la extensión `.vrt` se añade automáticamente). 
+* Pincha en el icono de la carpeta AZUL para indicar la ruta y el nombre del fichero `VRT` que vamos a crear : Elige la carpeta `Viewfinder1` y el nombre  `VF1_Pirineos` (la extensión `.vrt` se añade automáticamente). 
 * Pulsa en _Comenzar_ y la ventana muestra el progreso. El proceso es muy rápido y en segundos tendremos creado el nuevo .VRT que ya aparecerá en la lista del panel `MDT(DEM)`.
 * A partir de ahora ya podemos manejar los datos DEM del Pirineo como un único fichero gracias al `.vrt`. que solo ocupa 10 Kb, y sin necesidad de crear un único y pesado mosaico raster. Además si recibimos una actualización de una de las 22 partes bastará con sustituir el fichero `.hgt` antiguo por el nuevo y nuestro fichero `.vrt` reflejará el cambio sin necesidad de volver a generarlo. 
 
@@ -254,7 +254,7 @@ Sin embargo si ya has descargado el archivo [Routino_IBERIA_202012.zip](https://
 * Pincha el icono de la carpeta azul y elige la carpeta `CARTO\Routino` .
 * Abre la lista desplegables de Bases de datos disponibles y elige `Iberia_201902`.
 * A partir de ahora ya se puede usar la opción  de ruteo Automático al crear/modificar tracks o rutas dentro del área cubierta por la base de datos `Iberia_201902`.
-* El resto de desplegables sirve para indicar los criterios de enrutamiento. Para este ejemplo elige el perfil `A pie`y el modo  `Más corto`       
+* El resto de desplegables sirve para indicar los criterios de enrutamiento. Para este ejemplo elige el perfil `A pie` y el modo  `Más corto`       
 
 Una vez realizados estos pasos ya tienes listo QMS para comenzar la parte más divertida.
 
@@ -296,9 +296,9 @@ El mapa se colocara en la parte de arriba de la lista en segunda posición. En l
 
 ### Trabajar con varias Vistas de Mapa
 * Es posible tener varias Vistas de mapas abiertas simultáneamente. Puedes alternar entre una y otra , pero las vistas no se sincronizan al desplazar el mapa. Esto es especialmente útil cuando estás trabajando en proyectos de zonas diferentes (una vista guardada para Alpes, otra para Pirineos,etc).
-* Haz click en menú`Ver - Duplicar vista de mapa` para crear un duplicado de la vista actual. En el Panel `Mapas` verás una nueva pestaña `Vista 2`. Activa ahora el mapa `ESP IGN Ortofoto`, (este es un mapa raster online necesitas estar conectado a internet)
-* Pincha en la lista sobre `ESP IGN Ortofoto`y  arrastralo hacia arriba de forma que quede el segundo (después de `ESP IGN Topografico`). Opcionalmente puedes hacer click en el triangulo junto a su nombre y modificar su transparencia con el control deslizante.
-* Ya tienes la `Vista1`con el mapa topográfico  y la `Vista 2` con la ortofoto como base y los mapas vectoriales superpuestos.   
+* Haz click en menú `Ver - Duplicar vista de mapa` para crear un duplicado de la vista actual. En el Panel `Mapas` verás una nueva pestaña `Vista 2`. Activa ahora el mapa `ESP IGN Ortofoto`, (este es un mapa raster online necesitas estar conectado a internet)
+* Pincha en la lista sobre `ESP IGN Ortofoto` y  arrastralo hacia arriba de forma que quede el segundo (después de `ESP IGN Topografico`). Opcionalmente puedes hacer click en el triangulo junto a su nombre y modificar su transparencia con el control deslizante.
+* Ya tienes la `Vista1` con el mapa topográfico  y la `Vista 2` con la ortofoto como base y los mapas vectoriales superpuestos.   
 * Haz click en el menú `Archivo - Guardar vista de mapa`. Indica el nombre y carpeta en el que quieres guardar la vista de mapa. Usa la carpeta `CARTO/QMS-Vistas` que habias creado anteriormente. Esto guarda la composición actual de forma que puedes cerrarla y recuperarla en otro momento sin tener que empezar de cero, por lo que es recomendable ponerle un nombre descriptivo.  
 * Tanto el Panel `MDT (DEM)` como el Panel `Mapa` muestran una pestaña por cada Vista de mapa que tengas abierta. De esta forma se pueden activar/desactivar de forma independiente diferentes Mapas y DEM vinculados a cada Vista de mapa.
 
@@ -319,19 +319,19 @@ _Este paso requiere haber configurado previamente las carpetas DEM como se ha ex
     * Aplicar un sombrado de relieve.
     * Colorear las pendientes [(+ info)](https://www.mendiak.net/viewtopic.php?f=33&t=45214#p604256 "Colorea las pendientes para evaluar el riesgo de alud").
     * Limitar en que rangos de zoom se aplican estos sombreados. 
-	
+ 
 #### Uso de un MDT (DEM) online
 
 * QMapShack también puede conectarse a un __DEM online__. Esto es muy práctico para consultar alturas o aplicar alturas a un track sin tener que descargar y alamcenar Gb y Gb de datos. El uso de DEMs online es muy sencillo y se explica con todo detalle en este [este tutorial](https://www.mendiak.net/viewtopic.php?f=529&t=58079). 
 * El uso de DEMs online es complementario al de los DEMs descargados en tu PC
 
     * Son mejores los DEMS locales descargados en tu PC:
-         * Para las zonas que mas usas
-         * Cuando haces un uso intensivo de sombreado de relieve y coloreado de pendientes en zonas amplias
+        * Para las zonas que mas usas
+        * Cuando haces un uso intensivo de sombreado de relieve y coloreado de pendientes en zonas amplias
 
     * Son prácticos los DEMS online:
-         * Para consultar algo fuera de tu zona habitual si no tienes su DEM descargado en el PC
-         * Para dibujar un track con mayor precision sin haberte bajado Gb y Gb de un DEM de toda la Peninsula a 5x5m
+        * Para consultar algo fuera de tu zona habitual si no tienes su DEM descargado en el PC
+        * Para dibujar un track con mayor precision sin haberte bajado Gb y Gb de un DEM de toda la Peninsula a 5x5m
      
 
 ### Ejemplo de uso de Vistas con mapas y DEMs
@@ -339,18 +339,18 @@ _Este paso requiere haber configurado previamente las carpetas DEM como se ha ex
 Vamos con un ejemplo que nos sirve de repaso de lo visto hasta ahora:
 
 * Abre una nueva Vista de Mapa vacía (Menu Ver - Añadir Vista de Mapa)
-* Abre la pestaña `Mapas` y activa el mapa `ESP-alternativaslibres`	
+* Abre la pestaña `Mapas` y activa el mapa `ESP-alternativaslibres`
     * Es posible que no veas nada, es por que no estás en el ámbito que cubre el mapa.
     * Para situarte haz doble click sobre el track *Vuelta-Pacino*. La Vista de Mapa ya muestra el área geográfica de este track.
 * Haz doble click sobre el nombre del mapa `ESP-alternativaslibres`. Se muestran sus opciones de visualización.
     * Pon el detalle en 2.
     * Pincha en el icono de la carpeta azul para aplicare un TYP y selecciona el archivo `ES-AL-M4.typ` . El aspecto del mapa vectorial cambia al instante.
-    * Abre el Menú `Ver`y asegúrate de que `Texto del POI`y `Mostrar descripción emergente...` estén activados.
+    * Abre el Menú `Ver` y asegúrate de que `Texto del POI` y `Mostrar descripción emergente...` estén activados.
 * Abre la pestaña `DEM(MDT)` y activa `VF1-Pirineo` (click derecho - Activar)
 * Una vez activado haz doble click sobre su nombre. Se muestran las opciones de visualización.
 * Marca la casilla `Sombreado`. Se activa el sombreado de relieve. Puedes controlar su intensidad con la barra deslizante.
-* Ya tienes la clásica vista de mapa Garmin con sombreado de relieve. Guárdala en la carpeta `QMS-Vistas`y ponle de nombre *Alternativas-DEM*. ( Menú Archivo - Guardar Vista)
-* Cierra ahora esta vista pinchando la `X`en su pestaña, como ya la tienes guardada puedes recuperarla con toda su configuración siempre que quieras.
+* Ya tienes la clásica vista de mapa Garmin con sombreado de relieve. Guárdala en la carpeta `QMS-Vistas` y ponle de nombre *Alternativas-DEM*. ( Menú Archivo - Guardar Vista)
+* Cierra ahora esta vista pinchando la `X` en su pestaña, como ya la tienes guardada puedes recuperarla con toda su configuración siempre que quieras.
 * Pruébalo: En el menú  Archivo pincha Cargar Vista de Mapa. Elige *Alternativas-DEM* y acepta. Se abre la Vista de Mapa con la configuración de Mapas y DEM completa.
 
 ### Hacer zoom y mover el mapa
@@ -365,7 +365,7 @@ Vamos con un ejemplo que nos sirve de repaso de lo visto hasta ahora:
 * Además prueba estas combinaciones de teclas:
     *  `Ctrl + D` para ocultar / mostrar los paneles.
     *  `F11`  para entrar /salir en el modo de pantalla completa.
-	       
+       
 * Puedes utilizar cualquiera de esas opciones en todo momento  sin que se interrumpa la tarea en curso, por ejemplo, mientras dibujas un track.
 
 ### Dibujar un track nuevo     
@@ -382,7 +382,7 @@ _En este ejemplo vamos a dibujar un nuevo track circular con inicio y final en S
 
 * Pulsa `A` para probar ahora el modo Auto-enrutamiento. (Para que funcione es necesario haber instalado los datos de enrutamiento como se ha explicado previamente. Asegúrate de que en el panel `Enrutamiento`  tienes marcado el perfil `A pie` )
 * Coloca el cursor sobre el punto de destino (puede ser el punto final o un punto de paso).
-QMS calcula el itinerario de acuerdo a la configuración que has elegido en el panel `Enrutamiento`y lo presenta en el mapa. Para validar pulsa el botón izquierdo y los puntos quedan incorporados al track. 
+QMS calcula el itinerario de acuerdo a la configuración que has elegido en el panel `Enrutamiento` y lo presenta en el mapa. Para validar pulsa el botón izquierdo y los puntos quedan incorporados al track. 
 
 * Pulsa consecutivamente sobre los puntos de paso que te interesen para guiar el trazado. En este ejemplo si pulsas consecutivamente sobre _Respomuso, Bachimaña, Casa de Piedra,_ y de nuevo _Sallent,_  habrás completado el track circular con tan solo 5 clicks. 
 
@@ -410,7 +410,7 @@ QMS calcula el itinerario de acuerdo a la configuración que has elegido en el p
 
 ### Trabajar con Proyectos y con Bases de Datos
 
-* El panel `Espacio de Trabajo` está dedicado a los **Proyectos**, que típicamente se corresponderán con ficheros GPX.  Es la mesa de trabajo en la que retocamos tracks, waypoints, etc. Los Proyectos pueden guardarse físicamente en nuestro PC en formato `.gpx`o `.qms`
+* El panel `Espacio de Trabajo` está dedicado a los **Proyectos**, que típicamente se corresponderán con ficheros GPX.  Es la mesa de trabajo en la que retocamos tracks, waypoints, etc. Los Proyectos pueden guardarse físicamente en nuestro PC en formato `.gpx` o `.qms`
 
 * El panel `Bases de Datos` está dedicado a las **Bases de Datos** (en adelante DB, abreviatura de DataBase). Es nuestro almacén,  y el contenido de esas DB puede usarse para mostrar los datos como una capa sobre el mapa, o también para pasar tracks o waypoints a nuestros Proyectos GPX. Físicamente cada base de datos se guarda en nuestro PC en un fichero formato `SQLite` con la extensión `.db` 
 
@@ -429,7 +429,7 @@ Vamos a probarlo con la DB que has descargado en los datos de ejemplo...
 * Situate sobre la la parte **vacía** del panel `Base de Datos`,  abre el menú contextual con Click derecho, y pincha `+ Añadir Base de Datos`.
 
 * Aparece un dialogo donde escribimos el nombre con el que QMS identificará la DB este es el nombre que se mostrará en el panel `Bases de Datos`, en este ejemplo *PIRINEOS* . 
-* Marca la opción formato `SQLite` y pincha sobre el icono de la carpeta azul para indicar la ubicación del fichero `.db`que queremos abrir. En este ejemplo la carpeta `/CARTO/Databases` y el fichero `Pirineos.db`  Aceptamos para cerrar los diálogos y la nueva DB aparece en el panel.
+* Marca la opción formato `SQLite` y pincha sobre el icono de la carpeta azul para indicar la ubicación del fichero `.db` que queremos abrir. En este ejemplo la carpeta `/CARTO/Databases` y el fichero `Pirineos.db`  Aceptamos para cerrar los diálogos y la nueva DB aparece en el panel.
 
 * Esta base de datos contine los waypoints de cimas, lagos, y collados ordenados en carpetas. Marcando (X) la casilla junto al icono de la carpeta se activa una referencia a la misma en el `Espacio de trabajo`, y su contenido se muestra ahora en el mapa como una capa.
 
@@ -443,7 +443,7 @@ Vamos a probarlo con la DB que has descargado en los datos de ejemplo...
 
 *  Aparece un dialogo donde escribimos el nombre con el que QMS identificará la DB este es el nombre que se mostrará en el panel `Bases de Datos`, en este ejemplo *MIS_TRACKS* . 
 
-* Marca la opción formato `SQLite` y pincha sobre el icono de la carpeta azul para indicar la ubicación del archivo `.db`en el que se escribiran físicamente los datos. En este ejemplo la carpeta `/CARTO/Databases` y el archivo `Mis_tracks.db`  Aceptamos para cerrar los diálogos y la nueva DB aparece en el panel.
+* Marca la opción formato `SQLite` y pincha sobre el icono de la carpeta azul para indicar la ubicación del archivo `.db` en el que se escribiran físicamente los datos. En este ejemplo la carpeta `/CARTO/Databases` y el archivo `Mis_tracks.db`  Aceptamos para cerrar los diálogos y la nueva DB aparece en el panel.
 
 * Vamos a crear ahora la estructura de carpetas. Hay tres tipos de carpetas y QMS las diferencia por colores:
  
