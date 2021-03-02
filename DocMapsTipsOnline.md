@@ -84,13 +84,13 @@ For more information compare also the page ["Frequently Asked Questions - Maps"]
 
 | Country | Regions | Remarks |
 |---------|---------|---------|
-|World   |[various in package 1](#user-content-sources-of-wmts-and-tms-map-files)| Strava heatmaps, maps based on OpenStreetmap |
-|Europe  |[various in package 1](#user-content-sources-of-wmts-and-tms-map-files)|  maps based on OpenStreetmap|
-|Austria |[various in package 1](#user-content-sources-of-wmts-and-tms-map-files)|  maps based on OpenStreetmap and other Austrian servers|
+|World   |[various in package 1](#user-content-sources-of-wmts-and-tms-map-files)| Strava heatmaps, maps based on OpenStreetMap |
+|Europe  |[various in package 1](#user-content-sources-of-wmts-and-tms-map-files)|  maps based on OpenStreetMap|
+|Austria |[various in package 1](#user-content-sources-of-wmts-and-tms-map-files)|  maps based on OpenStreetMap and other Austrian servers|
 |Belgium |[list of WMTS services with data for Belgium and wordwide](https://gitlab.com/GIS-projects/Belgium-WMTS), [IGN](http://www.ngi.be/cartoweb/1.0.0/WMTSCapabilities.xml) | topo map |
 |Czech Republic|[MTBMap.cz in package 1](#user-content-sources-of-wmts-and-tms-map-files)| mountain bike |
 |France  |[IGN](#user-content-wmts-configuration-for-french-ign-maps), [BRGM](#user-content-use-wms-server-as-tms-server)| IGN, geological service |
-|Germany |[various in package 1](#user-content-sources-of-wmts-and-tms-map-files), [North Rhine-Westphalia](#user-content-use-wms-server-as-tms-server) | maps based on OpenStreetmap and some German servers |
+|Germany |[various in package 1](#user-content-sources-of-wmts-and-tms-map-files), [North Rhine-Westphalia](#user-content-use-wms-server-as-tms-server) | maps based on OpenStreetMap and some German servers |
 |Italy   |[Italy](#user-content-use-arcgis-server-as-tms-server)| topo map|
 |Norway  |[Norway](#user-content-tms-configuration-for-norwegian-topo-maps)| topo map|
 |Spain   |[various in package 2](#user-content-sources-of-wmts-and-tms-map-files), [IGN](#user-content-use-wmts-server-as-tms-server) [Spain orthophotos](#user-content-tms-for-spanish-orthophoto-maps)| various Spanish servers |
@@ -101,7 +101,7 @@ For more information compare also the page ["Frequently Asked Questions - Maps"]
 Some ready made WMTS and TMS files for different regions and for different purposes can be downloaded from the Internet (unpack the ZIP files and copy all files to a QMS map path):
 
 * [Package 1 (contributed by Emi):](http://www.mtb-touring.net/qms/onlinekarten-einbinden/) Most of the offered maps are based on OpenStreetMap data. They reflect different areas of interest and use different map servers.
-    * OSM Base: hikebikemap, humanitarian, landscape, openstreetmap (Mapnik, German & French style), opencyclemap, oepnvkarte (German public transport), outdoors, skobbler, OSM Topo, World Topo (Esri), Alpenkarte (alps map), 4UMaps.eu, MTBMap.cz (Czech mountain bike map), Reit- und Wanderkarte (hike and horse ride map for Germany), Maptoolkit, maps.refuge.info
+    * OSM Base: hikebikemap, humanitarian, landscape, OpenStreetMap (Mapnik, German & French style), opencyclemap, oepnvkarte (German public transport), outdoors, skobbler, OSM Topo, World Topo (Esri), Alpenkarte (alps map), 4UMaps.eu, MTBMap.cz (Czech mountain bike map), Reit- und Wanderkarte (hike and horse ride map for Germany), Maptoolkit, maps.refuge.info
     * Waymarkedtrails: Inlineskating, mountain biking, cycling, horse riding, hiking, winter sports
     * Overlay: Hillshading, openrailwaymap, openseamap
     * Strava: Running & cycling heatmap, water & winter sports heatmap
@@ -222,7 +222,7 @@ function convert(z1,x1,y1)
 In most cases the request will work as expected, even though the native projection wouldn't be epsg:3857 (Web Mercator).
 
 For documentation of the `export` command refer to the
-[ArcGis Export map service reference](https://developers.arcgis.com/rest/redirect/?page=#/Export_Map/02r3000000v7000000/).
+[ArcGIS Export map service reference](https://developers.arcgis.com/rest/redirect/?page=#/Export_Map/02r3000000v7000000/).
 
 
 ### Use MapProxy to access many maps as TMS

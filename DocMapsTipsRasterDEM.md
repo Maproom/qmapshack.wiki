@@ -150,7 +150,7 @@ Here is a sample TMS file for the contour line layer from [OpenSnowMap](http://w
  <Layer idx="0">
      <ServerUrl>http://www.opensnowmap.org/opensnowmap-overlay/%1/%2/%3.png</ServerUrl>
  </Layer>
- <Copyright>Openstreetmap contributors | Rendering: www.opensnowmap.org | DEM: ASTER GDEM is a product of METI and NASA
+ <Copyright>OpenStreetMap contributors | Rendering: www.opensnowmap.org | DEM: ASTER GDEM is a product of METI and NASA
 SRTM V4.1 from CGIAR-CSI EU-DEM: Produced using Copernicus data and information funded by the European Union </Copyright>
 </TMS>
 
@@ -210,7 +210,7 @@ _Remarks:_
 
 * Depending on the Windows 10 system installation an error message from GDAL might be shown informing that the file `ogr_MSSQLSpatial.dll` can't be found. The reason for this error is a missing Microsoft `sqlncli11.dll`. To resolve this error download the [installation package](https://www.microsoft.com/en-us/download/details.aspx?id=50402) for this DLL file from the Microsoft server and install it (click red `Download` button, select the file `ENU\x64\sqlnclimsi`, and click the `Next` button to start the download). After this additional installation step, the error doesn't occur anymore.
 * WCS version 2.0.1 is supported only starting with GDAL 2.3 which might not be installed on your system (QMS 1.12.0 for Windows is currently compiled with GDAL 2.3). Anyway, you can try to write the WCS file with default version 1.0.0 and usually it will run.
-* The first time you use a basic WCS file GDAL will query the WCS server and then it will re-write your basic WCS file converting it into a longer one with more parameters. Advanced users can edit and tune this longer WCS file to choose some parameters when available (e.g. the DEM format: ASCII, Geotiff,... or the SRS).
+* The first time you use a basic WCS file GDAL will query the WCS server and then it will re-write your basic WCS file converting it into a longer one with more parameters. Advanced users can edit and tune this longer WCS file to choose some parameters when available (e.g. the DEM format: ASCII, GeoTIFF,... or the SRS).
 * A complete example WCS file can be downloaded [here](Downloads/ESP_IGN-MDT25.wcs).
 
 

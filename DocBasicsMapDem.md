@@ -97,7 +97,7 @@ A Web Map Tile Service (WMTS) is a standard protocol for serving pre-rendered ge
 
     http://<server_address>/<optional_path>/1.0.0/WMTSCapabilities.xml
 
-For example there is a variety of free worldwide WMTS map from [Arcgis](http://services.arcgisonline.com/arcgis/rest/services). The capability sheet of the topo map can be found at:
+For example there is a variety of free worldwide WMTS map from [ArcGIS](http://services.arcgisonline.com/arcgis/rest/services). The capability sheet of the topo map can be found at:
 
     http://services.arcgisonline.com/arcgis/rest/services/World_Topo_Map/MapServer/WMTS/1.0.0/WMTSCapabilities.xml
 
@@ -107,7 +107,7 @@ Or satellite images:
 
 To use the map you download the XML file and rename it, let's say: _World_Topo.wmts_. Move the file into QMapShack's map path and you can use the map online.
 
-For some servers, the "capabilities" XML sheet may need some hand tuning (comparing with the above working ones from Arcgis may greatly help in fixing it). For example, there is some detailed info about French IGN WMTS server in the ["maps tips & tricks"](DocMapsTipsOnline) section.
+For some servers, the "capabilities" XML sheet may need some hand tuning (comparing with the above working ones from ArcGIS may greatly help in fixing it). For example, there is some detailed info about French IGN WMTS server in the ["maps tips & tricks"](DocMapsTipsOnline) section.
 
 If your WMTS provider needs some custom HTTP headers you can specify them in the XML file :
 
@@ -240,7 +240,7 @@ pause
 Double-click the .cmd file to start tileserver, you should get something like this as output:
 
 ```bat
-MapsforgeSrv - a mapsforge tile server
+MapsforgeSrv - a Mapsforge tile server
 no port given, using 8080
 Map file: baden-wuerttemberg_ML.map
 Theme: OSMARENDER

@@ -365,7 +365,7 @@ the user can load tiles of online maps as well as some other map formats and sav
 For details check the [MOBAC Wiki](https://mobac.sourceforge.net/wiki/index.php/Main_Page "MOBAC wiki main page").
 
 The proprietary Mapsforge vector map format, which is rather popular on mobile phones, can be read by the latest version of MOBAC.
-After converting a mapsforge map to a GEMF map with MOBAC, the GEMF map can be loaded with QMS. _Remark:_ This conversion can take
+After converting a Mapsforge map to a GEMF map with MOBAC, the GEMF map can be loaded with QMS. _Remark:_ This conversion can take
 some time depending on the size and the structure of the map!
 
 The [MAPC2MAPC64 map converter](https://mapc2mapc64.software.informer.com/5.1/ "MAPC2MAC64 map converter") is designed as a 
