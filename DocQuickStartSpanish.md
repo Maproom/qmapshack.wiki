@@ -19,14 +19,14 @@ Prev () | [Home](Home) | [Manual](DocMain) | [Index](AxAdvIndex) | () Next
             * [Uso de un MDT (DEM) online](#uso-de-un-mdt-dem-online)
         * [Ejemplo de uso de Vistas con mapas y DEMs](#ejemplo-de-uso-de-vistas-con-mapas-y-dems)
         * [Hacer zoom y mover el mapa](#hacer-zoom-y-mover-el-mapa)
-        * [Dibujar un track nuevo     ](#dibujar-un-track-nuevo)
+        * [Dibujar un track nuevo](#dibujar-un-track-nuevo)
         * [Crear un Waypoint](#crear-un-waypoint)
         * [Trabajar con Proyectos y con Bases de Datos](#trabajar-con-proyectos-y-con-bases-de-datos)
         * [Copiar datos entre Bases de datos y Proyectos](#copiar-datos-entre-bases-de-datos-y-proyectos)
         * [Conexión con la unidad GPS](#conexión-con-la-unidad-gps)
-            * [Cargar tracks y waypoints al GPS ](#cargar-tracks-y-waypoints-al-gps)
-            * [Descargar tracks y waypoints desde el GPS ](#descargar-tracks-y-waypoints-desde-el-gps)
-        * [Renombrar los tracks y waypoints ](#renombrar-los-tracks-y-waypoints)
+            * [Cargar tracks y waypoints al GPS](#cargar-tracks-y-waypoints-al-gps)
+            * [Descargar tracks y waypoints desde el GPS](#descargar-tracks-y-waypoints-desde-el-gps)
+        * [Renombrar los tracks y waypoints](#renombrar-los-tracks-y-waypoints)
     * [Para saber más](#para-saber-más)
 
 * * * * * * * * * *
@@ -74,7 +74,7 @@ __Datos de elevación DEM / MDT:__
  
 * [IGN-MDT25_Peninsula](https://mega.nz/#!lRNQmCKT!ssCQBzkjp5tDYHfhXr71atNxINiswigov2U148Reln4 "IGN-MDT25_Peninsula"). (572 Mb) Un fichero ünico para toda la Península con los datos del MDT25 (25x25m).
 
-* [Viewfinderpanoramas. Resolución 1 arc second ](http://www.viewfinderpanoramas.org/Coverage%20map%20viewfinderpanoramas_org1.htm "Load DEM data for region"). Estos datos solo están disponibles para algunas zonas de montaña. En esta guía vamos a usar como ejemplo los correspondientes al Pirineo. Haz click sobre el mapa para descargarlos, son dos ficheros `.zip`. (180 Mb aprox)
+* [Viewfinderpanoramas. Resolución 1 arc second](http://www.viewfinderpanoramas.org/Coverage%20map%20viewfinderpanoramas_org1.htm "Load DEM data for region"). Estos datos solo están disponibles para algunas zonas de montaña. En esta guía vamos a usar como ejemplo los correspondientes al Pirineo. Haz click sobre el mapa para descargarlos, son dos ficheros `.zip`. (180 Mb aprox)
 
 
 __Datos de ejemplo__
@@ -82,6 +82,7 @@ __Datos de ejemplo__
 * [QMS-datos-ejemplo.zip](https://mega.nz/#!xEl1wT7D!p8eFAUt7UKs2NuuAvWHGXnnTAnD4EEwUf5qJqwFORqI "QMS-datos-ejemplo.zip") (2 Mb aprox) (RECOMENDADO) Contiene varios archivos que facilitan seguir esta guía paso a paso.
 
 ## Organización de las carpetas de datos y mapas
+
 Es muy recomendable crear una estructura de carpetas para almacenar de forma organizada nuestros mapas y datos siguiendo el esquema que se explica a continuación. Para ahorrarte trabajo puedes [descargar este fichero .zip](https://mega.nz/#!0N0wjQ4C!B2rxoZSUuuBodYw2WbFIwdDUVR1-542kQp7B0A82pAU) que ya contiene la estructura de carpetas recomendada y copiarla en tu PC.
 
 
@@ -156,6 +157,7 @@ Una vez creada la estructura vamos a poner los mapas y datos que hemos descargad
     * Mueve `Pirineos.db` a `CARTO/Databases`
 
 ## Instalación del programa
+
 * Abre la carpeta en la que has descargado todos los ficheros anteriores.
 * Busca el fichero `QMapShack_Install_Windows64bit__1.14.0.exe` y haz doble click sobre el.
 * Confirma la información que muestra la ventana de instalación.
@@ -196,6 +198,7 @@ Una vez creada la estructura vamos a poner los mapas y datos que hemos descargad
 * Inicialmente se muestran algunos avisos de ayuda sobre acciones recomendables a realizar tras el primer arranque del programa. Estos avisos desaparecerán una vez que hayas configurado el programa como se explica a continuación.
 
 ### Configurar carpetas de mapas
+
 _En este paso vamos a indicarle a QMS en que carpetas guardamos los mapas y QMS mostrará siempre una lista con todos los mapas disponibles en dichas carpetas. Esto se hace una sola vez, aunque después siempre podremos modificar esta configuración añadiendo o quitando carpetas a la lista según nos convenga._
 
 * Sitúa el cursor en el panel `Mapas` y haz click con el botón derecho sobre el espacio vacío.
@@ -213,6 +216,7 @@ _En este paso vamos a indicarle a QMS en que carpetas guardamos los mapas y QMS 
     * Notas sobre .VRT: Este proceso lo realizamos una sola vez, y permite mostrar los mapas sin costuras sin necesidad de generar pesados mosaicos. De igual forma permitirá actualizarlos más adelante en cuestión de segundos. 
 
 ### Configurar carpetas DEM
+
 El proceso es idéntico al de las carpetas de mapas.
 
 * Sitúa el cursor sobre el espacio vacío en el panel `MDT (DEM)` y haz click con el botón derecho sobre el espacio vacío.
@@ -237,7 +241,7 @@ Aquí tienes un ejemplo paso a paso utilizando los ficheros de ViewfinderPanoram
 NOTAS sobre los DEM y su fichero .VRT:
 
 * En la lista de DEMs disponibles se mostrará el nombre que hemos puesto al fichero `.vrt` por lo que es muy recomendable que este haga mención a la fuente y a su resolución. Ejemplos: `VF1-Pirineo` , `VF3-Spain`, `MDT05-huso30` 
-*  Para crear un `.vrt` con ficheros `.asc` como los descargados desde el IGN se requieren algunos pasos adicionales. Esta explicado con todo detalle [en este tutorial.](https://www.mendiak.net/viewtopic.php?f=529&t=58023) 
+* Para crear un `.vrt` con ficheros `.asc` como los descargados desde el IGN se requieren algunos pasos adicionales. Esta explicado con todo detalle [en este tutorial.](https://www.mendiak.net/viewtopic.php?f=529&t=58023) 
 
 
 ### Configurar y Activar creación automática de rutas
@@ -295,6 +299,7 @@ El mapa se colocara en la parte de arriba de la lista en segunda posición. En l
  ![QMS Controles Mapas](images/DocAdv/InstallMapControls1Es.jpg "Panel Mapas y Espacio de Trabajo - Controles de visualización")
 
 ### Trabajar con varias Vistas de Mapa
+
 * Es posible tener varias Vistas de mapas abiertas simultáneamente. Puedes alternar entre una y otra , pero las vistas no se sincronizan al desplazar el mapa. Esto es especialmente útil cuando estás trabajando en proyectos de zonas diferentes (una vista guardada para Alpes, otra para Pirineos,etc).
 * Haz click en menú `Ver - Duplicar vista de mapa` para crear un duplicado de la vista actual. En el Panel `Mapas` verás una nueva pestaña `Vista 2`. Activa ahora el mapa `ESP IGN Ortofoto`, (este es un mapa raster online necesitas estar conectado a internet)
 * Pincha en la lista sobre `ESP IGN Ortofoto` y  arrastralo hacia arriba de forma que quede el segundo (después de `ESP IGN Topografico`). Opcionalmente puedes hacer click en el triangulo junto a su nombre y modificar su transparencia con el control deslizante.
@@ -363,8 +368,8 @@ Vamos con un ejemplo que nos sirve de repaso de lo visto hasta ahora:
     * Las teclas de dirección mueven el mapa
 
 * Además prueba estas combinaciones de teclas:
-    *  `Ctrl + D` para ocultar / mostrar los paneles.
-    *  `F11`  para entrar /salir en el modo de pantalla completa.
+    * `Ctrl + D` para ocultar / mostrar los paneles.
+    * `F11`  para entrar /salir en el modo de pantalla completa.
        
 * Puedes utilizar cualquiera de esas opciones en todo momento  sin que se interrumpa la tarea en curso, por ejemplo, mientras dibujas un track.
 
@@ -397,8 +402,8 @@ QMS calcula el itinerario de acuerdo a la configuración que has elegido en el p
 
 * Para **guardar** el trazado pincha en `Guardar como nuevo...` en el menu flotante de la "vista de Mapa". 
     * Te pedirá el nombre del track, en este ejemplo nómbralo `Circular_Bachimaña` 
-    * A continuación nos pide donde lo quieres guardar, puede ser un proyecto ( .gpx) o una base de datos, tanto nueva como existente. 
-    * En este ejemplo, escribe `Bachimaña` en la linea de nuevo proyecto, y elige la opción ` .gpx` . El nuevo proyecto con su track aparece ahora en el `Espacio de Trabajo`
+    * A continuación nos pide donde lo quieres guardar, puede ser un proyecto (.gpx) o una base de datos, tanto nueva como existente. 
+    * En este ejemplo, escribe `Bachimaña` en la linea de nuevo proyecto, y elige la opción `.gpx` . El nuevo proyecto con su track aparece ahora en el `Espacio de Trabajo`
 
 ### Crear un Waypoint
 
@@ -441,7 +446,7 @@ Vamos a probarlo con la DB que has descargado en los datos de ejemplo...
 
 * Situate sobre la la parte **vacía** del panel `Base de Datos`,  abre el menú contextual con Click derecho, y pincha `+ Añadir Base de Datos`.
 
-*  Aparece un dialogo donde escribimos el nombre con el que QMS identificará la DB este es el nombre que se mostrará en el panel `Bases de Datos`, en este ejemplo *MIS_TRACKS* . 
+* Aparece un dialogo donde escribimos el nombre con el que QMS identificará la DB este es el nombre que se mostrará en el panel `Bases de Datos`, en este ejemplo *MIS_TRACKS* . 
 
 * Marca la opción formato `SQLite` y pincha sobre el icono de la carpeta azul para indicar la ubicación del archivo `.db` en el que se escribiran físicamente los datos. En este ejemplo la carpeta `/CARTO/Databases` y el archivo `Mis_tracks.db`  Aceptamos para cerrar los diálogos y la nueva DB aparece en el panel.
 
@@ -493,6 +498,7 @@ Ya tenemos nuestro proyecto de travesía circular completo, con el track y los w
 
 
 ### Conexión con la unidad GPS
+
 _QMapShack puede conectarse directamente con unidades GPS Garmin que soportan modo de almacenamiento masivo. Típicamente los de la serie etrex20 en adelante. Los aparatos con TwoNav son accesibles en modo almacenamiento  masivo._
 
 * Conectamos el GPS al PC con el cable USB. Un nuevo icono de GPS aparece en el panel del `Espacio de Trabajo`, y QMS muestra sobre el mapa todos los tracks contenidos en el GPS. 
@@ -527,7 +533,7 @@ Recuerda:
 
 * Los tracks descargados de nuestro GPS suelen tener nombres poco descriptivos. Habitualmente querremos editar este nombre. 
 
-*  Haz click derecho sobre el track en el `Espacio de Trabajo` y elige `Editar`. Una nueva ventana se abre.
+* Haz click derecho sobre el track en el `Espacio de Trabajo` y elige `Editar`. Una nueva ventana se abre.
 * Junto al nombre aparece un icono con candado cerrado, pincha para abrirlo y de ese modo se habilita la edición.
 * Los campos editables como el nombre aparecen ahora en color azul y subrayados, pinchando sobre ellos ya puedes editarlos directamente.
 
