@@ -782,6 +782,10 @@ ___Basic usage___
             * [Copy POIs to waypoints](DocGisItemsPOI#user-content-copy-pois-to-waypoints)
                 1. POI|copy to waypoint
         
+            * [Differences between waypoints and POIs](#user-content-differences-between-waypoints-and-pois)
+                1. POI|compared with waypoint
+                1. Waypoint|compared with POI
+                
         * [Areas](DocGisItemsArea)
             1. Area|definition
             

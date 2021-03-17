@@ -7,7 +7,7 @@
     * [Introduction](#user-content-introduction)
     * [Load and display POIs](#user-content-load-and-display-pois)
     * [Copy POIs to waypoints](#user-content-copy-pois-to-waypoints)
-
+    * [Differences between waypoints and POIs](#user-content-differences-between-waypoints-and-pois)
 
 * * * * * * * * * * 
 
@@ -18,7 +18,13 @@ _(Valid from commit e9e80b6d - 2021-01-04 17:47:21 +0100)_
 
 ## Introduction
 
-When planning outdoor activities, POI (**P**oints **O**f **I**nterest like restaurants, bus stops, supermarkets, ...) are an important source of information. You can find various POI sources on the Internet. Some of the best known are offered by [Mapsforge][Mapsforge] and [GWDG][OpenAndroMaps], which are based on [OpenStreetMap][OSM] data. There, large POI files in [SQLite][SQLite] format are made available for many countries. POI files from other sources, like [PocketNavigation][POIPocketNav] or [GPS Data Team][POIGPSData], are not considered in this section.
+When planning outdoor activities, POI (**P**oints **O**f **I**nterest like restaurants, bus stops, supermarkets, ...) are an important source of information. 
+QMS can handle POIs coming from 2 sources:
+
+* POIs contained in vector maps (for more information see section ["How to create waypoint from POI in map?"](POI2WPTvec)  
+* POIs contained in POI files (discussed in this page)
+
+You can find various POI sources on the Internet. Some of the best known are offered by [Mapsforge][Mapsforge] and [GWDG][OpenAndroMaps], which are based on [OpenStreetMap][OSM] data. There, large POI files in [SQLite][SQLite] format are made available for many countries. POI files from other sources, like [PocketNavigation][POIPocketNav] or [GPS Data Team][POIGPSData], are not considered in this section.
 
 POIs are GIS data objects with a given geographic position, category and other data (name, address, ...).
 
@@ -83,6 +89,8 @@ Copying of POIs is carried out on a map and is similar to copying waypoints:
 
     ![selected POIs][SelPOI]
     
+The name of such a waypoint is taken from one of the OSM name tags of the POI. The description of the waypoint shows the OSM tags used in the POI.
+    
 Both variants of POI copying use a special rule for assigning icons to the created waypoints:
 
 * If the icons of the copied POIs are available as waypoint icons, then assign the icons to the waypoint.
@@ -93,6 +101,25 @@ Both variants of POI copying use a special rule for assigning icons to the creat
 The following window is used for making this decision:
 
 ![select icons][SelIcons] 
+
+## Differences between waypoints and POIs
+
+Waypoints and routes are not synonyms in QMS although they have some common features.
+
+| Feature | Waypoint | POI | Remark |
+|---------|:----------:|:-----:|--------|
+| name    |    ✔    |   ✔    |        |
+| location/position | ✔  |  ✔ | |
+| description |  ✔ |  ✔ | |
+| icon |  ✔ | ✔  | |
+| displayed in map window |  ✔ | ✔  | POIs must be selected for display |
+| QMS project member |  ✔ |  ✖ | waypoints don't exist outside QMS projects|
+| can be edited |  ✔ | ✖  | |
+| can be saved | ✔  |  ✖   | |
+| can be deleted | ✔  | ✖  | |
+| can be copied to waypoint | (✖)   | ✔  | |
+| sources | GPX and similar files, QMS, GPS receivers, POIs  | vector maps, POI files| |
+
 
 
 [SelectPOIs]:     images/icons/MimePoiPOIActive.png                                        "Select POIs on map"
@@ -107,6 +134,7 @@ The following window is used for making this decision:
 
 [MapWndSetup]:    AdvSetup#user-content-map-and-dem-setup                                  "Setup of map and DEM"
 [SearchInMap]:    DocDataSearch#user-content-data-selection-and-handling-in-map-views      "Data selection in map window"
+[POI2WPTvec]:     DocFaqHandling#user-content-how-to-create-waypoint-from-poi-point-of-interest-in-map "Create WPT from POI (vector map)"
 
 [Mapsforge]:      http://download.mapsforge.org/pois/europe/                               "Mapsforge POI collection"
 

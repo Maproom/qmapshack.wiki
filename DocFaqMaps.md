@@ -960,7 +960,7 @@ The placeholder `URL` is to be replaced by a complete URL. All values required f
 
 A complete WMS URL is built by choosing values for the following URL parameters:
 
-* The value of the attribute `xlink:href` in the `GetMap/.../OnlineResource` tag (line 4) as server address. _Attention:_ There must be exactly one question mark at the end of this value. If there is a question mark within this value, then drop everything following this question mark.
+* The value of the attribute `xlink:href` in the `GetMap/.../OnlineResource` tag (line 4) as server address. _Attention:_ There must be exactly one question mark at the end of this value. If there is a question mark within this value, then avoid repeated name-value pairs.
 * SERVICE: must be `WMS`.
 * VERSION: must be either `1.1.0` or `1.3.0`. This is the value of the attribute `version` of the `WMS_Capabilities` tag (line 1).
 * REQUEST: must be `GetMap`.

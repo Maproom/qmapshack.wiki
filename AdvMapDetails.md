@@ -180,7 +180,7 @@ Recommended (default) settings are:
 
 * _for map rendering:_ projection: Mercator, datum: WGS_1984, used setup string (`Proj.4` format):
 
-        +proj=merc +a=6378137.0000 +b=6356752.3142 +towgs84=0,0,0,0,0,0,0,0 +units=m +no_defs
+        +proj=merc +a=6378137.0000 +b=6356752.3142 +towgs84=0,0,0,0,0,0,0 +units=m +no_defs
         
 * _for grid display:_  projection: lon/lat (geographical coordinates), datum: WGS_1984, used setup string (`Proj.4` format):
 
@@ -216,7 +216,7 @@ Some properties of coordinate systems are illustrated in the following images us
 * _Map setting changed to UTM, zone 32, grid settings unchanged:_
     * new map setting:
     
-            +proj=utm +zone=32  +a=6378137.0000 +b=6356752.3142 +towgs84=0,0,0,0,0,0,0,0 +units=m  +no_defs
+            +proj=utm +zone=32  +a=6378137.0000 +b=6356752.3142 +towgs84=0,0,0,0,0,0,0 +units=m  +no_defs
             
     * grid coordinates are still longitude and latitude
     * map coordinates are UTM (northing/easting)
@@ -232,7 +232,7 @@ Some properties of coordinate systems are illustrated in the following images us
 * _Map setting changed to UTM, zone 32, grid changed to UTM, zone 32:_  
     * new grid setting:
     
-            +proj=utm +zone=32  +a=6378137.0000 +b=6356752.3142 +towgs84=0,0,0,0,0,0,0,0 +units=m  +no_defs
+            +proj=utm +zone=32  +a=6378137.0000 +b=6356752.3142 +towgs84=0,0,0,0,0,0,0 +units=m  +no_defs
             
     * grid coordinates are UTM (northing/easting)       
     * map coordinates are UTM (northing/easting) and equal to grid coordinates
