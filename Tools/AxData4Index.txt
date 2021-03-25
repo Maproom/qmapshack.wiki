@@ -778,11 +778,13 @@ ___Basic usage___
             * [Introduction](DocGisItemsPOI#user-content-introduction)
             * [Load and display POIs](DocGisItemsPOI#user-content-load-and-display-pois)
                 1. POI|load POI file
+                1. POI|load from GPX file
+                1. GPX file|load as POI file
 
             * [Copy POIs to waypoints](DocGisItemsPOI#user-content-copy-pois-to-waypoints)
                 1. POI|copy to waypoint
         
-            * [Differences between waypoints and POIs](#user-content-differences-between-waypoints-and-pois)
+            * [Differences between waypoints and POIs](DocGisItemsPOI#user-content-differences-between-waypoints-and-pois)
                 1. POI|compared with waypoint
                 1. Waypoint|compared with POI
                 

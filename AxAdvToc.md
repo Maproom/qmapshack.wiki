@@ -304,6 +304,7 @@ ___Do not edit - automatically created from DocMain!___
             * [Introduction](DocGisItemsPOI#user-content-introduction)
             * [Load and display POIs](DocGisItemsPOI#user-content-load-and-display-pois)
             * [Copy POIs to waypoints](DocGisItemsPOI#user-content-copy-pois-to-waypoints)
+            * [Differences between waypoints and POIs](DocGisItemsPOI#user-content-differences-between-waypoints-and-pois)
         * [Areas](DocGisItemsArea)
             * [Create area](DocGisItemsArea#user-content-create-area)
             * [View & edit details](DocGisItemsArea#user-content-view--edit-details)

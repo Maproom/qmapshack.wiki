@@ -574,6 +574,9 @@ _The symbol_ " ⊞ " _is used as a separator in the case that several links belo
 **GPX file, as data source**
 :  [File sources](DocGisItems#user-content-file-sources "File sources")
 
+**GPX file, load as POI file**
+:  [Load and display POIs](DocGisItemsPOI#user-content-load-and-display-pois "Load and display POIs")
+
 **GPX file, save route**
 :  [Save route in GPX file](DocGisItemsRte#user-content-save-route-in-gpx-file "Save route in GPX file")
 
@@ -990,6 +993,9 @@ _The symbol_ " ⊞ " _is used as a separator in the case that several links belo
 **POI, and QMS waypoint**
 :  [Points of interest (POI)](DocGisItemsPOI "-")
 
+**POI, compared with waypoint**
+:  [Differences between waypoints and POIs](DocGisItemsPOI#user-content-differences-between-waypoints-and-pois "Differences between waypoints and POIs")
+
 **POI, control of visibility**
 :  [How to control visibility of POI info?](DocFaqMaps#user-content-how-to-control-visibility-of-poi-info "How to control visibility of POI info?")
 
@@ -998,6 +1004,9 @@ _The symbol_ " ⊞ " _is used as a separator in the case that several links belo
 
 **POI, handling**
 :  [Points of interest (POI)](DocGisItemsPOI "-")
+
+**POI, load from GPX file**
+:  [Load and display POIs](DocGisItemsPOI#user-content-load-and-display-pois "Load and display POIs")
 
 **POI, load POI file**
 :  [Load and display POIs](DocGisItemsPOI#user-content-load-and-display-pois "Load and display POIs")
@@ -1722,6 +1731,9 @@ _The symbol_ " ⊞ " _is used as a separator in the case that several links belo
 
 **Waypoint, attached to track**
 :  [Attach waypoints to track](DocGisItemsTrk#user-content-attach-waypoints-to-a-track-to-get-additional-track-information "Attach waypoints to track")
+
+**Waypoint, compared with POI**
+:  [Differences between waypoints and POIs](DocGisItemsPOI#user-content-differences-between-waypoints-and-pois "Differences between waypoints and POIs")
 
 **Waypoint, create from POI**
 :  [How to create waypoint from POI (point of interest) in map?](DocFaqHandling#user-content-how-to-create-waypoint-from-poi-point-of-interest-in-map "-")

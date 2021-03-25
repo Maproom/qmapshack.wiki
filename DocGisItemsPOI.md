@@ -14,7 +14,7 @@
 
 # POI files and POI
 
-_(Valid from commit e9e80b6d - 2021-01-04 17:47:21 +0100)_
+***Early release of description of upcoming feature - feature available only in some QMS dev versions!***
 
 ## Introduction
 
@@ -32,11 +32,11 @@ You can find various POI sources on the Internet. Some of the best known are off
 
 Some sources of POI files in GPX format are
 
-* https://www.poi-service.de (German, select `FREIES POI ANGEBOT` and then select group and subgroup)
-* http://www.tourenwelt.info (German, select `Hüttenliste` (mountain huts) or `Bergliste` (summits))
-* https://vandogtraveller.com/europe-poi-gpx
-* https://www.gps-data-team.com/gps-poi.php (select `GPX` format)
-* https://www.bettundbike.de/service/alle-gastbetriebe-als-poi (German, select `Bett+Bike-POI im Standardformat EU (GPX)`)
+* [https://www.poi-service.de][POIService] (German, select `FREIES POI ANGEBOT` and then select group and subgroup)
+* [http://www.tourenwelt.info][Tourenwelt] (German, select `Hüttenliste` (mountain huts) or `Bergliste` (summits))
+* [https://vandogtraveller.com/europe-poi-gpx][EuropePOI]
+* [https://www.gps-data-team.com/gps-poi.php][DataTeam] (select `GPX` format)
+* [https://www.bettundbike.de/service/alle-gastbetriebe-als-poi][BettBike] (German, select `Bett+Bike-POI im Standardformat EU (GPX)`)
 
 
 ## Load and display POIs
@@ -154,15 +154,22 @@ Waypoints and routes are not synonyms in QMS although they have some common feat
 
 [Mapsforge]:      http://download.mapsforge.org/pois/europe/                               "Mapsforge POI collection"
 
+[POIService]:     https://www.poi-service.de                                               "German GPX POI files"
+[Tourenwelt]:     http://www.tourenwelt.info                                               "German GPX POI files"
+[EuropePOI]:      https://vandogtraveller.com/europe-poi-gpx                               "GPX POI files"
+[DataTeam]:       https://www.gps-data-team.com/gps-poi.php                                "GPX POI files"
+[BettBike]:       https://www.bettundbike.de/service/alle-gastbetriebe-als-poi             "German bed-and-bike POI files"
+
+
 [OSM]:            https://www.openstreetmap.org                                            "OpenStreetMap"
 [SQLite]:         https://sqlite.org/index.html                                            "SQLite"
+[rtree]:          https://sqlite.org/rtree.html                                            "SQLite R*Tree Module"
 
 [POIGPSData]:     https://poi.gps-data-team.com/                                           "GPS Data Team POIs"
 [POIPocketNav]:   https://www.pocketnavigation.de/poidownload/pocketnavigation/de/?device-format-id=4&country=DE#selection-step2 "POI Pocketnavigation"
 
 [OpenAndroMaps]:  https://ftp.gwdg.de/pub/misc/openstreetmap/openandromaps/                "OSM OpenAndroMaps"
 
-[rtree]:          https://sqlite.org/rtree.html                                            "SQLite R*Tree Module"
 
 - - -
 [Prev](DocGisItemsWpt) (Waypoints) | [Home](Home) | [Manual](DocMain) | [Index](AxAdvIndex) | [Top](#) | (Areas) [Next](DocGisItemsArea)
