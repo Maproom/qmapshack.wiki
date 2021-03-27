@@ -138,7 +138,39 @@ ___Basic usage___
      
     * [OSX](BuildOSX)  
          1. Compilation|OSX
-         1. Mac OSX|compilation         
+         1. Mac OSX|compilation    
+
+    * [Ubuntu](BuildUbuntuPROJ8)
+         1. Install|on Ubuntu
+         1. Ubuntu|install QMS with PROJ 8
+         
+        * [Install needed packages](BuildUbuntuPROJ8#user-content-install-needed-packages)
+        * [Install GDAL](BuildUbuntuPROJ8#user-content-install-gdal)
+        * [Install PROJ version 8](BuildUbuntuPROJ8#user-content-install-proj-version-8)
+        * [Install QUAZIP](BuildUbuntuPROJ8#user-content-install-quazip)
+        * [Install Routino](BuildUbuntuPROJ8#user-content-install-routino)
+        * [Install QMapShack](BuildUbuntuPROJ8#user-content-install-qmapshack)
+        * [Run QMapShack](BuildUbuntuPROJ8#user-content-run-qmapshack)
+        
+    * [Linux Mint 20.1](BuildLinuxMintPROJ8)
+        1. Linux Mint|install QMS with PROJ 8
+        1. Install|on Linux Mint
+        
+        * [Install PROJ version 8](BuildLinuxMintPROJ8#user-content-install-proj-version-8)
+        * [Install GDAL](BuildLinuxMintPROJ8#user-content-install-gdal)
+        * [Install QUAZIP](BuildLinuxMintPROJ8#user-content-install-quazip)
+        * [Install QMapShack](BuildLinuxMintPROJ8#user-content-install-qmapshack)
+        
+    * [Fedora 33](BuildFedoraPROJ8)
+        1. Fedora|install QMS with PROJ 8
+        1. Install|on Fedora
+        
+        * [Install needed packages](BuildFedoraPROJ8#user-content-install-needed-packages)
+        * [Install PROJ version 8](BuildFedoraPROJ8#user-content-install-proj-version-8)
+        * [Install QUAZIP](BuildFedoraPROJ8#user-content-install-quazip)
+        * [Install Routino](BuildFedoraPROJ8#user-content-install-routino)
+        * [Install QMapShack](BuildFedoraPROJ8#user-content-install-qmapshack)
+        * [Run QMapShack](BuildFedoraPROJ8#user-content-run-qmapshack)         
     
     * [Create Offline Documentation](OfflineDocumentation)
          1. Documentation|use offline version
@@ -317,7 +349,7 @@ ___Basic usage___
                 
         * [Search data](DocDataSearch)
             * [Data selection and handling in map views](DocDataSearch#user-content-data-selection-and-handling-in-map-views)
-            + Data handling in views  
+                Data handling in views  
                 1. Data selection|in map views
                 1. Map view|data selection in view
 
@@ -470,7 +502,7 @@ ___Basic usage___
             1. Segments|of track
             
         * [Avoid and remove invalid data in a track](DocGisItemsTrk#user-content-avoid-and-remove-invalid-data-in-a-track)
-        + Invalid track data
+            Invalid track data
             1. Track|invalid data        
             1. DEM|invalid elevation
             
@@ -482,7 +514,7 @@ ___Basic usage___
                 1. Track|combine several
            
             * [Attach waypoints to a track to get additional track information](DocGisItemsTrk#user-content-attach-waypoints-to-a-track-to-get-additional-track-information)
-            + Attach waypoints to track
+                Attach waypoints to track
                 1. Track|attach waypoint
                 1. Waypoint|attached to track
                 1. Project|roadbook
@@ -685,7 +717,7 @@ ___Basic usage___
 
     * [Routing in QMapShack](DocGisItemsRouting)
         * [Description of routing methods in QMapShack](DocGisItemsRouting#user-content-description-of-routing-methods-in-qmapshack)
-        + Routing methods        
+            Routing methods        
             1. Routing|off-road routing
             1. Routing|automatic routing
             1. Routing|using vector map            
@@ -1438,11 +1470,11 @@ Toolbar
                 1. Coordinate system|setup with EPSG code
                 
             * [What requirements must a WMTS file fulfill?](DocFaqMaps#user-content-what-requirements-must-a-wmts-file-fulfill)
-            + WMTS requirements
+                WMTS requirements
                 1. WMTS|QMS requirements
             
             * [How to use WMTS files without ResourceURL?](DocFaqMaps#user-content-how-to-use-wmts-files-without-resourceurl)
-            + Add URL to WMTS
+                Add URL to WMTS
                 
                 * [Add missing resource URL to WMTS file](DocFaqMaps#user-content-add-missing-resource-url-to-wmts-file)
                     1. WMTS|add missing resource URL
@@ -1455,13 +1487,13 @@ Toolbar
                     * [Resource-oriented style (`RESTful` style)](DocFaqMaps#user-content-resource-oriented-style-restful-style)
                     
             * [How to build the URL when using WMS via TMS?](DocFaqMaps#user-content-how-to-build-the-url-when-using-wms-via-tms)
-            + TMS for WMS
+                TMS for WMS
             
                 1. WMS|build TMS
                 1. TMS|for WMS
                 
             * [What are the differences between the WMTS and the WMS approach in QMS?](DocFaqMaps#user-content-what-are-the-differences-between-the-wmts-and-the-wms-approach-in-qms)
-            + Compare WMTS and WMS
+                Compare WMTS and WMS
             
                 1. WMTS|compare with WMS
                 1. WMS|compare with WMTS

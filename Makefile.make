@@ -93,7 +93,7 @@ VERBOSE ::=
 
 # Example of OS-specific setup:
 ifeq ($(OS),Windows_NT)
-    PYTHON        ::= python37
+    PYTHON        ::= c:/uti/python38/python.exe
     HELPGENERATOR ::= d:/Qt/5.12.3/5.14.0/msvc2017_64/bin/qhelpgenerator.exe
     ASSISTANT     ::= d:/Qt/5.12.3/5.14.0/msvc2017_64/bin/assistant.exe
 else

@@ -27,6 +27,10 @@ ___Do not edit - automatically created from DocMain!___
         * [Ubuntu-18, Ubuntu-20](Ubuntu-HowTo)
         * [Linux Mint 19.x](BuildLinuxMint19)
         * [OSX](BuildOSX)
+    * Linux compile instructions for PROJ version 8
+        * [Ubuntu](BuildUbuntuPROJ8)
+        * [Linux Mint 20.1](BuildLinuxMintPROJ8)
+        * [Fedora 33](BuildFedoraPROJ8)
     * [Create Offline Documentation](OfflineDocumentation)
         * [Introduction](OfflineDocumentation#user-content-introduction)
         * [Installing and using QMS help browser](OfflineDocumentation#user-content-installing-and-using-qms-help-browser)

@@ -31,6 +31,11 @@ Users can find short quickstart help here:
         * [Ubuntu-18, Ubuntu-20](Ubuntu-HowTo)
         * [Linux Mint 19.x](BuildLinuxMint19)
         * [OSX](BuildOSX)
+    * Linux compile instructions for PROJ version 8
+        * [Ubuntu](BuildUbuntuPROJ8)
+        * [Linux Mint 20.1](BuildLinuxMintPROJ8)
+        * [Fedora 33](BuildFedoraPROJ8)
+        
     * [Create Offline Documentation](OfflineDocumentation)
 
 * Using QMapShack

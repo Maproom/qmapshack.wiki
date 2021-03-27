@@ -170,7 +170,7 @@ _The symbol_ " ⊞ " _is used as a separator in the case that several links belo
 :  [Track replay](DocRealtime#user-content-track-replay "Track replay")
 
 **Data selection, in map views**
-:  [Data handling in views](DocDataSearch#user-content-data-selection-and-handling-in-map-views "Data handling in views")
+:  [Data selection and handling in map views](DocDataSearch#user-content-data-selection-and-handling-in-map-views "Data selection and handling in map views")
 
 **Data, add keyword & rating**
 :  [Tagging data](DocDataSearch#user-content-tagging-data "Tagging data")
@@ -326,7 +326,7 @@ _The symbol_ " ⊞ " _is used as a separator in the case that several links belo
 :  [Installing Raster Maps or DEM Data](DocInstallMapDem#user-content-installing-raster-maps-or-dem-data "Installing Raster Maps or DEM Data")
 
 **DEM, invalid elevation**
-:  [Invalid track data](DocGisItemsTrk#user-content-avoid-and-remove-invalid-data-in-a-track "Invalid track data")
+:  [Avoid and remove invalid data in a track](DocGisItemsTrk#user-content-avoid-and-remove-invalid-data-in-a-track "Avoid and remove invalid data in a track")
 
 **DEM, overview of setup**
 :  [Map and DEM setup](AdvSetup#user-content-map-and-dem-setup "Map and DEM setup")
@@ -375,7 +375,7 @@ _The symbol_ " ⊞ " _is used as a separator in the case that several links belo
 :  [Line edit mode](DocGisItemsEditMultiple#user-content-line-edit-mode "Line edit mode")
 
 **Edit window, of project**
-:  [Attach waypoints to track](DocGisItemsTrk#user-content-attach-waypoints-to-a-track-to-get-additional-track-information "Attach waypoints to track")
+:  [Attach waypoints to a track to get additional track information](DocGisItemsTrk#user-content-attach-waypoints-to-a-track-to-get-additional-track-information "Attach waypoints to a track to get additional track information")
 
 **Edit, Markdown links**
 :  [General rules for building GitHub fragment identifiers](DevelopingDocumentation#user-content-general-rules-for-building-github-fragment-identifiers "General rules for building GitHub fragment identifiers")
@@ -440,6 +440,9 @@ _The symbol_ " ⊞ " _is used as a separator in the case that several links belo
 
 ## F
 
+
+**Fedora, install QMS with PROJ 8**
+:  [Fedora 33](BuildFedoraPROJ8 "Fedora 33")
 
 **Filter, change speed**
 :  [Change speed](DocGisItemsTrkFilters#user-content-change-speed "Change speed")
@@ -636,6 +639,15 @@ _The symbol_ " ⊞ " _is used as a separator in the case that several links belo
 **IGN map, accessed with WMTS**
 :  [WMTS configuration for French IGN maps](DocMapsTipsOnline#user-content-wmts-configuration-for-french-ign-maps "WMTS configuration for French IGN maps")
 
+**Install, on Fedora**
+:  [Fedora 33](BuildFedoraPROJ8 "Fedora 33")
+
+**Install, on Linux Mint**
+:  [Linux Mint 20.1](BuildLinuxMintPROJ8 "Linux Mint 20.1")
+
+**Install, on Ubuntu**
+:  [Ubuntu](BuildUbuntuPROJ8 "Ubuntu")
+
 **Installation, language selection and change**
 :  [How to change the GUI language?](DocFaqConfig#user-content-how-to-change-the-gui-language "How to change the GUI language?")
 
@@ -677,6 +689,9 @@ _The symbol_ " ⊞ " _is used as a separator in the case that several links belo
 **Linux Mint, compilation**
 :  [Linux Mint 19.x](BuildLinuxMint19 "Linux Mint 19.x")
 
+**Linux Mint, install QMS with PROJ 8**
+:  [Linux Mint 20.1](BuildLinuxMintPROJ8 "Linux Mint 20.1")
+
 **Logfile, enable debug output**
 :  [Commandline parameters](DocCmdOptions "Commandline parameters")
 
@@ -706,7 +721,7 @@ _The symbol_ " ⊞ " _is used as a separator in the case that several links belo
 :  [Workspace](DocControlMapDem#user-content-workspace "Workspace")
 
 **Map view, data selection in view**
-:  [Data handling in views](DocDataSearch#user-content-data-selection-and-handling-in-map-views "Data handling in views")
+:  [Data selection and handling in map views](DocDataSearch#user-content-data-selection-and-handling-in-map-views "Data selection and handling in map views")
 
 **Map, add and activate**
 :  [Add maps](DocGettingStarted#user-content-add-maps "Add maps")
@@ -1024,7 +1039,7 @@ _The symbol_ " ⊞ " _is used as a separator in the case that several links belo
 :  [Edit project metadata](AdvProjActions#user-content-edit-project-metadata "Edit project metadata")
 
 **Project, edit window**
-:  [Attach waypoints to track](DocGisItemsTrk#user-content-attach-waypoints-to-a-track-to-get-additional-track-information "Attach waypoints to track")
+:  [Attach waypoints to a track to get additional track information](DocGisItemsTrk#user-content-attach-waypoints-to-a-track-to-get-additional-track-information "Attach waypoints to a track to get additional track information")
 
 **Project, edit**
 :  [How to edit quickly the name of a project?](DocFaqData#user-content-how-to-edit-quickly-the-name-of-a-project "How to edit quickly the name of a project?")
@@ -1039,7 +1054,7 @@ _The symbol_ " ⊞ " _is used as a separator in the case that several links belo
 :  [Merge projects](AdvProjActions#user-content-merge-projects "Merge projects")
 
 **Project, roadbook**
-:  [Attach waypoints to track](DocGisItemsTrk#user-content-attach-waypoints-to-a-track-to-get-additional-track-information "Attach waypoints to track") ⊞ [Working with project roadbook](AdvProjActions#user-content-working-with-project-roadbook "Working with project roadbook")
+:  [Attach waypoints to a track to get additional track information](DocGisItemsTrk#user-content-attach-waypoints-to-a-track-to-get-additional-track-information "Attach waypoints to a track to get additional track information") ⊞ [Working with project roadbook](AdvProjActions#user-content-working-with-project-roadbook "Working with project roadbook")
 
 **Project, save**
 :  [Save project](AdvProjActions#user-content-save-project "Save project")
@@ -1263,13 +1278,13 @@ _The symbol_ " ⊞ " _is used as a separator in the case that several links belo
 :  [Routing setup](AdvSetup#user-content-routing-setup "Routing setup")
 
 **Routing, automatic routing**
-:  [Routing methods](DocGisItemsRouting#user-content-description-of-routing-methods-in-qmapshack "Routing methods")
+:  [Description of routing methods in QMapShack](DocGisItemsRouting#user-content-description-of-routing-methods-in-qmapshack "Description of routing methods in QMapShack")
 
 **Routing, methods**
-:  [Routing methods](DocGisItemsRouting#user-content-description-of-routing-methods-in-qmapshack "Routing methods")
+:  [Description of routing methods in QMapShack](DocGisItemsRouting#user-content-description-of-routing-methods-in-qmapshack "Description of routing methods in QMapShack")
 
 **Routing, off-road routing**
-:  [Routing methods](DocGisItemsRouting#user-content-description-of-routing-methods-in-qmapshack "Routing methods")
+:  [Description of routing methods in QMapShack](DocGisItemsRouting#user-content-description-of-routing-methods-in-qmapshack "Description of routing methods in QMapShack")
 
 **Routing, road class preference**
 :  [Is there a possibility to choose the preferred road class when routing?](DocFaqRouting#user-content-is-there-a-possibility-to-choose-the-preferred-road-class-when-routing "Is there a possibility to choose the preferred road class when routing?")
@@ -1281,10 +1296,10 @@ _The symbol_ " ⊞ " _is used as a separator in the case that several links belo
 :  [Routing setup](AdvSetup#user-content-routing-setup "Routing setup")
 
 **Routing, track routing**
-:  [Routing methods](DocGisItemsRouting#user-content-description-of-routing-methods-in-qmapshack "Routing methods")
+:  [Description of routing methods in QMapShack](DocGisItemsRouting#user-content-description-of-routing-methods-in-qmapshack "Description of routing methods in QMapShack")
 
 **Routing, using vector map**
-:  [Routing methods](DocGisItemsRouting#user-content-description-of-routing-methods-in-qmapshack "Routing methods")
+:  [Description of routing methods in QMapShack](DocGisItemsRouting#user-content-description-of-routing-methods-in-qmapshack "Description of routing methods in QMapShack")
 
 **Routing, with no-go areas/lines**
 :  [Using no-go areas and lines](DocGisItemsRouting#user-content-using-no-go-areas-and-lines "Using no-go areas and lines")
@@ -1436,7 +1451,7 @@ _The symbol_ " ⊞ " _is used as a separator in the case that several links belo
 :  [TMS for Spanish orthophoto maps](DocMapsTipsOnline#user-content-tms-for-spanish-orthophoto-maps "TMS for Spanish orthophoto maps")
 
 **TMS, for WMS**
-:  [TMS for WMS](DocFaqMaps#user-content-how-to-build-the-url-when-using-wms-via-tms "TMS for WMS")
+:  [How to build the URL when using WMS via TMS?](DocFaqMaps#user-content-how-to-build-the-url-when-using-wms-via-tms "How to build the URL when using WMS via TMS?")
 
 **TMS, for WMTS**
 :  [Build TMS file for WMTS file](DocFaqMaps#user-content-build-tms-file-for-wmts-file "Build TMS file for WMTS file")
@@ -1499,7 +1514,7 @@ _The symbol_ " ⊞ " _is used as a separator in the case that several links belo
 :  [Assign elevation using DEM data](DocGisItemsTrkElevation#user-content-assign-elevation-using-dem-data "Assign elevation using DEM data")
 
 **Track, attach waypoint**
-:  [Attach waypoints to track](DocGisItemsTrk#user-content-attach-waypoints-to-a-track-to-get-additional-track-information "Attach waypoints to track")
+:  [Attach waypoints to a track to get additional track information](DocGisItemsTrk#user-content-attach-waypoints-to-a-track-to-get-additional-track-information "Attach waypoints to a track to get additional track information")
 
 **Track, calculated data**
 :  [Recorded and calculated tracks](DocGisItemsTrk#user-content-recorded-and-calculated-tracks "Recorded and calculated tracks")
@@ -1577,7 +1592,7 @@ _The symbol_ " ⊞ " _is used as a separator in the case that several links belo
 :  [Interpolation filter](DocGisItemsTrkFilters#user-content-interpolation-filter "Interpolation filter")
 
 **Track, invalid data**
-:  [Invalid track data](DocGisItemsTrk#user-content-avoid-and-remove-invalid-data-in-a-track "Invalid track data")
+:  [Avoid and remove invalid data in a track](DocGisItemsTrk#user-content-avoid-and-remove-invalid-data-in-a-track "Avoid and remove invalid data in a track")
 
 **Track, median filter**
 :  [Median filter](DocGisItemsTrkFilters#user-content-median-filter "Median filter")
@@ -1670,6 +1685,9 @@ _The symbol_ " ⊞ " _is used as a separator in the case that several links belo
 ## U
 
 
+**Ubuntu, install QMS with PROJ 8**
+:  [Ubuntu](BuildUbuntuPROJ8 "Ubuntu")
+
 **Ubuntu-18.04, compilation**
 :  [Ubuntu-18, Ubuntu-20](Ubuntu-HowTo "Ubuntu-18, Ubuntu-20")
 
@@ -1730,7 +1748,7 @@ _The symbol_ " ⊞ " _is used as a separator in the case that several links belo
 :  [Assign elevation using DEM data](DocGisItemsTrkElevation#user-content-assign-elevation-using-dem-data "Assign elevation using DEM data")
 
 **Waypoint, attached to track**
-:  [Attach waypoints to track](DocGisItemsTrk#user-content-attach-waypoints-to-a-track-to-get-additional-track-information "Attach waypoints to track")
+:  [Attach waypoints to a track to get additional track information](DocGisItemsTrk#user-content-attach-waypoints-to-a-track-to-get-additional-track-information "Attach waypoints to a track to get additional track information")
 
 **Waypoint, compared with POI**
 :  [Differences between waypoints and POIs](DocGisItemsPOI#user-content-differences-between-waypoints-and-pois "Differences between waypoints and POIs")
@@ -1799,10 +1817,10 @@ _The symbol_ " ⊞ " _is used as a separator in the case that several links belo
 :  [Use WMS server as TMS server](DocMapsTipsOnline#user-content-use-wms-server-as-tms-server "Use WMS server as TMS server")
 
 **WMS, build TMS**
-:  [TMS for WMS](DocFaqMaps#user-content-how-to-build-the-url-when-using-wms-via-tms "TMS for WMS")
+:  [How to build the URL when using WMS via TMS?](DocFaqMaps#user-content-how-to-build-the-url-when-using-wms-via-tms "How to build the URL when using WMS via TMS?")
 
 **WMS, compare with WMTS**
-:  [Compare WMTS and WMS](DocFaqMaps#user-content-what-are-the-differences-between-the-wmts-and-the-wms-approach-in-qms "Compare WMTS and WMS")
+:  [What are the differences between the WMTS and the WMS approach in QMS?](DocFaqMaps#user-content-what-are-the-differences-between-the-wmts-and-the-wms-approach-in-qms "What are the differences between the WMTS and the WMS approach in QMS?")
 
 **WMS, get GDAL information**
 :  [How to get information about a WMTS or WMS service?](DocFaqMaps#user-content-how-to-get-information-about-a-wmts-or-wms-service "How to get information about a WMTS or WMS service?")
@@ -1817,7 +1835,7 @@ _The symbol_ " ⊞ " _is used as a separator in the case that several links belo
 :  [Build TMS file for WMTS file](DocFaqMaps#user-content-build-tms-file-for-wmts-file "Build TMS file for WMTS file")
 
 **WMTS, compare with WMS**
-:  [Compare WMTS and WMS](DocFaqMaps#user-content-what-are-the-differences-between-the-wmts-and-the-wms-approach-in-qms "Compare WMTS and WMS")
+:  [What are the differences between the WMTS and the WMS approach in QMS?](DocFaqMaps#user-content-what-are-the-differences-between-the-wmts-and-the-wms-approach-in-qms "What are the differences between the WMTS and the WMS approach in QMS?")
 
 **WMTS, for French IGN maps**
 :  [WMTS configuration for French IGN maps](DocMapsTipsOnline#user-content-wmts-configuration-for-french-ign-maps "WMTS configuration for French IGN maps")
@@ -1829,7 +1847,7 @@ _The symbol_ " ⊞ " _is used as a separator in the case that several links belo
 :  [Online Maps](DocBasicsMapDem#user-content-online-maps "Online Maps") ⊞ [WMTS Maps](DocBasicsMapDem#user-content-wmts-maps "WMTS Maps")
 
 **WMTS, QMS requirements**
-:  [WMTS requirements](DocFaqMaps#user-content-what-requirements-must-a-wmts-file-fulfill "WMTS requirements")
+:  [What requirements must a WMTS file fulfill?](DocFaqMaps#user-content-what-requirements-must-a-wmts-file-fulfill "What requirements must a WMTS file fulfill?")
 
 **WMTS, recommended map scale**
 :  [Map scale type](AdvMapDetails#user-content-map-scale-type "Map scale type")

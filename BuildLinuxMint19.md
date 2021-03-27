@@ -21,6 +21,8 @@
 
 *This page is a translation of the German page [QMapShack & Linux Mint 19.x](https://www.mtb-touring.net/qms/qmapshack-linux-mint-19/ )*
 
+Changes required Changes for QMS versions newer than 1.15.2 and for PROJ version 8 are described [here][Proj8].
+
 To compile and build QMS carry out the following steps:
 
 ## Install cmake and g++
@@ -134,6 +136,8 @@ Type
 `qmapshack`
 
 into a console window and press `Enter`.
+
+[Proj8]:     BuildLinuxMintPROJ8  "Compile and build QMapShack with PROJ 8 for Linux Mint 20.1"
 
 
 - - -
