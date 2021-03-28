@@ -128,7 +128,7 @@ ___Basic usage___
         * [Install cmake and g++](BuildLinuxMint19#user-content-install-cmake-and-g)
         * [Install Qt 5.9.5](BuildLinuxMint19#user-content-install-qt-595)
         * [Install Git and Subversion](BuildLinuxMint19#user-content-install-git-and-subversion)
-        * [Install C-Compiler, Make and other necessary packages](BuildLinuxMint19#user-content-install-c-compiler-make-and-other-necessary-packages)
+        * [Install C-Compiler, Make, and other necessary packages](BuildLinuxMint19#user-content-install-c-compiler-make-and-other-necessary-packages)
         * [Install OpenGL](BuildLinuxMint19#user-content-install-opengl)
         * [Install GDAL and Proj4](BuildLinuxMint19#user-content-install-gdal-and-proj4)
         * [Install QuaZip](BuildLinuxMint19#user-content-install-quazip)

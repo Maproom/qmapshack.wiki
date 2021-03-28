@@ -7,7 +7,7 @@
     * [Install cmake and g++](#user-content-install-cmake-and-g)
     * [Install Qt 5.9.5](#user-content-install-qt-595)
     * [Install Git and Subversion](#user-content-install-git-and-subversion)
-    * [Install C-Compiler, Make and other necessary packages](#user-content-install-c-compiler-make-and-other-necessary-packages)
+    * [Install C-Compiler, Make, and other necessary packages](#user-content-install-c-compiler-make-and-other-necessary-packages)
     * [Install OpenGL](#user-content-install-opengl)
     * [Install GDAL and Proj4](#user-content-install-gdal-and-proj4)
     * [Install QuaZip](#user-content-install-quazip)
@@ -21,7 +21,7 @@
 
 *This page is a translation of the German page [QMapShack & Linux Mint 19.x](https://www.mtb-touring.net/qms/qmapshack-linux-mint-19/ )*
 
-Changes for QMS versions newer than 1.15.2 and for PROJ version 8 are described [here][Proj8].
+Changes for QMS versions newer than 1.15.2 and PROJ version 8 are described [here][Proj8].
 
 To compile and build QMS carry out the following steps:
 
@@ -44,7 +44,7 @@ Run:
 
 `sudo apt-get install git subversion`
 
-## Install C-Compiler, Make and other necessary packages
+## Install C-Compiler, Make, and other necessary packages
 
 Run:
 

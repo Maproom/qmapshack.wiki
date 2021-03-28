@@ -5,7 +5,7 @@ Prev () | [Home](Home) | [Manual](DocMain) | [Index](AxAdvIndex) | (Install QMap
 
 ![start](images/maproom1.png)
 
-**Note**: As the software is subject to a constant development progress, this manual will
+**Note**: As the software is subject to constant development progress, this manual will
 always reflect just a snapshot of the current state. Screenshots seen in this manual might 
 not reflect the current appearance of the program. The manual will be updated if there are 
 large changes to the GUI. However, smaller changes will be ignored. 
@@ -31,10 +31,10 @@ Users can find short quickstart help here:
         * [Ubuntu-18, Ubuntu-20](Ubuntu-HowTo)
         * [Linux Mint 19.x](BuildLinuxMint19)
         * [OSX](BuildOSX)
-    * Linux compile instructions for PROJ version 8
-        * [Ubuntu](BuildUbuntuPROJ8)
-        * [Linux Mint 20.1](BuildLinuxMintPROJ8)
-        * [Fedora 33](BuildFedoraPROJ8)
+        * Linux compile instructions for PROJ version 8
+            * [Ubuntu](BuildUbuntuPROJ8)
+            * [Linux Mint 20.1](BuildLinuxMintPROJ8)
+            * [Fedora 33](BuildFedoraPROJ8)
         
     * [Create Offline Documentation](OfflineDocumentation)
 

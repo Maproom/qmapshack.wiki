@@ -14,19 +14,19 @@
 
 # POI files and POI
 
-***Early release of description of upcoming feature - feature available only in some QMS dev versions!***
+***Early release of the description of upcoming feature - feature available only in some QMS dev versions!***
 
 ## Introduction
 
 When planning outdoor activities, POIs (**P**oints **O**f **I**nterest like restaurants, accommodation, bus stops, supermarkets, ...) are an important source of information. 
 
-A POI contains its name, address, phone number, and the geographic coordinates latitude and longitude. 
+A POI contains its name, address, phone number, and the geographic coordinates latitude/longitude. 
 
 POI files can be found in different formats. QMS can handle POIs the following ones:
 
 * POIs contained in vector maps (for more information see section ["How to create waypoint from POI in map?"][POI2WPTvec]  
-* POIs contained in POI files with SQLite3 database format (discussed in this page)
-* POIs contained in GPX files (discussed in this page)
+* POIs contained in POI files with SQLite3 database format (discussed on this page)
+* POIs contained in GPX files (discussed on this page)
 
 You can find various POI sources on the Internet. Some of the best known are offered by [Mapsforge][Mapsforge] and [GWDG][OpenAndroMaps], which are based on [OpenStreetMap][OSM] data. There, large POI files in [SQLite][SQLite] format are made available for many countries. POI files from other sources, like [PocketNavigation][POIPocketNav] or [GPS Data Team][POIGPSData], are not considered in this section.
 
@@ -43,7 +43,7 @@ Some sources of POI files in GPX format are
 
 The QMS user can 
 
-* load and activate standard GPX files with file name extension `.gpx` or POI files having the file name extension `.poi` and the Mapsforge SQLite database structure,
+* load and activate standard GPX files with filename extension `.gpx` or POI files having the filename extension `.poi` and the Mapsforge SQLite database structure,
 * select POI categories and subcategories for display in a QMS map window,
 * copy POIs as waypoints in workspace projects (POIs and waypoints in QMS are different objects. POIs can't be part of a project. They are not shown in the workspace!).
 
@@ -60,7 +60,7 @@ Loading of POI files and the selection of POI categories is carried out in a spe
 
     ![POI selection][POIFiles]
     
-    The blue slider between the POI file name and its category tree can be used to change the opacity of the POI layer on the map.
+    The blue slider between the POI filename and its category tree can be used to change the opacity of the POI layer on the map.
     
     Use the main menu `View - POI text` to switch on or off the display of the POI name in the map.
 
@@ -69,12 +69,12 @@ Loading of POI files and the selection of POI categories is carried out in a spe
     * POI files can contain a tremendous amount of POIs. The POI categories displayed in the POI window can also contain a large number of points. For performance reasons, it is therefore recommended to choose the used map area as small as possible and also to limit the selected categories to as few as possible. If you select too many categories and thus too many POIs, the QMS performance can deteriorate considerably! 
     * POI files in the GPX format can be loaded as workspace projects or as POI collections. The advantage of loading them as POI files is the possibility to select a small part of POIs for a workspace project. Thus keeping workspace project small.
     * When organizing your data structure don't put GPX POI files and GPX files with tracks or routes used with GPS devices in one directory. If doing so, all GPX track files are shown in the POI collections window, too.
-    * The database structure of SQLite3 POI files is using a [r-tree][rtree] index for doing fast range queries. Performance of POI handling is low if the SQLite version linked to QMS doesn't support this feature.
+    * The database structure of SQLite3 POI files is using an [r-tree][rtree] index for doing fast range queries. Performance of POI handling is low if the SQLite version linked to QMS doesn't support this feature.
     * Often POIs are very close together or even on top of each other. Zooming into the map allows you to separate the POIs in such clusters.
     * Different POI files may use different category names and category structures.
     * Category names in POI files are taken from these files. Therefore, different languages for category names can appear. 
     * POIs may have several language-specific names. An attempt is made to use the name that corresponds to the language of the used operating system. If this fails, then an existing English name is preferred. Otherwise, one of the other available names is given to the POI. If this fails too, then the name of the POI category is used as POI name.
-    * Not all POI categories have its own icon. In some cases a default icon ![default POI icon][DfltIcon]  is used when displaying the POI.
+    * Not all POI categories have their own icon. In some cases, a default icon ![default POI icon][DfltIcon] is used when displaying the POI.
     * A POI can belong to several categories. If so, the POI is only shown once on the map with one category. This explains why a POI may have an icon not suitable for the selected category.
     * Depending on the zoom level of the map POIs can accumulate to such an extent that it is no longer possible to distinguish between them on the map. In such a case the default icon is shown with the number of POIs in the cluster added at its lower right corner as shown here: 
     

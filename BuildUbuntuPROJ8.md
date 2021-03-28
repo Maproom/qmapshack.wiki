@@ -17,7 +17,7 @@
 
 # Compile and build QMapShack with PROJ 8 for Ubuntu 
 
-***QMapShack versions beyond version 1.15.2 will use PROJ version 8. This requires some changes in the QMS build procedure. This page is an early release of the description of these changes. The information on this page was contributed by Karl Kasten. It can be used to build current QMS development versions.***
+***QMapShack versions beyond version 1.15.2 will use PROJ version 8. This requires some changes in the QMS build procedure. This page is an early release of the description of these changes. It can be used to build current QMS development versions.***
 
 The approach described on this page was tested with Ubuntu 18.04 and 20.04.
 
@@ -27,6 +27,7 @@ Basic information about the compilation of QMapShack for Ubuntu can be found [he
 
 1. Run
         sudo apt upgrade
+        
         sudo apt install build-essential subversion git qt5-default qttools5-dev libqt5webkit5-dev qtscript5-dev qttools5-dev-tools libghc-bzlib-dev libgraphics-magick-perl libquazip5-dev libqt5sql5-mysql qtwebengine5-dev default-libmysqlclient-dev libgdal-dev sqlite3 qtcreator
 
         mkdir ~/GPS
@@ -46,10 +47,10 @@ Basic information about the compilation of QMapShack for Ubuntu can be found [he
         sudo apt remove --purge cmake
         hash -r
     
-    Install the latest version with the `snap package
+    Install the latest version with the `snap package`
 
         sudo snap install cmake --classic
-        `
+        
         
 ## Install GDAL
 
@@ -63,7 +64,7 @@ Basic information about the compilation of QMapShack for Ubuntu can be found [he
     
         gdalinfo --version
     
-    If necessary, an installation or update of the GDAL version can be done as follows
+    If necessary, an installation or update of the GDAL version must be done as follows
     
         sudo add-apt-repository ppa:ubuntugis/ppa
         sudo apt update
@@ -84,11 +85,10 @@ Basic information about the compilation of QMapShack for Ubuntu can be found [he
         mkdir build
         cd build
     
-        ccmake ../QMapShack -DCMAKE_INSTALL_PREFIX=/usr
+        ccmake .. -DCMAKE_INSTALL_PREFIX=/usr
 
 1. If the `ccmake` run stops, press `c` (maybe, several times) and then `g`.
     
-        cmake ..
         cmake --build . -j2
         sudo cmake --build . --target install
 
@@ -107,25 +107,27 @@ Basic information about the compilation of QMapShack for Ubuntu can be found [he
         mkdir build
         cd build
     
-        ccmake ../QMapShack -DCMAKE_INSTALL_PREFIX=/usr
+        ccmake .. -DCMAKE_INSTALL_PREFIX=/usr
 
 1. If the `ccmake` run stops, press `c` (maybe, several times) and then `g`.
 1. Run    
 
-        cmake ..
         cmake --build . -j2
         sudo cmake --build . --target install
 
 ## Install Routino
 
+1. Download
+
+        cd ~/GPS
+        svn co http://routino.org/svn/trunk routino
+        cd routino
+        
 1. Edit `Makefile.conf`:
     1. Line 48: set to `prefix=/usr`
 
 1. Run
 
-        cd ~/GPS
-        svn co http://routino.org/svn/trunk routino
-        cd routino
         make -j2
         sudo make install
     
@@ -143,7 +145,6 @@ Basic information about the compilation of QMapShack for Ubuntu can be found [he
 1. If the `ccmake` run stops, press `c` (maybe, several times) and then `g`.
 1. Run
             
-        cmake ../QMapShack
         make -j2
         sudo make install
 

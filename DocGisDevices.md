@@ -19,7 +19,7 @@ QMapShack supports data exchange with several GPS outdoor units. All newer Garmi
 
 **Windows:** Supported from version 1.0.0 on.
 
-**MacOS:** Make sure that QMapShack has access to removable volumes. In order to check it, take the following steps:
+**MacOS:** Make sure that QMapShack has access to removable volumes. To check it, take the following steps:
 
 1. Go to "System Preferences" -> "Security & Privacy".
 2. Select tab "Privacy". Select "Files and Folders" (on the left side).
@@ -33,17 +33,17 @@ Before using your GPS device in QMapShack check in the workspace setup, if devic
 * select the main menu entry `Workspace - Setup workspace`,
 * select the `Enable device support` option.
 
-After you plugged your device to the PC and switched it to mass storage mode you should see something link this:
+After you plugged your device into the PC and switched it to mass storage mode you should see something link this:
 
 ![Device shown in workspace](images/DocGisDevices/qmapshack2.png "Device shown in workspace")
 
 Each memory of the device is listed  in the workspace. If data is found on the device it will be attached as project to its device entry.
 
-The important part to understand is that a project on the device is stored differently than on the workspace. For example, devices won't be able to deal with the idea of hidden trackpoints. Or it simply has no way to store all the information QMapShack can store. That is why projects have to be copied via the device entry to the device. And consequently, projects on the device can't be copied to the workspace. This would lead to a project clash that is hard to resolve and very likely to loose data.
+The important part to understand is that a project on the device is stored differently than on the workspace. For example, devices won't be able to deal with the idea of hidden trackpoints. Or it simply has no way to store all the information QMapShack can store. That is why projects have to be copied via the device entry to the device. And consequently, projects on the device can't be copied to the workspace. This would lead to a project clash that is hard to resolve and very likely to lose data.
 
 ![Drag-n-drop from device to workspace](images/DocGisDevices/qmapshack4.png "Drag-n-drop from device to workspace")
 
-That understood you copy projects by drag-n-drop  to the device entry you want to store them. And after the tour you copy items like track recordings by drag-n-drop to whatever project on the workspace you want them.
+That understood you copy projects by drag-n-drop  to the device entry you want to store them. And after the tour, you copy items like track recordings by drag-n-drop to whatever project on the workspace you want them.
 
 ![Copy from device to workspace](images/DocGisDevices/qmapshack5.png "Copy from device to workspace")
 

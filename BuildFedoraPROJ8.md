@@ -17,7 +17,7 @@
 
 # Compile and build QMapShack with PROJ 8 for Fedora 33 
 
-***QMapShack versions beyond version 1.15.2 will use PROJ version 8. This requires some changes in the QMS build procedure. This page is an early release of the description of these changes. The information on this page was contributed by Karl Kasten. It can be used to build current QMS development versions.***
+***QMapShack versions beyond version 1.15.2 will use PROJ version 8. This requires some changes in the QMS build procedure. This page is an early release of the description of these changes. It can be used to build current QMS development versions.***
 
 
 ## Install needed packages
@@ -25,8 +25,11 @@
 1. Run
 
         sudo dnf upgrade
+        
         sudo dnf groupinstall "Development Tools" "Development Libraries"
+        
         sudo dnf install qt5-linguist qt5-qttools-static qt5-qtwebengine-devel libjpeg-turbo-devel alglib-devel gdal-devel libtiff-devel libsq3-devel qt-creator
+        
         mkdir ~/GPS
         
 **Remark:** If the downloaded GDAL version is 3.x, then GDAL depends on PROJ and it must be installed after the installation of PROJ.
@@ -44,11 +47,10 @@
         mkdir build
         cd build
 
-        ccmake ../QMapShack -DCMAKE_INSTALL_PREFIX=/usr
+        ccmake .. -DCMAKE_INSTALL_PREFIX=/usr
 
 1. If the `ccmake` run stops, press `c` (maybe, several times) and then `g`.
 
-        cmake ..
         cmake --build . -j2
         sudo cmake --build . --target install
         
@@ -67,26 +69,27 @@
         mkdir build
         cd build
 
-        ccmake ../QMapShack -DCMAKE_INSTALL_PREFIX=/usr
+        ccmake .. -DCMAKE_INSTALL_PREFIX=/usr
 
 1. If the `ccmake` run stops, press `c` (maybe, several times) and then `g`.
 1. Run
 
-        cmake ..
         cmake --build . -j2
         sudo cmake --build . --target install
 
 ## Install Routino
+
+1. Download
+
+        cd ~/GPS
+        svn co http://routino.org/svn/trunk routino
+        cd routino
 
 1. Edit `Makefile.conf`:
     1. Line 48: set to `prefix=/usr`
     1. Line 51: set to `libdir=$(prefix)/lib64
 `
 1. Run
-
-        cd ~/GPS
-        svn co http://routino.org/svn/trunk routino
-        cd routino
 
         make -j2
         sudo make install
@@ -104,7 +107,6 @@
 1. If the `ccmake` run stops, press `c` (maybe, several times) and then `g`.
 1. Run
     
-        cmake ../QMapShack
         make -j2
         sudo make install
 
