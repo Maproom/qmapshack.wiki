@@ -24,7 +24,7 @@ A POI contains its name, address, phone number, and the geographic coordinates l
 
 POI files can be found in different formats. QMS can handle POIs the following ones:
 
-* POIs contained in vector maps (for more information see section ["How to create waypoint from POI in map?"](POI2WPTvec)  
+* POIs contained in vector maps (for more information see section ["How to create waypoint from POI in map?"][POI2WPTvec]  
 * POIs contained in POI files with SQLite3 database format (discussed in this page)
 * POIs contained in GPX files (discussed in this page)
 

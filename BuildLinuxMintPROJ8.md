@@ -69,7 +69,7 @@ Basic information about the compilation of QMapShack for Linux Mint can be found
 
 
 [CompileMint]: BuildLinuxMint19                                 "Compiling and Building QMapShack on Linux Mint 19.x"
-[CompileQMS]:  BuildLinuxMint19#download-and-install-qmapshack  "Compile QMS"
+[CompileQMS]:  BuildLinuxMint19#user-content-download-and-install-qmapshack  "Compile QMS"
 
 [anesthesia]:  https://www.naviboard.de/thread/65969-qms-l%C3%A4sst-sich-nicht-mehr-kompilieren/?postID=529911#post529911 "Update to PROJ 8"
 

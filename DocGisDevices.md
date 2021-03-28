@@ -20,6 +20,7 @@ QMapShack supports data exchange with several GPS outdoor units. All newer Garmi
 **Windows:** Supported from version 1.0.0 on.
 
 **MacOS:** Make sure that QMapShack has access to removable volumes. In order to check it, take the following steps:
+
 1. Go to "System Preferences" -> "Security & Privacy".
 2. Select tab "Privacy". Select "Files and Folders" (on the left side).
 3. Look for QMapShack.app (on the right side).

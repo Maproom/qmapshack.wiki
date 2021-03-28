@@ -18,6 +18,9 @@
  
 This installation guide is based on a fresh new installation of Ubuntu 18.04. It works with Ubuntu 20.04 LTS as well (tested with a virtual machine).
 
+Changes for QMS versions newer than 1.15.2 and for PROJ version 8 are described [here][Proj8].
+
+
 # Ubuntu build process
 
 ## Initial build Routino and QMapShack
@@ -140,6 +143,7 @@ Depending on your version of qtcreator this parameter has to be set at: `Project
 
 More information about developing of QMapShack will be found in chapter "Developing QMapShack" beginning [here](DeveloperCodingGuideline) and [here](DeveloperCommitCode).
 
+[Proj8]:  BuildUbuntuPROJ8       "Compile and build QMapShack with PROJ 8 for Ubuntu"
 
 - - -
 [Prev](Ubuntu-14.04-HowTo) (Ubuntu-14.04) | [Home](Home) | [Manual](DocMain) | [Index](AxAdvIndex) | [Top](#) | (Linux Mint 19.x) [Next](BuildLinuxMint19)
