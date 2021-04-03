@@ -21,6 +21,13 @@
 Basic information about the compilation of QMapShack for Linux Mint can be found [here][CompileMint]. This page describes only the changes required when using PROJ 8.
 
 
+**Warnings and hints:** 
+
+* GDAL version 3.x now depends on PROJ. Therefore, don't change the described installation sequence of packages.
+* If there are older versions of the used libraries on your system, remove them completely first.
+* Don't change the advised directory settings.
+* Part of a [German description][InstallGerman] of the installation procedure is a template for a shell script which can be used to run all steps.
+
 ## Install PROJ version 8
 
 1. Install dependent packages 
@@ -77,6 +84,8 @@ Basic information about the compilation of QMapShack for Linux Mint can be found
 [PROJInst]:    https://proj.org/install.html#cmake              "PROJ installation" 
 [GDALDownl]:   https://gdal.org/download.html#current-releases  "GDAL download"
 [QuazipDownl]: https://github.com/stachenov/quazip              "Quazip download"
+
+[InstallGerman]: https://altersachse.de/20-linux/qms-kompilieren.php "German installation description"
 
 - - -
 [Prev](BuildUbuntuPROJ8) (Ubuntu) | [Home](Home) | [Manual](DocMain) | [Index](AxAdvIndex) | [Top](#) | (Fedora 33) [Next](BuildFedoraPROJ8)

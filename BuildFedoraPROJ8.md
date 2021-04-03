@@ -23,6 +23,12 @@
 **Preliminary remark:** The described installation procedure is based on an X11 display server. Switching from a Wayland display server (the default on Fedora 33) can be done during the login process (lower right gear on the login screen).
 
 
+**Warnings and hints:** 
+
+* GDAL version 3.x now depends on PROJ. Therefore, don't change the described installation sequence of packages.
+* If there are older versions of the used libraries on your system, remove them completely first.
+* Don't change the advised directory settings.
+
 ## Install needed packages
 
 1. Run

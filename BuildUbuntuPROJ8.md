@@ -23,6 +23,12 @@ The approach described on this page was tested with Ubuntu 18.04 and 20.04.
 
 Basic information about the compilation of QMapShack for Ubuntu can be found [here][Ubuntu].
 
+**Warnings and hints:** 
+
+* GDAL version 3.x now depends on PROJ. Therefore, don't change the described installation sequence of packages.
+* If there are older versions of the used libraries on your system, remove them completely first.
+* Don't change the advised directory settings.
+
 ## Update and install needed packages
 
 1. Ensure that Ubuntu packages have the latest versions
