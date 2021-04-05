@@ -466,6 +466,7 @@ ___Do not edit - automatically created from DocMain!___
         * [How to change the GUI language?](DocFaqConfig#user-content-how-to-change-the-gui-language)
         * [Where does QMS save setup, configuration, and other information?](DocFaqConfig#user-content-where-does-qms-save-setup-configuration-and-other-information)
         * [What to do if QMS doesn't start?](DocFaqConfig#user-content-what-to-do-if-qms-doesnt-start)
+        * [What is the recommended screen size?](DocFaqConfig#user-content-what-is-the-recommended-screen-size)
     * [Use of issue templates](DocFaqProjectSite)
         * [Why was my bug report, feature request or pull request closed without further notice?](DocFaqProjectSite#user-content-why-was-my-bug-report-feature-request-or-pull-request-closed-without-further-notice)
         * [Why do you insist on using templates for issues?](DocFaqProjectSite#user-content-why-do-you-insist-on-using-templates-for-issues)

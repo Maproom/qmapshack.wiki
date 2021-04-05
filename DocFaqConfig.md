@@ -3,14 +3,14 @@
 
 ***Table of contents***
 
-* [Frequently Asked Questions - Configuring and running QMapShack](#frequently-asked-questions---configuring-and-running-qmapshack)
-    * [Can I run several QMS instances at the same time?](#can-i-run-several-qms-instances-at-the-same-time)
-    * [Why does QMS ask for authorization on start-up (Ubuntu version)](#why-does-qms-ask-for-authorization-on-start-up-ubuntu-version)
-    * [User-relevant QMapShack directories (Windows version)](#user-relevant-qmapshack-directories-windows-version)
-    * [How to change the GUI language?](#how-to-change-the-gui-language)
-    * [Where does QMS save setup, configuration, and other information?](#where-does-qms-save-setup-configuration-and-other-information)
-    * [What to do if QMS doesn't start?](#what-to-do-if-qms-doesnt-start)
-
+* [Frequently Asked Questions - Configuring and running QMapShack](#user-content-frequently-asked-questions---configuring-and-running-qmapshack)
+    * [Can I run several QMS instances at the same time?](#user-content-can-i-run-several-qms-instances-at-the-same-time)
+    * [Why does QMS ask for authorization on start-up (Ubuntu version)](#user-content-why-does-qms-ask-for-authorization-on-start-up-ubuntu-version)
+    * [User-relevant QMapShack directories (Windows version)](#user-content-user-relevant-qmapshack-directories-windows-version)
+    * [How to change the GUI language?](#user-content-how-to-change-the-gui-language)
+    * [Where does QMS save setup, configuration, and other information?](#user-content-where-does-qms-save-setup-configuration-and-other-information)
+    * [What to do if QMS doesn't start?](#user-content-what-to-do-if-qms-doesnt-start)
+    * [What is the recommended screen size?](#user-content-what-is-the-recommended-screen-size)
 
 * * * * * * * * * *
  
@@ -187,6 +187,11 @@ To achieve a QMS restart, carry out the following steps one after the other unti
 *Hint:* Open the INI file, the registry or the `QMapShack.conf` file saved in step 2 in an editor to get some information about the last used QMS setup and configuration. 
 
 
+## What is the recommended screen size?
+
+The minimum recommended screen size for QMapShack is 1280 * 1024.
+
+If the width of the screen is smaller than 1280 it may happen in the QMS GUI that some of the buttons for filters in the track edit window or some of the toolbar buttons in the map window when editing a track are not visible. Reducing the GUI width can be impossible. Switching the visibility of the docker widgets with `Ctrl+D` may help in some cases to get access to the hidden buttons. 
 
 [SetupFiles]: #user-content-where-does-qms-save-setup-configuration-and-other-information "Save setup info"
   

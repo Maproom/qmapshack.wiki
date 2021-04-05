@@ -77,6 +77,9 @@ _The symbol_ " ⊞ " _is used as a separator in the case that several links belo
 **BRouter, configuration**
 :  [BRouter](DocGisItemsRouting#user-content-brouter "BRouter")
 
+**Buttons, hidden**
+:  [What is the recommended screen size?](DocFaqConfig#user-content-what-is-the-recommended-screen-size "What is the recommended screen size?")
+
 
 ## C
 
@@ -1111,6 +1114,9 @@ _The symbol_ " ⊞ " _is used as a separator in the case that several links belo
 **QMS documentation, edit**
 :  [General recommendations for editing QMS Wiki pages](DevelopingDocumentation#user-content-general-recommendations-for-editing-qms-wiki-pages "General recommendations for editing QMS Wiki pages")
 
+**QMS GUI, recommended screen size**
+:  [What is the recommended screen size?](DocFaqConfig#user-content-what-is-the-recommended-screen-size "What is the recommended screen size?")
+
 **QMS start, failure**
 :  [What to do if QMS doesn't start?](DocFaqConfig#user-content-what-to-do-if-qms-doesnt-start "What to do if QMS doesn't start?")
 
@@ -1346,6 +1352,9 @@ _The symbol_ " ⊞ " _is used as a separator in the case that several links belo
 
 **Scale, of map**
 :  [Map scale type](AdvMapDetails#user-content-map-scale-type "Map scale type")
+
+**Screen size, minimum recommended**
+:  [What is the recommended screen size?](DocFaqConfig#user-content-what-is-the-recommended-screen-size "What is the recommended screen size?")
 
 **Search data, combine workspace & project search**
 :  [Searching in projects](DocDataSearch#user-content-searching-in-projects "Searching in projects")

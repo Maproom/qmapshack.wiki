@@ -1260,6 +1260,11 @@ Toolbar
         * [What to do if QMS doesn't start?](DocFaqConfig#user-content-what-to-do-if-qms-doesnt-start)
             1. QMS start|failure
             1. Restart|after failure
+            
+        * [What is the recommended screen size?](DocFaqConfig#user-content-what-is-the-recommended-screen-size)
+            1. QMS GUI|recommended screen size
+            1. Screen size|minimum recommended
+            1. Buttons|hidden            
            
 
     * [Use of issue templates](DocFaqProjectSite)
