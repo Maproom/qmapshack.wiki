@@ -1450,6 +1450,9 @@ _The symbol_ " ⊞ " _is used as a separator in the case that several links belo
 **Text editor, templates for**
 :  [Text Editor Templates](DocGisTemplates "Text Editor Templates")
 
+**TMS, examples**
+:  [WMS Examples](DocWMSExamples "WMS Examples")
+
 **TMS, for contour lines**
 :  [Raster contour line layer](DocMapsTipsRasterDEM#user-content-raster-contour-line-layer "Raster contour line layer")
 
@@ -1460,7 +1463,7 @@ _The symbol_ " ⊞ " _is used as a separator in the case that several links belo
 :  [TMS for Spanish orthophoto maps](DocMapsTipsOnline#user-content-tms-for-spanish-orthophoto-maps "TMS for Spanish orthophoto maps")
 
 **TMS, for WMS**
-:  [How to build the URL when using WMS via TMS?](DocFaqMaps#user-content-how-to-build-the-url-when-using-wms-via-tms "How to build the URL when using WMS via TMS?")
+:  [How to build the URL when using WMS via TMS?](DocFaqMaps#user-content-how-to-build-the-url-when-using-wms-via-tms "How to build the URL when using WMS via TMS?") ⊞ [WMS Examples](DocWMSExamples "WMS Examples")
 
 **TMS, for WMTS**
 :  [Build TMS file for WMTS file](DocFaqMaps#user-content-build-tms-file-for-wmts-file "Build TMS file for WMTS file")
@@ -1826,10 +1829,13 @@ _The symbol_ " ⊞ " _is used as a separator in the case that several links belo
 :  [Use WMS server as TMS server](DocMapsTipsOnline#user-content-use-wms-server-as-tms-server "Use WMS server as TMS server")
 
 **WMS, build TMS**
-:  [How to build the URL when using WMS via TMS?](DocFaqMaps#user-content-how-to-build-the-url-when-using-wms-via-tms "How to build the URL when using WMS via TMS?")
+:  [How to build the URL when using WMS via TMS?](DocFaqMaps#user-content-how-to-build-the-url-when-using-wms-via-tms "How to build the URL when using WMS via TMS?") ⊞ [WMS Examples](DocWMSExamples "WMS Examples")
 
 **WMS, compare with WMTS**
 :  [What are the differences between the WMTS and the WMS approach in QMS?](DocFaqMaps#user-content-what-are-the-differences-between-the-wmts-and-the-wms-approach-in-qms "What are the differences between the WMTS and the WMS approach in QMS?")
+
+**WMS, examples**
+:  [WMS Examples](DocWMSExamples "WMS Examples")
 
 **WMS, get GDAL information**
 :  [How to get information about a WMTS or WMS service?](DocFaqMaps#user-content-how-to-get-information-about-a-wmts-or-wms-service "How to get information about a WMTS or WMS service?")

@@ -95,7 +95,7 @@ With introduction of c++11 it's also fine to use `enum stuct|class`. In that cas
 
 * All slots defined in the project have to start with `slot`, e.g. `slotItemDoubleClicked()`
 
-* Use Clang-Tidy and Clazy. All pull requests will be tested with these tools. They won't be merged on warnings unless it's definitely a  false positive. QtCreator has support for these tools. Use `Analyze`->`Clang-Tidy and Clazy` to check all files you changes. Don't start a full scan as it takes hours.
+* Use Clang-Tidy and Clazy. All pull requests will be tested with these tools. They won't be merged on warnings unless it's definitely a  false positive. QtCreator has support for these tools. Use `Analyze - Clang-Tidy and Clazy` to check all files you changes. Don't start a full scan as it takes hours.
 
 - - -
 [Prev](RequestFeatures) (Requesting a feature) | [Home](Home) | [Manual](DocMain) | [Index](AxAdvIndex) | [Top](#) | (Contribute Code) [Next](DeveloperCommitCode)

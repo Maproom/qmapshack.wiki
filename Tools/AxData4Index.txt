@@ -1508,6 +1508,19 @@ Toolbar
                 1. WMTS|get GDAL information
                 1. WMS|get GDAL information
                 
+                
+        * [WMS Examples](DocWMSExamples)
+            1. WMS|examples
+            1. TMS|examples
+            1. WMS|build TMS
+            1. TMS|for WMS
+        
+            * [Preliminary remarks](DocWMSExamples#user-content-preliminary-remarks)
+            * [Summary of differences between WMS versions](DocWMSExamples#user-content-summary-of-differences-between-wms-versions)
+            * [TMS file template for EPSG:4326 and CRS:84](DocWMSExamples#user-content-tms-file-template-for-epsg4326-and-crs84)
+            * [TMS file template for EPSG:3857](DocWMSExamples#user-content-tms-file-template-for-epsg3857)
+            * [Examples](DocWMSExamples#user-content-examples)        
+                
         * [Elevation (DEM) data](DocFaqDEM)
             * [How to use DEM data in GeoTIFF or ESRI Grid ASCII format?](DocFaqDEM#user-content-how-to-use-dem-data-in-geotiff-or-esri-grid-ascii-format)    
                 1. GeoTIFF|use as DEM

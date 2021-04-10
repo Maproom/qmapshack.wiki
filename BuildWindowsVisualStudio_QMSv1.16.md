@@ -1,5 +1,6 @@
-[Prev](BuildWindowsVisualStudio) (Windows with VisualStudio) | [Home](Home) | [Manual](DocMain) | [Index](AxAdvIndex) | (GDAL support for additional map formats) [Next](BuildWindowsGdalWithAdditionalFormats)
+Prev () | [Home](Home) | [Manual](DocMain) | [Index](AxAdvIndex) | () Next
 - - -
+
 **DRAFT DRAFT DRAFT DRAFT DRAFT DRAFT**
 
 _With the forthcoming version 1.16, some changes in the dependencies are expected._
@@ -409,4 +410,4 @@ Now you can _really_ start debugging!
 Right-click on "qmapshack" project and select Debug -> Start new instance
 
 - - -
-[Prev](BuildWindowsVisualStudio2013) (Windows with VisualStudio 2013) | [Home](Home) | [Manual](DocMain) | [Index](AxAdvIndex) | [Top](#) | (GDAL support for additional map formats) [Next](BuildWindowsGdalWithAdditionalFormats)
+Prev () | [Home](Home) | [Manual](DocMain) | [Index](AxAdvIndex) | [Top](#) | () Next
