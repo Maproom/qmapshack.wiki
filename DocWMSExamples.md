@@ -51,7 +51,7 @@ Each example consists of the following information
 
     The shown snapshot was obtained directly by a request from the WMS server. No geographic projection was applied to the snapshot. Thus, some snapshots are distorted. It shows at the axes the coordinates (in the CRS of the request) of the selected area and as title the name of the used layer. The correct layout can be seen when using the service in QMS.
     
-    Please note that WMS services with a valid  `time=<timestamp>` parameter in the request URL deliver data that is time-dependent, i.e. the snapshots shown change over time. 
+    Please note that WMS services with a valid  `time=<timestamp>` parameter in the request URL deliver data that is time-dependent, i.e. the snapshots shown change over time. Removing in such a case the `time=<timestamp>` parameter from the request URL delivers the latest data available on the server.
     
 For reasons of space, details about the service and the layer content are not given. These can be obtained from the capabilities file belonging to the URL.
     
@@ -194,6 +194,16 @@ In this template replace `<request_url>` with the URL shown in the "TMS request 
 * **256\*256 px snapshot**:
 
     ![output_15_309.png](images/DocWMSExamples/output_15_309.png "output_15_309.png")
+
+
+---
+
+* **QMS 1920\*1080 px BBox**:  (-129.64112500000002, -18.106412109375007, 160.64112500000002, 85.0)
+* **Axes order**: `bbox = south + "," + west +"," + north + "," + east;`
+* **TMS request URL**:        `"https://maps.dwd.de/geoserver/ows?SERVICE=WMS&service=WMS&version=1.3.0&request=GetMap&layers=dwd:WAWFOR_ieu_qff&styles=wawfor_ieu_qff_pressure_isolines&width=256&height=256&crs=EPSG:4326&bbox=" + bbox + "&format=image/png&transparent=TRUE&bgcolor=0xFFFFFF&exceptions=XML&time=2021-04-15T12:00:00.000Z"`
+* **256\*256 px snapshot**:
+
+    ![output_15_7.png](images/DocWMSExamples/output_15_7.png "output_15_7.png")
 
 
 ---
