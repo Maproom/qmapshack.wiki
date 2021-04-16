@@ -76,9 +76,10 @@ QMS does support TMS.
 
     ![Layer selection](images/DocBasicsMapDem/MapLayerSelect.jpg "Layer selection")
     
-For more information compare also the page ["Frequently Asked Questions - Maps"][DocFaqMaps].
+For more information compare also the pages ["Frequently Asked Questions - Maps"][DocFaqMaps] and ["Examples of the use of WMTS services"][WMTSExamples].
 
-[DocFaqMaps]: DocFaqMaps  "Frequently Asked Questions - Maps"
+[DocFaqMaps]:   DocFaqMaps      "Frequently Asked Questions - Maps"
+[WMTSExamples]: DocWMTSExamples "Examples of the use of WMTS services"
 
 ## Overview of map regions mentioned on this page
 

@@ -706,6 +706,10 @@ A TMS file can be used for rendering in QMS several layers from one or several W
 
 The structure of the resource URL depends on the architectural style (`KVP` or `RESTful`) supported by the server. Compare line 4 in the example capabilities file shown above to find the supported styles.
 
+For more information compare also the page ["Examples of the use of WMTS services"][WMTSExamples].
+
+[WMTSExamples]: DocWMTSExamples "Examples of the use of WMTS services"
+
 #### Procedure-oriented style (`KVP` style)
 
 Here is a template TMS XML file for procedure-oriented requests (`KVP` style):
@@ -855,6 +859,9 @@ function convert(z1,x1,y1)
 <Copyright>BKG</Copyright>
 </TMS>
 ```
+
+For more details compare the page ["Examples of the use of WMTS services"][WMTSExamples].
+
 
 ## How to build the URL when using WMS via TMS?
  

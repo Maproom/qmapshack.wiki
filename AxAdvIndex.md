@@ -1459,8 +1459,14 @@ _The symbol_ " ⊞ " _is used as a separator in the case that several links belo
 **Text editor, templates for**
 :  [Text Editor Templates](DocGisTemplates "Text Editor Templates")
 
+**TMS, EPSG:3857 file template**
+:  [TMS file template for EPSG:3857](DocWMSExamples#user-content-tms-file-template-for-epsg3857 "TMS file template for EPSG:3857") ⊞ [TMS file template for EPSG:3857](DocWMTSExamples#user-content-tms-file-template-for-epsg3857 "TMS file template for EPSG:3857")
+
+**TMS, EPSG:4326 file template**
+:  [TMS file template for EPSG:4326 and CRS:84](DocWMSExamples#user-content-tms-file-template-for-epsg4326-and-crs84 "TMS file template for EPSG:4326 and CRS:84")
+
 **TMS, examples**
-:  [WMS Examples](DocWMSExamples "WMS Examples")
+:  [WMS Examples](DocWMSExamples "WMS Examples") ⊞ [WMTS Examples](DocWMTSExamples "WMTS Examples")
 
 **TMS, for contour lines**
 :  [Raster contour line layer](DocMapsTipsRasterDEM#user-content-raster-contour-line-layer "Raster contour line layer")
@@ -1475,7 +1481,7 @@ _The symbol_ " ⊞ " _is used as a separator in the case that several links belo
 :  [How to build the URL when using WMS via TMS?](DocFaqMaps#user-content-how-to-build-the-url-when-using-wms-via-tms "How to build the URL when using WMS via TMS?") ⊞ [WMS Examples](DocWMSExamples "WMS Examples")
 
 **TMS, for WMTS**
-:  [Build TMS file for WMTS file](DocFaqMaps#user-content-build-tms-file-for-wmts-file "Build TMS file for WMTS file")
+:  [Build TMS file for WMTS file](DocFaqMaps#user-content-build-tms-file-for-wmts-file "Build TMS file for WMTS file") ⊞ [WMTS Examples](DocWMTSExamples "WMTS Examples")
 
 **TMS, map**
 :  [Online Maps](DocBasicsMapDem#user-content-online-maps "Online Maps") ⊞ [TMS Maps](DocBasicsMapDem#user-content-tms-maps "TMS Maps")
@@ -1860,6 +1866,9 @@ _The symbol_ " ⊞ " _is used as a separator in the case that several links belo
 
 **WMTS, compare with WMS**
 :  [What are the differences between the WMTS and the WMS approach in QMS?](DocFaqMaps#user-content-what-are-the-differences-between-the-wmts-and-the-wms-approach-in-qms "What are the differences between the WMTS and the WMS approach in QMS?")
+
+**WMTS, examples**
+:  [WMTS Examples](DocWMTSExamples "WMTS Examples")
 
 **WMTS, for French IGN maps**
 :  [WMTS configuration for French IGN maps](DocMapsTipsOnline#user-content-wmts-configuration-for-french-ign-maps "WMTS configuration for French IGN maps")

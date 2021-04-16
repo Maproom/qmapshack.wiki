@@ -92,6 +92,7 @@ Users can find short quickstart help here:
     * [Routing](DocFaqRouting)
     * [Maps](DocFaqMaps)
     * [WMS Examples](DocWMSExamples)
+    * [WMTS Examples](DocWMTSExamples)
     * [Elevation (DEM) data](DocFaqDEM)
 * [Troubleshooting QMapShack](TroubleShooting)
 * [Reporting a bug](ReportBugs)

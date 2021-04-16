@@ -1,4 +1,4 @@
-[Prev](DocFaqMaps) (Maps) | [Home](Home) | [Manual](DocMain) | [Index](AxAdvIndex) | (Elevation (DEM) data) [Next](DocFaqDEM)
+[Prev](DocFaqMaps) (Maps) | [Home](Home) | [Manual](DocMain) | [Index](AxAdvIndex) | (WMTS Examples) [Next](DocWMTSExamples)
 - - -
 
 ***Table of contents***
@@ -544,4 +544,4 @@ In this template replace `<request_url>` with the URL shown in the "TMS request 
 
 
 - - -
-[Prev](DocFaqMaps) (Maps) | [Home](Home) | [Manual](DocMain) | [Index](AxAdvIndex) | [Top](#) | (Elevation (DEM) data) [Next](DocFaqDEM)
+[Prev](DocFaqMaps) (Maps) | [Home](Home) | [Manual](DocMain) | [Index](AxAdvIndex) | [Top](#) | (WMTS Examples) [Next](DocWMTSExamples)

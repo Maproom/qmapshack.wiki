@@ -1532,9 +1532,22 @@ Toolbar
             * [Preliminary remarks](DocWMSExamples#user-content-preliminary-remarks)
             * [Summary of differences between WMS versions](DocWMSExamples#user-content-summary-of-differences-between-wms-versions)
             * [TMS file template for EPSG:4326 and CRS:84](DocWMSExamples#user-content-tms-file-template-for-epsg4326-and-crs84)
+                1. TMS|EPSG:4326 file template
             * [TMS file template for EPSG:3857](DocWMSExamples#user-content-tms-file-template-for-epsg3857)
-            * [Examples](DocWMSExamples#user-content-examples)        
+                1. TMS|EPSG:3857 file template
+            * [Examples](DocWMSExamples#user-content-examples)
+               
                 
+        * [WMTS Examples](DocWMTSExamples)
+            1. WMTS|examples
+            1. TMS|examples
+            1. TMS|for WMTS
+            
+            * [Preliminary remarks](DocWMTSExamples#user-content-preliminary-remarks)
+            * [TMS file template for EPSG:3857](DocWMTSExamples#user-content-tms-file-template-for-epsg3857)
+                1. TMS|EPSG:3857 file template
+            * [Examples](DocWMTSExamples#user-content-examples)
+        
         * [Elevation (DEM) data](DocFaqDEM)
             * [How to use DEM data in GeoTIFF or ESRI Grid ASCII format?](DocFaqDEM#user-content-how-to-use-dem-data-in-geotiff-or-esri-grid-ascii-format)    
                 1. GeoTIFF|use as DEM
