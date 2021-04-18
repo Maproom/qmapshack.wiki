@@ -11,7 +11,7 @@
     * [Install Routino](#user-content-install-routino)
     * [Install QMapShack](#user-content-install-qmapshack)   
     * [Run QMapShack](#user-content-run-qmapshack)    
-    * [Install using user-defined directories (for experts)](user-content-install-using-user-defined-directories-for-experts)
+    * [Install using user-defined directories (for experts)](#user-content-install-using-user-defined-directories-for-experts)
         * [Install PROJ version 8 (expert version)](#user-content-install-proj-version-8-expert-version)
         * [Install GDAL (expert version)](#user-content-install-gdal-expert-version)
         * [Install QUAZIP (expert version)](#user-content-install-quazip-expert-version)
