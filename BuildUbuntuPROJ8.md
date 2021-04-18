@@ -11,6 +11,13 @@
     * [Install Routino](#user-content-install-routino)
     * [Install QMapShack](#user-content-install-qmapshack)   
     * [Run QMapShack](#user-content-run-qmapshack)    
+    * [Install using user-defined directories (for experts)](user-content-install-using-user-defined-directories-for-experts)
+        * [Install PROJ version 8 (expert version)](#user-content-install-proj-version-8-expert-version)
+        * [Install GDAL (expert version)](#user-content-install-gdal-expert-version)
+        * [Install QUAZIP (expert version)](#user-content-install-quazip-expert-version)
+        * [Install Routino (expert version)](#user-content-install-routino-expert-version)
+        * [Install QMapShack (expert version)](#user-content-install-qmapshack-expert-version)   
+        * [Conclusion](#user-content-conclusion)
 
 * * * * * * * * * * 
 
@@ -178,9 +185,121 @@ Basic information about the compilation of QMapShack for Ubuntu can be found [he
         qmapshack
 
 
+
+
+## Install using user-defined directories (for experts)
+
+_(This section is a translation of a [naviboard.de newsgroup contribution][naviboard])_
+
+
+This subsection describes how you can install new versions of 
+
+* PROJ 
+* GDAL
+* QUAZIP
+* Routino
+
+without overwriting something inside your system installation. The idea is to install the packages in a separate directory.
+
+Assume
+
+* that the steps mentioned in section ["Update and install needed packages"][UpdateSystem] have been carried out completely and successfully
+* that everything is to be installed in `/home/tormet/QMSDEVDIR/usr` (change this to directory path to your preferences)
+
+### Install PROJ version 8 (expert version)
+
+Proceed as described in section ["Install PROJ version 8"][Proj8] but replace the `ccmake` step with
+
+    ccmake .. -DCMAKE_INSTALL_PREFIX=/home/tormet/QMSDEVDIR/usr
+
+### Install GDAL (expert version)
+
+Proceed as described in section ["Install GDAL"][GDAL] but replace the `configure` step with
+
+
+    ./configure --prefix=/home/tormet/QMSDEVDIR/usr 
+                --without-libtool 
+                --with-proj=/home/tormet/QMSDEVDIR/usr 
+                --with-geotiff=internal
+
+(remove linebreaks!)
+
+**Background information:** The system `libgeotiff.so` library has a dependency on the system library `libproj.so`. Due to this a conflict arises: GDAL tries to use the `libproj.so.15` system library and the just installed PROJ version tries to use the `libproj.so.22` library. The modified `configure` step avoids this conflict.
+
+
+
+### Install QUAZIP (expert version)
+
+Proceed as described in section ["Install QUAZIP"][QUAZIP] but replace the `ccmake` step with
+
+    ccmake .. -DCMAKE_INSTALL_PREFIX=/home/tormet/QMSDEVDIR/usr
+
+
+
+### Install Routino (expert version)
+
+The Routino version in the system would be sufficient.
+
+For a complete installation proceed as described in section ["Install Routino"][Routino] but change line 48 in `Makefile.conf` to
+
+    prefix=/usr/local to prefix=/home/tormet/QMSDEVDIR/usr
+
+
+
+### Install QMapShack (expert version)
+
+Because packages are not installed in the system change the `ccmake` call shown in section ["Install QMapShack"][QMS] as follows:
+
+
+    ccmake ../QMapShack -DCMAKE_INSTALL_PREFIX=/home/tormet/QMSDEVDIR/usr 
+                        -DGDAL_CONFIG=/home/tormet/QMSDEVDIR/usr/bin/gdal-config 
+                        -DGDAL_INCLUDE_DIR=/home/tormet/QMSDEVDIR/usr/include 
+                        -DGDAL_LIBRARY=/home/tormet/QMSDEVDIR/usr/lib/libgdal.so 
+                        -DLIBROUTINO_LIBRARY=/home/tormet/QMSDEVDIR/usr/lib/libroutino.so 
+                        -DROUTINO_INCLUDE_DIR=/home/tormet/QMSDEVDIR/usr/include 
+                        -DROUTINO_XML_PATH=/home/tormet/QMSDEVDIR/usr/share/routino
+
+(remove linebreaks!)
+
+Normally the variables in the lines
+
+    QuaZip-Qt5_dir: /home/tormet/Software/Linux/QMSDEVDIR/usr/lib/cmake/QuaZip-Qt5-1.1
+    PROJ_DIR: /home/tormet/QMSDEVDIR/usr/lib/cmake/proj
+
+are set automatically. If there are problems just set them in the shown `ccmake` call.
+
+### Conclusion
+
+Now QMS has been built without changes to the system.
+
+If you start QMS from the `build_QMapShack` directory with a call to `./bin/qmapshack` it will run immediately.
+
+Because there are no conflicts with `libproj.so.15` and `libproj.so.22`, QMS does not crash if quitting it. If there would be conflicts with `libproj.so.15` or `libproj.so.22`, then in the terminal you would see messages like
+
+
+    double free or corruption (out)
+    Aborted (core dumped)
+
+
+If you want to start QMS from the installation directory you have to set the `LD_LIBRARY_PATH`. Inside a bash script you can do this with:
+
+    (export LD_LIBRARY_PATH=/home/tormet/QMSDEVDIR/usr/lib:; /home/tormet/QMSDEVDIR/usr/bin/qmapshack & )
+
+
+
+
 [Ubuntu]:      Ubuntu-HowTo                         "Ubuntu build process"
 [PROJDownl]:   https://proj.org/download.html       "PROJ download page"
 [QuazipDownl]: https://github.com/stachenov/quazip  "Quazip download"
+
+[naviboard]:    https://www.naviboard.de/thread/65969-gel%C3%B6st-qms-l%C3%A4sst-sich-nicht-mehr-kompilieren/?postID=530449#post530449 "QMS lässt sich nicht mehr kompilieren"
+
+[UpdateSystem]: #user-content-update-and-install-needed-packages "Update and install needed packages"
+[Proj8]:        #user-content-install-proj-version-8             "Install PROJ version 8"
+[GDAL]:         #user-content-install-gdal                       "Install GDAL"
+[QUAZIP]:       #user-content-install-quazip                     "Install QUAZIP"
+[Routino]:      #user-content-install-routino                    "Install Routino"
+[QMS]:          #user-content-install-qmapshack                  "Install QMS"
 
 - - -
 [Prev](BuildOSX) (OSX) | [Home](Home) | [Manual](DocMain) | [Index](AxAdvIndex) | [Top](#) | (Linux Mint 20.1) [Next](BuildLinuxMintPROJ8)
