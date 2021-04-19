@@ -28,6 +28,20 @@ This installation guide is based on a fresh new installation of Ubuntu 18.04. It
 Changes for QMS versions newer than 1.15.2 and for PROJ version 8 are described [here][Proj8].
 
 
+Check before you proceed:
+
+Most modern versions of Debian including Ubuntu already have qmapshack in their repositories, no need to build for yourself.
+
+```
+~ ]$ apt-cache search qmapshack
+qmapshack - GPS Kartierung (GeoTiff und Vector) und GPS-Verwaltung
+~ ]$ sudo apt-get install qmapshack
+```
+
+
+
+
+
 # Ubuntu build process
 
 ## Initial build Routino and QMapShack
