@@ -1,12 +1,6 @@
 [Prev](Ubuntu-14.04-HowTo) (Ubuntu-14.04) | [Home](Home) | [Manual](DocMain) | [Index](AxAdvIndex) | (Linux Mint 19.x) [Next](BuildLinuxMint19)
 - - -
-Check before you proceed:<br>
-Most modern versions of Debian including Ubuntu already have qmapshack in their repositories, no need to build for yourself.
-```
-~ ]$ apt-cache search qmapshack
-qmapshack - GPS Kartierung (GeoTiff und Vector) und GPS-Verwaltung
-~ ]$ sudo apt-get install qmapshack
-```
+
 
 ***Table of contents***
 
@@ -37,9 +31,6 @@ Most modern versions of Debian including Ubuntu already have qmapshack in their 
 qmapshack - GPS Kartierung (GeoTiff und Vector) und GPS-Verwaltung
 ~ ]$ sudo apt-get install qmapshack
 ```
-
-
-
 
 
 # Ubuntu build process
