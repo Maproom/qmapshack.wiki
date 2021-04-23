@@ -12,6 +12,7 @@
     * [How to remove DEM info from elevation graph?](#user-content-how-to-remove-dem-info-from-elevation-graph)
     * [How to edit tracks without losing track data?](#user-content-how-to-edit-tracks-without-losing-track-data)
     * [How to compose a track from pieces of other tracks?](#user-content-how-to-compose-a-track-from-pieces-of-other-tracks)
+    * [What is the difference between a clone and a copy of a QMS GIS object?](#user-content-what-is-the-difference-between-a-clone-and-a-copy-of-a-qms-gis-object)
 
 * * * * * * * * * *
  
@@ -19,7 +20,7 @@
 
 ## How to create waypoint from POI (point of interest) in map?
 
-If the mouse pointer is moved on a POI in a vector map, a small red square around this POI pops-up. Right-click to open the context menu and select the menu entry
+If the mouse pointer is moved on a POI in a vector map, a small red square around this POI pops up. Right-click to open the context menu and select the menu entry
 `Add POI poi_name as waypoint` (*poi_name* is the POI name!). The POI name and its coordinates are used in the new waypoint.
 
 ![Waypoint from POI](images/DocFaq/WPTfromPOI.png "Waypoint created from POI")
@@ -230,6 +231,30 @@ QMS offers various ways to build this new track:
     * [Save the new track][TrkNew] after reaching its endpoint. 
 
     This approach is again less cumbersome than the previous one and should be preferred. It avoids dealing with a lot of single track pieces.
+    
+## What is the difference between a clone and a copy of a QMS GIS object?
+
+(_derived from a [naviboard.de newsgroup discussion][naviboard]_)
+
+Each GIS item in the QMS workspace has a context menu entry `Copy to...`. Clicking this menu entry opens a small window where the user has to select a new or existing target project for the copy of the selected object. Having done this, several different situations can occur:
+
+* *the target project is a new one:* the new project is created and a copy of the object is put into the new project
+* *the target project already exists:*
+    * *a copy of the object is not yet in the target project:* put a copy of the object into the target project
+    * *a copy of the object already exists in the target project:* ask the user to choose one out of 3 options:
+        * replace the existing copy in the target project with a copy of the object from the source project (one of the 2 objects may have been edited!)
+        * do not copy the object and keep the existing one in the target project
+        * create a clone of the object in the target project
+
+Here,
+
+* a **clone** is a completely new data object with an additional name suffix `_clone`
+* a **copy** does not create a new data object but only a new reference to an already existing object
+
+Data objects in QMS are identified by an internal unique key. Cloned objects have different keys because they are different objects but data in both objects are equal at the moment of the creation of the clone/copy. Copied objects can be edited in the workspace and can therefore be different as long as they are not saved to a database. As soon as an attempt is made to save such edited objects the user is forced to decide which of the above-mentioned 3 options he wants to choose. As a result, there will be either 2 different (cloned) objects or 1 data object belonging to several workspace projects and thus to different database folders. One is the **copy** of the other one. They have the same key and the same data.
+
+
+The situation is slightly different in a QMS database. A database consists of a table for all database folders, a table for all data objects, and a reference table in which each data object is assigned to one or several folders. There is no way to copy or clone a data object directly in the database. Such operations must be carried out by loading the involved database folders as projects into the workspace, copying or cloning objects here, and then saving the workspace projects back to the database. As a result, there are 2 entries for the same object in the reference table pointing to different folders.    
 
 [Mendiak]: https://www.mendiak.net/viewtopic.php?t=61085&p=760483#p760483 "Compose tracks from pieces"
 
@@ -244,6 +269,8 @@ QMS offers various ways to build this new track:
 [TrkExist]:   images/DocFaq/TracksExist.png   "3 existing tracks"
 [TrkWanted]:  images/DocFaq/TrackWanted.png   "Wanted new track"
 [TrkRouting]: images/DocFaq/TrackRouting.png  "Routing following tracks"
+
+[naviboard]:  https://www.naviboard.de/thread/66043-kopieren-vs-klonen/?postID=530723#post530723 "Copy vs. clone"
 
 - - -
 [Prev](DocFaqData) (Databases and projects) | [Home](Home) | [Manual](DocMain) | [Index](AxAdvIndex) | [Top](#) | (Routing) [Next](DocFaqRouting)

@@ -1352,6 +1352,12 @@ Toolbar
             * [How to compose a track from pieces of other tracks?](DocFaqHandling#user-content-how-to-compose-a-track-from-pieces-of-other-tracks)
                 1. Track|composing from pieces of other tracks
                 1. Track|create with track routing
+                
+            * [What is the difference between a clone and a copy of a QMS GIS object?](DocFaqHandling#user-content-what-is-the-difference-between-a-clone-and-a-copy-of-a-qms-gis-object)  
+                1. Data|copy vs. clone
+                1. Copy|data
+                1. Clone|data
+            
             
             * [Routing](DocFaqRouting)
             * [Why do route instructions use different languages?](DocFaqRouting#user-content-why-do-route-instructions-use-different-languages)

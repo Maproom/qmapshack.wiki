@@ -1,7 +1,6 @@
 [Prev](Ubuntu-14.04-HowTo) (Ubuntu-14.04) | [Home](Home) | [Manual](DocMain) | [Index](AxAdvIndex) | (Linux Mint 19.x) [Next](BuildLinuxMint19)
 - - -
 
-
 ***Table of contents***
 
 * [Ubuntu build process](#ubuntu-build-process)

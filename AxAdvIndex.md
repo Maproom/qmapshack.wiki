@@ -87,6 +87,9 @@ _The symbol_ " ⊞ " _is used as a separator in the case that several links belo
 **Calculated data, of track**
 :  [Recorded and calculated tracks](DocGisItemsTrk#user-content-recorded-and-calculated-tracks "Recorded and calculated tracks")
 
+**Clone, data**
+:  [What is the difference between a clone and a copy of a QMS GIS object?](DocFaqHandling#user-content-what-is-the-difference-between-a-clone-and-a-copy-of-a-qms-gis-object "What is the difference between a clone and a copy of a QMS GIS object?")
+
 **Commandline, parameters**
 :  [Commandline parameters](DocCmdOptions "Commandline parameters")
 
@@ -138,6 +141,9 @@ _The symbol_ " ⊞ " _is used as a separator in the case that several links belo
 **Coordinate system, setup with EPSG code**
 :  [Is it possible to use EPSG codes for the coordinate system setup?](DocFaqMaps#user-content-is-it-possible-to-use-epsg-codes-for-the-coordinate-system-setup "Is it possible to use EPSG codes for the coordinate system setup?")
 
+**Copy, data**
+:  [What is the difference between a clone and a copy of a QMS GIS object?](DocFaqHandling#user-content-what-is-the-difference-between-a-clone-and-a-copy-of-a-qms-gis-object "What is the difference between a clone and a copy of a QMS GIS object?")
+
 **Course, as trackpoint extension**
 :  [What is the difference between speed and gpxtpx:speed?](DocFaqHandling#user-content-what-is-the-difference-between-speed-and-gpxtpxspeed "What is the difference between speed and gpxtpx:speed?")
 
@@ -183,6 +189,9 @@ _The symbol_ " ⊞ " _is used as a separator in the case that several links belo
 
 **Data, combine workspace & project search**
 :  [Searching in projects](DocDataSearch#user-content-searching-in-projects "Searching in projects")
+
+**Data, copy vs. clone**
+:  [What is the difference between a clone and a copy of a QMS GIS object?](DocFaqHandling#user-content-what-is-the-difference-between-a-clone-and-a-copy-of-a-qms-gis-object "What is the difference between a clone and a copy of a QMS GIS object?")
 
 **Data, create**
 :  [Create data](DocGisItems#user-content-create-data "Create data")

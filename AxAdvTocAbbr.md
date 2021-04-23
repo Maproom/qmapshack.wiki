@@ -159,6 +159,7 @@ ___Do not edit - automatically created from DocMain!___
         * [How to remove DEM info from elevation graph?](DocFaqHandling#user-content-how-to-remove-dem-info-from-elevation-graph)
         * [How to edit tracks without losing track data?](DocFaqHandling#user-content-how-to-edit-tracks-without-losing-track-data)
         * [How to compose a track from pieces of other tracks?](DocFaqHandling#user-content-how-to-compose-a-track-from-pieces-of-other-tracks)
+        * [What is the difference between a clone and a copy of a QMS GIS object?](DocFaqHandling#user-content-what-is-the-difference-between-a-clone-and-a-copy-of-a-qms-gis-object)
     * [Routing](DocFaqRouting)
         * [Why do route instructions use different languages?](DocFaqRouting#user-content-why-do-route-instructions-use-different-languages)
         * [Is there a possibility to choose the preferred road class when routing?](DocFaqRouting#user-content-is-there-a-possibility-to-choose-the-preferred-road-class-when-routing)
