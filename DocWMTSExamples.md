@@ -974,6 +974,88 @@ In this template replace
 
 
 
+---
+
+* **Layer:** srtm
+
+* **TileMatrixSet:** WholeWorld_WebMercator
+
+* **TileMatrix:** 5
+
+* **Zoom correction:** `z1 = z1;`
+
+* **URL used for snapshot:** `https://ows.digitalearth.africa/wmts?SERVICE=WMTS&REQUEST=GetTile&VERSION=1.0.0&LAYER=srtm&FORMAT=image/png&STYLE=colours&TILEMATRIXSET=WholeWorld_WebMercator&TILEMATRIX=5&TILEROW=16&TILECOL=19`
+
+* **TMS request URL:** `"https://ows.digitalearth.africa/wmts?SERVICE=WMTS&REQUEST=GetTile&VERSION=1.0.0&LAYER=srtm&FORMAT=image/png&STYLE=colours&TILEMATRIXSET=WholeWorld_WebMercator&TILEMATRIX="+z1+"&TILEROW="+y1+"&TILECOL="+x1`
+
+* **256\*256 pixel snapshot:**
+
+ ![output_19_121.png](images/DocWMTSExamples/output_19_121.png "output_19_121.png")
+
+
+
+
+---
+
+* **Layer:** Korea_Topo_Map
+
+* **TileMatrixSet:** default028mm
+
+* **TileMatrix:** 10
+
+* **Zoom correction:** `z1 = z1;`
+
+* **URL used for snapshot:** `https://services.esrikr.com/arcgis/rest/services/Korea_Topo_Map/MapServer/WMTS/tile/1.0.0/Korea_Topo_Map/default/default028mm/10/396/871.png`
+
+* **TMS request URL:** `"https://services.esrikr.com/arcgis/rest/services/Korea_Topo_Map/MapServer/WMTS/tile/1.0.0/Korea_Topo_Map/default/default028mm/"+z1+"/"+y1+"/"+x1+".png"`
+
+* **256\*256 pixel snapshot:**
+
+ ![output_119_1.png](images/DocWMTSExamples/output_119_1.png "output_119_1.png")
+
+
+
+---
+
+* **Layer:** Basemaps_Topography
+
+* **TileMatrixSet:** default028mm
+
+* **TileMatrix:** 7
+
+* **Zoom correction:** `z1 = z1;`
+
+* **URL used for snapshot:** `https://gis.elsenburg.com/arcgis/rest/services/Basemaps/Topography/MapServer/WMTS/tile/1.0.0/Basemaps_Topography/default/default028mm/7/75/73.png`
+
+* **TMS request URL:** `"https://gis.elsenburg.com/arcgis/rest/services/Basemaps/Topography/MapServer/WMTS/tile/1.0.0/Basemaps_Topography/default/default028mm/"+z1+"/"+y1+"/"+x1+".png"`
+
+* **256\*256 pixel snapshot:**
+
+ ![output_119_3.png](images/DocWMTSExamples/output_119_3.png "output_119_3.png")
+
+
+
+---
+
+* **Layer:** capabaseargenmap
+
+* **TileMatrixSet:** EPSG:3857
+
+* **TileMatrix:** EPSG:3857:5
+
+* **Zoom correction:** `z1 = "EPSG:3857:" + z1;`
+
+* **URL used for snapshot:** `https://wms.ign.gob.ar/geoserver/gwc/service/wmts/rest/capabaseargenmap/default/EPSG:3857/EPSG:3857:5/3/14?format=image/png`
+
+* **TMS request URL:** `"https://wms.ign.gob.ar/geoserver/gwc/service/wmts/rest/capabaseargenmap/default/EPSG:3857/"+z1+"/"+y1+"/"+x1+"?format=image/png"`
+
+* **256\*256 pixel snapshot:**
+
+ ![output_119_5.png](images/DocWMTSExamples/output_119_5.png "output_119_5.png")
+
+
+
+
 
 
 ---
