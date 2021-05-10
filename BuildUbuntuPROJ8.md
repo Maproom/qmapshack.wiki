@@ -184,9 +184,6 @@ Basic information about the compilation of QMapShack for Ubuntu can be found [he
 
         qmapshack
 
-
-
-
 ## Install using user-defined directories (for experts)
 
 _(This section is a translation of a [naviboard.de newsgroup contribution][naviboard])_

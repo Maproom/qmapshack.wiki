@@ -735,6 +735,9 @@ _The symbol_ " ⊞ " _is used as a separator in the case that several links belo
 **Map view, data selection in view**
 :  [Data selection and handling in map views](DocDataSearch#user-content-data-selection-and-handling-in-map-views "Data selection and handling in map views")
 
+**Map view, synchronization of maps**
+:  [Map synchronization](AdvMapDetails#user-content-synchronization-of-map-views "Map synchronization")
+
 **Map, add and activate**
 :  [Add maps](DocGettingStarted#user-content-add-maps "Add maps")
 
@@ -845,6 +848,9 @@ _The symbol_ " ⊞ " _is used as a separator in the case that several links belo
 
 **Map, supported formats**
 :  [Maps & DEM](DocBasicsMapDem "Maps & DEM")
+
+**Map, synchronization of views**
+:  [Map synchronization](AdvMapDetails#user-content-synchronization-of-map-views "Map synchronization")
 
 **Map, tile cache**
 :  [Online Maps](DocControlMapDem#user-content-online-maps "Online Maps")
@@ -1433,6 +1439,9 @@ _The symbol_ " ⊞ " _is used as a separator in the case that several links belo
 
 **Summary project, definition and use**
 :  [Summary projects and drop zones](AdvProjects#user-content-summary-projects-and-drop-zones "Summary projects and drop zones")
+
+**Synchronization, of map views**
+:  [Map synchronization](AdvMapDetails#user-content-synchronization-of-map-views "Map synchronization")
 
 
 ## T

@@ -94,6 +94,7 @@ ___Do not edit - automatically created from DocMain!___
     * [Projection and datum](AdvMapDetails#user-content-projection-and-datum)
     * [Fullscreen display](AdvMapDetails#user-content-fullscreen-display)
     * [Distance ruler](AdvMapDetails#user-content-distance-ruler)
+    * [Synchronization of map views](AdvMapDetails#user-content-synchronization-of-map-views)
     * [Tips & tricks for online maps](DocMapsTipsOnline)
         * [Map service file formats](DocMapsTipsOnline#user-content-map-service-file-formats)
         * [Basic procedure for using WMTS or TMS files](DocMapsTipsOnline#user-content-basic-procedure-for-using-wmts-or-tms-files)

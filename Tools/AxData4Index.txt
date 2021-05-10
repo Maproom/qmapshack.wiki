@@ -1076,6 +1076,12 @@ ___Basic usage___
         1. Distance measurement|with ruler tool
         1. Ruler|for distance measurement
      
+    * [Synchronization of map views](AdvMapDetails#user-content-synchronization-of-map-views) 
+    + Map synchronization
+        1. Map|synchronization of views
+        1. Synchronization|of map views
+        1. Map view|synchronization of maps
+     
     * [Tips & tricks for online maps](DocMapsTipsOnline)
         * [Map service file formats](DocMapsTipsOnline#user-content-map-service-file-formats)
             * [WMS](DocMapsTipsOnline#user-content-wms)

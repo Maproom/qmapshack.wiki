@@ -3,16 +3,17 @@
 
 ***Table of contents***
 
-* [Details of map use](#details-of-map-use)
-    * [Adjustable map properties](#adjustable-map-properties)
-    * [Use of map visibility range](#use-of-map-visibility-range)
-    * [Adjustable elevation properties](#adjustable-elevation-properties)
-    * [Range of use of elevation data](#range-of-use-of-elevation-data)
-    * [Map scale type](#map-scale-type)
-    * [Projection and datum](#projection-and-datum)
-    * [Fullscreen display](#fullscreen-display)
-    * [Distance ruler](#distance-ruler)
-
+* [Details of map use](#user-content-details-of-map-use)
+    * [Adjustable map properties](#user-content-adjustable-map-properties)
+    * [Use of map visibility range](#user-content-use-of-map-visibility-range)
+    * [Adjustable elevation properties](#user-content-adjustable-elevation-properties)
+    * [Range of use of elevation data](#user-content-range-of-use-of-elevation-data)
+    * [Map scale type](#user-content-map-scale-type)
+    * [Projection and datum](#user-content-projection-and-datum)
+    * [Fullscreen display](#user-content-fullscreen-display)
+    * [Distance ruler](#user-content-distance-ruler)
+    * [Synchronization of map views](#user-content-synchronization-of-map-views)
+    
 * * * * * * * * * *
  
 # Details of map use
@@ -47,11 +48,11 @@ The following image shows the layout of the various selection possibilities in t
 
 _Comments:_
 
-* Each map view has its own set of activated map.
+* Each map view has its own set of activated maps.
 * Re-order the activated maps with drag-and-drop.c
 * The map opacity slider controls the map visibility in a map overlay. Having several activated maps you can use this slider to look through a map to see the next one.
 * The visibility range controls the zoom levels for which the map is displayed.
-* The visibility of object types allows to suppress the display of some object types in the map.
+* The visibility of object types allows suppressing the display of some object types in the map.
 * The visibility of details controls how many map details are shown at a given zoom level.
 * The layout of map objects can be changed by using different type files for the map.
 * The data opacity (slider in the data and not in the map tab!) controls the opacity of the GIS data in the workspace.
@@ -64,11 +65,11 @@ A map *visibility range* is the range between some maximum zoom level and some m
 Vector and raster maps loaded into QMS have, in general, 2 visibility ranges:
 
 * A predefined visibility range defined with the map itself.
-* A user controlled visibility range.
+* A user-controlled visibility range.
 
 The user-defined visibility range of a map is controlled with the help of the visibility range slider in the docked map window. To define such a range proceed as follows:
 
-* Check if the buttons on the left and on the right side of the slider are both green. If not, then click on each red button to change its color to green. If both bottoms are green, then the map is displayed on all zoom levels.
+* Check if the buttons on the left and the right side of the slider are both green. If not, then click on each red button to change its color to green. If both bottoms are green, then the map is displayed on all zoom levels.
 * Zoom in the map up to the wanted maximum zoom.
 * Click the small icon on the left side of the slider. The button changes its color to red as an indication that a range limit is defined.
 * Zoom out the map up to the wanted minimum zoom.
@@ -85,7 +86,7 @@ This feature allows you to switch from one map to another one depending on the z
 If visibility ranges of activated maps overlap, then the lowest activated map in the maps list is drawn.
 
 
-In the following example 4 different maps of different types with different levels of detail are activated. Each map has its own visibility range. The ranges are disjoint. The waypoint on the map (red diamond near the lower right corner) is shown on 4 different maps depending on the zoom level (check the slider handle positions). The details in the map decrease when decreasing the scale of the map (when zooming out).
+In the following example, 4 different maps of different types with different levels of detail are activated. Each map has its visibility range. The ranges are disjoint. The waypoint on the map (red diamond near the lower right corner) is shown on 4 different maps depending on the zoom level (check the slider handle positions). The details in the map decrease when decreasing the scale of the map (when zooming out).
 
 ![Map visibility range][MapScale1] ![Map visibility range][MapScale2]
 
@@ -109,17 +110,17 @@ The following image shows the layout of the various selection possibilities in t
 * Name of DEM data. A small triangle in front of the name indicates that the DEM data is active, i.e. used by QMS. Clicking the triangle opens the adjustable properties for this DEM data:
     * Opacity
     * Visibility range (range of data use)
-    * Hill shading intensity
+    * Hill-shading intensity
     * Slope selection
     * Slope colors and custom slope settings
     * Elevation limit
 
 _Comments:_
 
-* The opacity slider controls the visibility (opacity) of the hill shading, slope and elevation limit layers on a map.
-* The visibility range controls the zoom levels for which is used for hill shading, slope and elevation limit layers are displayed.
-* The hill shading slider controls the intensity used for the display of hill shading.
-* The slope selection allows to choose one of the predefined slope models. In the case of the "__custom__" model
+* The opacity slider controls the visibility (opacity) of the hill-shading, slope, and elevation limit layers on a map.
+* The visibility range controls the zoom levels for which is used for hill-shading, slope, and elevation limit layers are displayed.
+* The hill-shading slider controls the intensity used for the display of hill-shading.
+* The slope selection allows choosing one of the predefined slope models. In the case of the "__custom__" model,
   the user can define 5 personal slope levels (click on a value and adjust it).
 * If the elevation limit property is selected, then an extra magenta-colored layer is drawn on the map showing areas above the given limit. This is of special interest when planning aviation routes.
 
@@ -128,25 +129,25 @@ _Comments:_
 
 A *range of use* of elevation data is the range between some maximum zoom level and some minimum zoom level at which the DEM is used in a QMS map view for creating data objects, for hill-shading, for showing slopes, and for some other purposes.
 
-Elevation data can b e considered as some kind of map (an elevation map). That is the reason why elevation range selection is done in the same way as for [visibility range selection][MapRange] of maps. Therefore, handling of the range selection slider is not repeated here.
+Elevation data can be considered as some kind of map (an elevation map). That is the reason why elevation range selection is done in the same way as for [visibility range selection][MapRange] of maps. Therefore, handling of the range selection slider is not repeated here.
 
 DEM files may consist of data with different precision. Defining (disjoint) use ranges for each DEM file makes it possible to use high precision elevation data when zoomed to a level with high detail of the map and to use less precise elevation data when working with an overview map.
 
-The red overlay in the next image shows the area where elevation data of the used DEM file `N51E010` is available. Here, a use range is not selected (both slider buttons are green). The QMS status line displays the elevation at the mouse pointer, if it is inside the data range of this DEM file. Elevation data from this DEM file is not available for locations outside the red area.
+The red overlay in the next image shows the area where elevation data of the used DEM file `N51E010` is available. Here, a use range is not selected (both slider buttons are green). The QMS status line displays the elevation at the mouse pointer if it is inside the data range of this DEM file. Elevation data from this DEM file is not available for locations outside the red area.
 
 ![Extend of elevation tile][EleTile]
 
-Now, let's activate a second DEM file and let's define a use range for each of the files:
+Now, let's activate a second DEM file, and let's define a use range for each of the files:
 
 ![Elevation data from DEM][EleRange1]
 
-The zoom in the left image is in the use range of the first DEM file (check the position of the slider handle!) but not in the use range of the second DEM file. In this situation the slope is activated and shown because elevation data is available at this zoom level from the first DEM file. A red elevation limit overlay is not displayed. It is only active for the second DEM file. Elevation data for this DEM file is not available at the given zoom level.
+The zoom in the left image is in the use range of the first DEM file (check the position of the slider handle!) but not in the use range of the second DEM file. In this situation, the slope is activated and shown because elevation data is available at this zoom level from the first DEM file. A red elevation limit overlay is not displayed. It is only active for the second DEM file. Elevation data for this DEM file is not available at the given zoom level.
 
 The zoom level in the right image is in the use range of the second DEM file but not in the use range of the first DEM file. Here, the red elevation limit is active and shown. Slopes are not shown. They are not active for the second DEM file. Elevation data is not available at this zoom level for the first DEM file.
 
-This example demonstrates how slope, hill-shading and other elevation features can be made dependent on the zoom level.
+This example demonstrates how slope, hill-shading, and other elevation features can be made dependent on the zoom level.
 
-If use ranges of activated DEM files overlap, then all elevation-dependent features of all DEM files in the intersection of the use ranges are displayed as shown in the next image. Here, the slope is derived from the first DEM file and the elevation limit (the reddish colored part around the waypoint at the summit) from the second one. The reddish area is opaque due to the opacity setting for the second DEM file. Thus, in this area the slope below the red area is visible, too. 
+If use ranges of activated DEM files overlap, then all elevation-dependent features of all DEM files in the intersection of the use ranges are displayed as shown in the next image. Here, the slope is derived from the first DEM file and the elevation limit (the reddish-colored part around the waypoint at the summit) from the second one. The reddish area is opaque due to the opacity setting for the second DEM file. Thus, in this area, the slope below the red area is visible, too. 
 
 If no ranges are defined, then all features selected in all DEM files are drawn as well.
 
@@ -154,12 +155,12 @@ If no ranges are defined, then all features selected in all DEM files are drawn 
 
 If elevation data is required for a data object, the activated DEM files are searched starting with the top-most one for valid elevation data. Elevation data is taken from the first DEM file that can provide it regardless of the use ranges. As a consequence, activated DEM files should be arranged by the precision of the elevation data with the highest precision on top.
 
-The behavior of the elevation-related data under the mouse cursor (the ones shown in the status line of the QMS GUI) is slightly different. In this case, the use ranges are respected. Elevation and slope at the mouse cursor are taken from first DEM file with matching use range containing the elevation for the given position. If there is no matching range, then elevation is not shown in the status bar.
+The behavior of the elevation-related data under the mouse cursor (the ones shown in the status line of the QMS GUI) is slightly different. In this case, the use ranges are respected. Elevation and slope at the mouse cursor are taken from the first DEM file with a matching use range containing the elevation for the given position. If there is no matching range, then elevation is not shown in the status bar.
 
 ## Map scale type
 
 Selecting the menu `View  - Setup Map View` opens a map view setup window.
-In this window the user can set the map scales to _Logarithmic_ or _Square_.
+In this window, the user can set the map scales to _Logarithmic_ or _Square_.
 
 A change of this option leads to a different zoom behavior of maps.
 
@@ -168,7 +169,7 @@ zooming with a square scale changes the scale faster than zooming with a logarit
 
 The minimum and maximum zoom levels (scales) are nearly the same for both scales.
 
-For square scales the next zoom step leads to a scale which is approximately changed by a factor 2
+For square scales, the next zoom step leads to a scale that is approximately changed by a factor of 2
 compared with the previous one. This scale is recommended for online (TMS, WMTS) maps.
 
 ## Projection and datum
@@ -202,7 +203,7 @@ map view.
 
 Some properties of coordinate systems are illustrated in the following images using a map for the whole of Germany:
 
-* _Map and grid settings as mentioned at the begin of this section:_ 
+* _Map and grid settings as mentioned at the beginning of this section:_ 
     * default WGS84 display of map and grid
     * coordinates are longitude and latitude
     * map and grid coordinates are equal
@@ -222,8 +223,8 @@ Some properties of coordinate systems are illustrated in the following images us
     * map coordinates are UTM (northing/easting)
     * as a consequence of UTM coordinates in the map and lon/lat coordinates in the grid: grid lines are curved
     * edges of the map view have constant northing resp. easting values
-    * map is distorted compared with previous image due to the use of different coordinate systems
-    * coordinates and grid coordinates in status line are equal (even if the coordinates used for map rendering
+    * map is distorted compared with the previous image due to the use of different coordinate systems
+    * coordinates and grid coordinates in the status line are equal (even if the coordinates used for map rendering
       have changed, the location on the map is always shown with lat/lon coordinates)
     * grid coordinates at the edges of the map window show longitude and latitude   
     
@@ -242,22 +243,22 @@ Some properties of coordinate systems are illustrated in the following images us
     * straight grid lines
     * grid lines parallel to the edges of the map view
     * grid coordinates at the edges of the map window show northing resp. easting
-    * coordinates in status line are different: lon/lat followed by UTM for grid
+    * coordinates in the status line are different: lon/lat followed by UTM for grid
  
     ![UTM for map and grid](images/DocAdv/MapGrid3.jpg "UTM for map and grid")
     
 _Remarks:_  
 
-* Curved grid lines and map distortion are clearly visible if the map is displayed at a large scale. The smaller the 
+* Curved grid lines and map distortion are clearer visible if the map is displayed at a large scale. The smaller the 
   map area displayed in the map view the less obvious are these distortions.
 * A side effect of using coordinate systems with different features is the change of the map scale when 
   moving the map over long distances to the north or south (not zooming the map).
-* Many projections are defined for use within a certain region (e.g. an UTM zone). Using such a projection outside its area of definition (e.g. in a different UTM zone) may lead to weird screen results.
+* Many projections are defined for use within a certain region (e.g. a UTM zone). Using such a projection outside its area of definition (e.g. in a different UTM zone) may lead to weird screen results.
 * Often geographical lon/lat coordinates are given without mentioning the used coordinate system. A typical situation is the use of some national
   coordinate system. The following image shows map and grid coordinates in lon/lat format. The map coordinate system is the international WGS84 one, the grid
   coordinate system is the German Potsdam datum. WPT2 is located at 50° North (WGS84/map coordinate), the corresponding grid coordinate is 50.001162° North (Potsdam datum).
   WPT1 is a WPT located at 50° North (Potsdam datum). The distance between both waypoints is more than 100 m. This demonstrates also the danger of using coordinates
-  with unknown coordinate system (can happen with coordinates from printed raster maps). Trying different grid settings can help
+  with an unknown coordinate system (can happen with coordinates from printed raster maps). Trying different grid settings can help
   to identify the coordinate system which was used when describing a waypoint.
   
     ![Different lon/lat coordinates](images/DocAdv/MapGrid4.jpg "Different lon/lat coordinates")
@@ -285,7 +286,7 @@ The purpose of the distance ruler is to find distances along straight line segme
 To use the distance rule proceed as follows:
 
 * Open a map view.  
-* Right-click with the mouse in the map view to open the context menu and select the menu entry `Ruler`. The mouse icon will change to the ruler icon ![Ruler icon](images/DocAdv/cursorRuler.png "Ruler icon"). A ruler toolbar pops-up at the upper left corner of the map view. Bubble boxes explain the meaning of each toolbar icon when moving the mouse on it. The icons in the middle of the toolbar have 2 states: "pressed/selected" or "not pressed/selected".
+* Right-click with the mouse in the map view to open the context menu and select the menu entry `Ruler`. The mouse icon will change to the ruler icon ![Ruler icon](images/DocAdv/cursorRuler.png "Ruler icon"). A ruler toolbar pops up at the upper left corner of the map view. Bubble boxes explain the meaning of each toolbar icon when moving the mouse on it. The icons in the middle of the toolbar have 2 states: "pressed/selected" or "not pressed/selected".
 
     ![Ruler toolbar](images/DocAdv/Ruler1.png "Ruler toolbar")
     
@@ -314,7 +315,7 @@ To use the distance rule proceed as follows:
 
     ![Distance measurement](images/DocAdv/Ruler2.png "Distance measurement")
 
-* Using the respective toolbar icon the ruler line segments can be converted into a track, a route or an area. The endpoints of the line segments can be converted into waypoints. 
+* Using the respective toolbar icon, the ruler line segments can be converted into a track, a route, or an area. The endpoints of the line segments can be converted into waypoints. 
 * _Hints:_ 
     * If the supplied waypoint name ends with a digit, then the waypoints are numbered consecutively as shown in the next image. Otherwise, all waypoints get the same name.
 
@@ -325,11 +326,32 @@ To use the distance rule proceed as follows:
     
         ![Recalculated route](images/DocAdv/Ruler4.png "Recalculated route")
  
-    * The 2 comboboxes in the ruler toolbar can be used to select a fixed distance and a fixed angle. In this case the segments have lengths that are multiples of the given distance and the angles between segments are multiples of the given angle.
+    * The 2 comboboxes in the ruler toolbar can be used to select a fixed distance and a fixed angle. In this case, the segments have lengths that are multiples of the given distance and the angles between segments are multiples of the given angle.
 
         ![Ruler with fixed distances and angles](images/DocAdv/Ruler5.png "Fixed distances/angles")
  
-* Finally, press the `Close` button in the toolbar to close the ruler tool.    
+* Finally, press the `Close` button in the toolbar to close the ruler tool.  
+
+## Synchronization of map views
+
+___Feature available starting with QMS dev version commit b423c02 (May 8 11:31:02 2021 +0200)!___
+
+QMS can display maps in one or several [map views][DocContrMapDEM]. As an example, assume that one map view displays a road map, another one orthophotos for the region shown on the road map.
+
+When moving or zooming the map in one view it can be desirable that the maps in the other views perform the same operation so that maps in different views remain in sync.
+
+This synchronization of maps in different map views can be switched on with the menu entry `View - Link map views`. Selecting this menu entry again switches off the synchronization.
+
+**Remark:** Maps in different map views may use different [projection and datum][AdvMapDetails] and [scales][AdvMapScales]. As a result of this, a rectangular map area in one view may fail to be a rectangular area in the other view. Synchronization is not possible in such a case. Thus, before using map synchronization the user has to ensure equal map projections, datums,and scales in the map views. Otherwise, the following error message is shown and synchronization is switched off:
+
+![Error in map synchronization][MapSyncErr]
+
+
+[MapSyncErr]:     images/DocAdv/MapSyncError.png      "Error in map synchronization"
+
+[DocContrMapDEM]: DocControlMapDem#user-content-workspace          "Map properties"
+[AdvMapDetails]:  AdvMapDetails#user-content-projection-and-datum  "Map projection and datum"
+[AdvMapScales]:   AdvMapDetails#user-content-map-scale-type        "Map scale type"
 
 [MapRange]: #user-content-use-of-map-visibility-range "Use of map visibility range"
     
