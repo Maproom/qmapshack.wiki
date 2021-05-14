@@ -13,7 +13,7 @@
  
 # Cutting maps
 
-With the help of the cut tool, the user can cut off (crop) unwanted parts at the edges of a raster map (e.g. map descriptions). Do this a polygon (a mask) has to be defined.
+With the help of the cut tool, the user can cut off (crop) unwanted parts at the edges of a raster map (e.g. map descriptions). To do this a polygon (a mask) has to be defined.
 The map area within this polygon (and in the map) is kept as new map area, the area outside the polygon is removed from the map. Technically, this is done by 
 making the outside part of the map image transparent. As a consequence, only the transparency information in the map image (the alpha channel values) and not the image 
 size itself is changed. Thus, cutting a map is without influence on existing reference points for the map.
@@ -79,7 +79,7 @@ _Remarks:_
     * Move the cut point on this zoom level to its precise location.
     * Repeat the previous step for each cut point.
 * The cut tool can be used for referenced and unreferenced map images. When cutting a referenced map, then the resulting cut map is again a referenced map. Saved cut masks consist of a list of the used reference points. In the case of an unreferenced map, the reference points are defined using their pixel coordinates whereas for referenced maps geocoordinates are used (for a restriction compare [Example 2][Example2]). Thus, a saved cut mask for a referenced map can be used for another referenced map, too. [Example 2][Example2] below demonstrates the repeated use of a cut mask. 
-
+* Experienced users may change some GDAL default parameters to equilibrate performance, image file size, and image accuracy using a special group box for GDAL parameters. For details compare the page ["Optional GDAL settings"][GDALSettings].
 
 ## Example 1: Cutting of Russian military maps
 
@@ -198,7 +198,7 @@ The next image shows how the cut mask created for the first map is applied to th
 
 ![Cut mask for referenced map ][RefCutMask2]
 
-At the end of this cut process all cut maps are referenced and show the same area.
+At the end of this cut process, all cut maps are referenced and show the same area.
 
           
 *Remarks:* 
@@ -226,6 +226,7 @@ At the end of this cut process all cut maps are referenced and show the same are
 
 [QMSChangelog]: https://github.com/Maproom/qmapshack/blob/dev/changelog.txt "QMS changelog"
     
+[GDALSettings]: GDALSettings  "Optional GDAL settings"
     
     
         

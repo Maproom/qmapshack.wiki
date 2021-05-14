@@ -1,3 +1,5 @@
+[Prev](QMTAxAdvToc) (Complete table of contents) | [Home](QMTHome) | [Manual](QMTDocMain) | [Index](QMTAxAdvIndex) | () Next
+- - -
 
 # Index
 
@@ -18,7 +20,7 @@ _The symbol_ " ⊞ " _is used as a separator in the case that several links belo
 
 
 
-[C](#user-content-c) [E](#user-content-e) [G](#user-content-g) [M](#user-content-m) [O](#user-content-o) [Q](#user-content-q) [R](#user-content-r) [S](#user-content-s)
+[C](#user-content-c) [E](#user-content-e) [G](#user-content-g) [M](#user-content-m) [O](#user-content-o) [P](#user-content-p) [Q](#user-content-q) [R](#user-content-r) [S](#user-content-s)
 
 ------
 
@@ -41,6 +43,9 @@ _The symbol_ " ⊞ " _is used as a separator in the case that several links belo
 **Cut tool, description**
 :  [Cut tool](CutTool "Cut tool")
 
+**Cut tool, optional GDAL settings**
+:  [Optional GDAL settings](GDALSettings "Optional GDAL settings")
+
 **Cut tool, use of georeferenced cut mask**
 :  [Example 2: Repeated use of a cut map](CutTool#user-content-example-2-repeated-use-of-a-cut-map "Example 2: Repeated use of a cut map")
 
@@ -54,6 +59,9 @@ _The symbol_ " ⊞ " _is used as a separator in the case that several links belo
 
 ## G
 
+
+**GDAL, optional settings**
+:  [Optional GDAL settings](GDALSettings "Optional GDAL settings")
 
 **Grid tool, description**
 :  [Grid tool](GridTool "Grid tool")
@@ -71,6 +79,13 @@ _The symbol_ " ⊞ " _is used as a separator in the case that several links belo
 
 **Overview tool, description**
 :  [Overview tool](OverviewTool "Overview tool")
+
+
+## P
+
+
+**Palette tool, optional GDAL settings**
+:  [Optional GDAL settings](GDALSettings "Optional GDAL settings")
 
 
 ## Q
@@ -107,9 +122,15 @@ _The symbol_ " ⊞ " _is used as a separator in the case that several links belo
 **Reference tool, description**
 :  [Reference tool](ReferenceTool "Reference tool")
 
+**Reference tool, optional GDAL settings**
+:  [Optional GDAL settings](GDALSettings "Optional GDAL settings")
+
 
 ## S
 
 
 **Setup, QMapTool**
 :  [Setup](InstallSetup#user-content-setup "Setup")
+
+- - -
+[Prev](QMTAxAdvToc) (Complete table of contents) | [Home](QMTHome) | [Manual](QMTDocMain) | [Index](QMTAxAdvIndex) | [Top](#) | () Next

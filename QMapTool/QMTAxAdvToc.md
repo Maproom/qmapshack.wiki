@@ -1,3 +1,6 @@
+[Prev](QMTAxMenuStructure) (Main menu overview) | [Home](QMTHome) | [Manual](QMTDocMain) | [Index](QMTAxAdvIndex) | (Index) [Next](QMTAxAdvIndex)
+- - -
+
 # Complete table of contents
 
 ___Do not edit - automatically created from DocMain!___
@@ -37,6 +40,7 @@ ___Do not edit - automatically created from DocMain!___
     * [Color palette tool](PaletteTool)
         * [Basic information](PaletteTool#user-content-basic-information)
         * [More details](PaletteTool#user-content-more-details)
+    * [Optional GDAL settings](GDALSettings)
 
 
 ## Appendix
@@ -56,3 +60,6 @@ ___Do not edit - automatically created from DocMain!___
     * [Q](QMTAxAdvIndex#user-content-q)
     * [R](QMTAxAdvIndex#user-content-r)
     * [S](QMTAxAdvIndex#user-content-s)
+
+- - -
+[Prev](QMTAxMenuStructure) (Main menu overview) | [Home](QMTHome) | [Manual](QMTDocMain) | [Index](QMTAxAdvIndex) | [Top](#) | (Index) [Next](QMTAxAdvIndex)

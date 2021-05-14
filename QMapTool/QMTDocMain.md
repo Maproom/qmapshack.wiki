@@ -31,6 +31,7 @@ large changes to the GUI. However, smaller changes will be ignored.
     * [Reference tool](ReferenceTool)
     * [Grid tool](GridTool)
     * [Color palette tool](PaletteTool)
+    * [Optional GDAL settings](GDALSettings)
     
 ## Appendix
 

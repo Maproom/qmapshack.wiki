@@ -65,6 +65,13 @@ ___Basic usage___
     * [Basic information](PaletteTool#user-content-basic-information)
     * [More details](PaletteTool#user-content-more-details)
 
+* [Optional GDAL settings](GDALSettings)
+    1. GDAL|optional settings
+    1. Cut tool|optional GDAL settings
+    1. Reference tool|optional GDAL settings
+    1. Palette tool|optional GDAL settings
+
+
 * [Properties of some commonly used coordinate systems](EpsgOverview)
     1. Coordinate systems|commonly used
     1. EPSG|description of some systems

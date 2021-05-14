@@ -1,5 +1,3 @@
-[Prev](AxGlossary) (Glossary) | [Home](Home) | [Manual](DocMain) | [Index](AxAdvIndex) | () Next
-- - -
 
 # Index
 
@@ -1923,6 +1921,3 @@ _The symbol_ " ⊞ " _is used as a separator in the case that several links belo
 
 **Workspace, setup**
 :  [Workspace setup](AdvSetup#user-content-workspace-setup "Workspace setup")
-
-- - -
-[Prev](AxGlossary) (Glossary) | [Home](Home) | [Manual](DocMain) | [Index](AxAdvIndex) | [Top](#) | () Next

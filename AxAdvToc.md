@@ -1,6 +1,3 @@
-[Prev](AxMenuStructure) (Main and context menu overview) | [Home](Home) | [Manual](DocMain) | [Index](AxAdvIndex) | (Glossary) [Next](AxGlossary)
-- - -
-
 # Complete table of contents
 
 ___Do not edit - automatically created from DocMain!___
@@ -667,6 +664,3 @@ ___Do not edit - automatically created from DocMain!___
     * [U](AxAdvIndex#user-content-u)
     * [V](AxAdvIndex#user-content-v)
     * [W](AxAdvIndex#user-content-w)
-
-- - -
-[Prev](AxMenuStructure) (Main and context menu overview) | [Home](Home) | [Manual](DocMain) | [Index](AxAdvIndex) | [Top](#) | (Glossary) [Next](AxGlossary)

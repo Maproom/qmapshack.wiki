@@ -38,13 +38,13 @@ To work with the QMT reference tool proceed as follows:
 1. Click the `Add reference point` icon (![Add reference icon](QMapTool/images/RefAdd.png "Add reference icon")). The map cursor now is a cross-hair one.
 1. Move the mouse cursor on each of the known reference points as precisely as possible (use mouse wheel to zoom map!) and left-click to fix the reference point.
 1. Insert the WGS84 coordinates of the reference point into the pop-up window. The input format is shown as soon as input is started. A small black square is shown
-   at the reference point in the map. The coordinates and the pixel location of the reference point are inserted into the list of reference points in the tool window.
+   at the reference point on the map. The coordinates and the pixel location of the reference point are inserted into the list of reference points in the tool window.
 
      ![Input of WGS84 coordinates](QMapTool/images/RefToolCoord.jpg "Input of WGS84 coordinates")
 
-     _Remark:_ An easy way to get reference points into QMT is to use QMS. Find some reference point which is on the raster map and on the
+     _Remark:_ An easy way to get reference points into QMT is to use QMS. Find some reference point which is on the raster map and the
      QMS map as well. Right-click the QMS map at the reference point location to get a context menu and then click `Copy position`. This copies the current position to
-     the clipboard. Now, go to to the QMT window and add the reference point. When being asked for the coordinates simply press `CTRL-V` to insert the coordinates
+     the clipboard. Now, go to the QMT window and add the reference point. When being asked for the coordinates simply press `CTRL-V` to insert the coordinates
      found in QMS.
      
 1. Click the `Start projection wizard` icon (![Start projection wizard](QMapTool/images/GridWizzard.png "Start projection wizard")) and select the coordinate system for the output of referenced data. An example is shown in the next image.
@@ -67,9 +67,9 @@ Icon | Tooltip | Comment
 ![Reload](QMapTool/images/Reload.png "Reload") | Reload the currently selected map | Reference points aren't changed.
 ![MoveArrow](QMapTool/images/MoveArrow.png "MoveArrow") | Move the map and zoom | Zoom with mouse wheel.
 ![RefAdd](QMapTool/images/RefAdd.png "RefAdd") | Add reference point | Move mouse to wanted point, left-click and insert coordinates into the coordinate definition window.
-![RefMove](QMapTool/images/RefMove.png "RefMove") | Move reference point | Reposition misplaced reference point. A selected reference point either in the list or in the map changes the square color to red. Left-click the reference point in the map, move it to new location and left-click again to fix it.
+![RefMove](QMapTool/images/RefMove.png "RefMove") | Move reference point | Reposition misplaced reference point. A selected reference point either in the list or in the map changes the square color to red. Left-click the reference point on the map, move it to new location, and left-click again to fix it.
 ![RefDel](QMapTool/images/RefDel.png "RefDel") | Remove single reference point | A selected reference point either in the list or in the map changes the square color to red. Left-click in the map to remove it.
-![RefMoveAuto](QMapTool/images/RefMoveAuto.png "RefMoveAuto") | Move reference point with automode. This will pick-up (move the mouse to) the next point after you moved a reference point. | Press `b` or `n` on the keyboard to jump to the previous or next reference point in the list.
+![RefMoveAuto](QMapTool/images/RefMoveAuto.png "RefMoveAuto") | Move reference point with automode. This will pick up (move the mouse to) the next point after you moved a reference point. | Press `b` or `n` on the keyboard to jump to the previous or next reference point in the list.
 ![RefDelAll](QMapTool/images/RefDelAll.png "RefDelAll") | Remove all reference points | Requires additional confirmation of deletion.
 ![GridTool](QMapTool/images/GridTool.png "GridTool") | Switch to the [grid tool](GridTool) | Reference tool add-on for fast creation of reference points if map has known grid.
 ![LoadGcp](QMapTool/images/LoadGcp.png "LoadGcp") | Load reference points from GCP file | Load previously defined and saved reference points from file.
@@ -83,9 +83,10 @@ Icon | Tooltip | Comment
   referencing is carried out for each of the loaded map files.
   
   
-_Remark:_ the `Create overviews ...` option is available in 4 QMT tools (cut tool, overview tool, reference tool, palette tool). This is necessary because there is no fixed order of
-    using these tools. When one of these tools calls GDAL for some operation, then GDAL doesn't read the overview information contained in the raster map file. Thus, overview 
-    information should be recreated after such a GDAL operation and this is supported in each of the tools.
+_Remarks:_ 
+
+* The `Create overviews ...` option is available in 4 QMT tools (cut tool, overview tool, reference tool, palette tool). This is necessary because there is no fixed order of using these tools. When one of these tools calls GDAL for some operation, then GDAL doesn't read the overview information contained in the raster map file. Thus, overview information should be recreated after such a GDAL operation and this is supported in each of the tools.
+* Experienced users may change some GDAL default parameters to equilibrate performance, image file size, and image accuracy using a special group box for GDAL parameters. For details compare the page ["Optional GDAL settings"][GDALSettings].
 
 ## Example: Referencing of Russian military maps
 
@@ -96,7 +97,7 @@ These maps have a large boundary for map metadata information.
 
 Typically, Russian military maps are georeferenced with reference information provided in the OziExplorer MAP format. As a rule, the Krassowski ellipsoid 
 (epsg 4284, Pulkovo 1942)
-is used in the MAP file for lat/lon coordinates. In this example it is assumed that the differences between these coordinates and the WGS84 lat/lon coordinates
+is used in the MAP file for lat/lon coordinates. In this example, it is assumed that the differences between these coordinates and the WGS84 lat/lon coordinates
 used in the reference tool can be neglected.
 
 Using a text editor and the information from the MAP file it is easy [to cut](CutTool#user-content-example-1-cutting-of-russian-military-maps) 
@@ -104,7 +105,7 @@ and reference such maps with QMT. Follow these steps for downloading and referen
 
 * Select a map on [http://loadmap.net](http://loadmap.net).
 * When downloading the selected map, 2 files are offered: a GIF and a MAP file. Download both files and put them into some directory.
-* As an example the files `001m--m36--(1989).gif`, `001m--m36--(1989).map` will be used in this discussion.
+* As an example, the files `001m--m36--(1989).gif`, `001m--m36--(1989).map` will be used in this discussion.
 * Open the MAP file in a text editor and find the lines labeled `POINT` near the top of the file.
 * Assume the MAP file has non-zero values in the latitude and longitude columns of the line labeled `Point01` (the other case is described at the end of this subsection).
 * In the example these lines are
@@ -150,8 +151,8 @@ and reference such maps with QMT. Follow these steps for downloading and referen
 * Define final map projection.  
 * Click `Start` to create a new referenced map file.
 
-For some MAP files the described procedure may fail because there are no latitude/longitude coordinates in the `Point` lines.
-In this case the described procedure for creating the GCP output file should be changed slightly as follows:
+For some MAP files, the described procedure may fail because there are no latitude/longitude coordinates in the `Point` lines.
+In this case, the described procedure for creating the GCP output file should be changed slightly as follows:
 
 * Find lines labeled `MMPXY` and `MMPLL` near the end of the MAP file.
 * An example of such lines is
@@ -165,7 +166,7 @@ In this case the described procedure for creating the GCP output file should be 
         MMPLL,3,39.5,43.8333333333
         MMPLL,4,39.25,43.8333333333
         
-* The `MMPXY,i` lines gives the values for the first two fields (pixel coordinates) in the new output line.
+* The `MMPXY,i` lines give the values for the first two fields (pixel coordinates) in the new output line.
 * The corresponding `MMPLL,i` lines gives the longitude and latitude coordinates for the new output line.
 * Build for each such pair a new line of the form
 
@@ -175,6 +176,7 @@ In this case the described procedure for creating the GCP output file should be 
   
 * Proceed as described in the first part of this subsection. 
   
+[GDALSettings]: GDALSettings  "Optional GDAL settings"
 
    
     

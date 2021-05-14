@@ -1,4 +1,4 @@
-[Prev](GridTool) (Grid tool) | [Home](QMTHome) | [Manual](QMTDocMain) | [Index](QMTAxAdvIndex) | (Properties of some commonly used coordinate systems) [Next](EpsgOverview)
+[Prev](GridTool) (Grid tool) | [Home](QMTHome) | [Manual](QMTDocMain) | [Index](QMTAxAdvIndex) | (Optional GDAL settings) [Next](GDALSettings)
 - - -
 
 ***Table of contents***
@@ -13,7 +13,7 @@
 
 Quite often RGBA colors are used in raster map files because the large 
 color space allows to scale and rotate the map without any loss
-of quality. But it results into rather large files. The file size can
+of quality. But it results in rather large files. The file size can
 be optimized by using a color palette instead of the RGBA color space.
 The impact on quality is low as long as the user doesn't want to scale or 
 rotate the map. If it is necessary to combine several files with a color palette, all 
@@ -31,7 +31,7 @@ Look in the output for lines of the form
   
     `Band 3 Block=4096x1 Type=Byte, ColorInterp=Blue`
   
-In the first case the map has already a color palette. In the second one RGB colors are used and the palette tool can be applied to convert the map image to 
+In the first case, the map has already a color palette. In the second one RGB colors are used and the palette tool can be applied to convert the map image to 
 a new one with a color palette.  
 
 
@@ -44,7 +44,7 @@ To add a color palette to a map proceed as follows:
 1. Click the `Open` (`Add map files to list`) icon (![Add file](QMapTool/images/PathBlue.png)) and select one or several raster maps. 
 
     * _Attention:_ If more than one map is loaded into the palette tool, then all maps must be georeferenced with the same coordinate system.
-    * A tooltip pops-up when the mouse pointer is located on the filename of a map. This tooltip shows some of the properties of the map. Here, the user can see if the map is georeferenced and what the coordinate system is.
+    * A tooltip pops up when the mouse pointer is located on the filename of a map. This tooltip shows some of the properties of the map. Here, the user can see if the map is georeferenced and what the coordinate system is.
     * A selected raster map is loaded into the QMT map window. 
      
 1. Select the radio button `Single files, filename suffix`, if a color palette should be added to each file. 
@@ -76,12 +76,13 @@ The following image shows the complete palette tool with 2 maps and the tooltip 
     | ![Reload map](QMapTool/images/Reload.png) | Reload the currently selected map | 
  
 
-_Remark:_ 
+_Remarks:_ 
 
-* The `Create overviews ...` option is available in 4 QMT tools (cut tool, overview tool, reference tool, palette tool). This is necessary because there is no fixed order of
-  using these tools. When one of these tools calls GDAL for some operation, then GDAL doesn't read the overview information contained in the raster map file. Thus, overview 
-  information should be recreated after such a GDAL operation and this is supported in each of the tools.
-  
+* The `Create overviews ...` option is available in 4 QMT tools (cut tool, overview tool, reference tool, palette tool). This is necessary because there is no fixed order of using these tools. When one of these tools calls GDAL for some operation, then GDAL doesn't read the overview information contained in the raster map file. Thus, overview information should be recreated after such a GDAL operation and this is supported in each of the tools.
+* Experienced users may change some GDAL default parameters to equilibrate performance, image file size, and image accuracy using a special group box for GDAL parameters. For details compare the page ["Optional GDAL settings"][GDALSettings].  
+ 
+[GDALSettings]: GDALSettings  "Optional GDAL settings"
+ 
  
 - - -
-[Prev](GridTool) (Grid tool) | [Home](QMTHome) | [Manual](QMTDocMain) | [Index](QMTAxAdvIndex) | [Top](#) | (Properties of some commonly used coordinate systems) [Next](EpsgOverview)
+[Prev](GridTool) (Grid tool) | [Home](QMTHome) | [Manual](QMTDocMain) | [Index](QMTAxAdvIndex) | [Top](#) | (Optional GDAL settings) [Next](GDALSettings)
