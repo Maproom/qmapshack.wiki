@@ -34,6 +34,7 @@ This page gives an overview of all QMS actions that can be triggered via the mai
 | | Add Map View | Ctrl+T | - | - | Add Map View |
 | | Clone Map View | Ctrl+Shift+T | - | - | - |
 | | Change Map View Name | - | - | - | - |
+| | Link Map Views | - | true | - | All map views move and zoom to the same point. |
 | | Show Scale | - | true | - | - |
 | | Show Grid | Ctrl+G | true | - | - |
 | | POI Text | - | true | - | - |
@@ -211,7 +212,8 @@ This page gives an overview of all QMS actions that can be triggered via the mai
 | | Add Source | - | - | - | - |
 | | Delete Source | - | - | - | - |
 | **Map view window** | . | . | . | . | . |  
-| | Add POI as Waypoint | - | - | - | - |
+| | Add POI %1 as Waypoint | - | - | - | - |
+| | Zoom in to add POIs as Waypoints | - | - | - | - |
 | | Add Waypoint | - | - | - | - |
 | | Add Track | - | - | - | - |
 | | Add Route | - | - | - | - |
@@ -244,10 +246,10 @@ This page gives an overview of all QMS actions that can be triggered via the mai
 | **History widget in track edit window** | . | . | . | . | . |  
 | | Cut history before | - | - | - | - |
 | | Cut history after | - | - | - | - |
+ 
 
 
-
-(_Overview derived from commit 50a2b375 - 2021-02-13 10:52:38 +0100)_ 
+(_Overview derived from commit 8142acee - 2021-05-18 07:50:32 +0200)_ 
 
 
 

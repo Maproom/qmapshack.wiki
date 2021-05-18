@@ -38,6 +38,7 @@ The user can select the actions shown in the toolbar with the help of the mein m
  ![Geosearch](images/icons/SearchGoogle.png) | Geosearch | Geosearch | true |  
  ![Help](images/icons/Help.png) | Help | Help | - |  
  ![Import Database from QLandkarte](images/icons/DatabaseConvert.png) | Import Database from QLandkarte | Import QLandkarte GT database | - |  
+ ![Link Map Views](images/icons/LinkMap.png) | Link Map Views | All map views move and zoom to the same point. | true |  
  ![Load GIS Data](images/icons/LoadGIS.png) | Load GIS Data | Load projects from file | - |  
  ![Load Map View](images/icons/LoadView.png) | Load Map View | Restore view with active map and DEM list including the properties from a file | - |  
  ![Map Tooltip](images/icons/ToolTip.png) | Map Tooltip | Map Tooltip | true |  
@@ -85,7 +86,7 @@ The user can select the actions shown in the toolbar with the help of the mein m
 
 
 
-(_Overview derived from commit 50a2b375 - 2021-02-13 10:52:38 +0100_) 
+(_Overview derived from commit 8142acee - 2021-05-18 07:50:32 +0200_) 
 
 _Remarks:_
 

@@ -45,7 +45,6 @@ Example for the intersect mode where all data objects are selected that intersec
 The toolbar on the right side of the selection rectangle gives access to the supported actions. A tooltip pops-up when locating the mouse on a toolbox icon.
 The following table lists all actions of the toolbar:
 
-
 | Default icon |  On/selected state | Tooltip |
 |---------|--------|----------|
 |  ![Copy.png](images/icons/Copy.png) | - | Copy all selected items to a project. |
@@ -64,7 +63,6 @@ The following table lists all actions of the toolbar:
 |  ![MimePoiPOI.png](images/icons/MimePoiPOI.png) | ![MimePoiPOIActive.png](images/icons/MimePoiPOIActive.png) | Add POIs to selection. |
 |  ![SelectIntersectArea.png](images/icons/SelectIntersectArea.png) | ![SelectIntersectAreaOn.png](images/DocAdv/SelectIntersectAreaOn.png) | Select all items that intersect the selected area. |
 |  ![SelectExactArea.png](images/icons/SelectExactArea.png) | ![SelectExactAreaOn.png](images/DocAdv/SelectExactAreaOn.png) | Select all items that are completely inside the selected area. |
-
 
 _Comments:_
 

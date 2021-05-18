@@ -28,7 +28,7 @@ To add map overviews proceed as follows:
 1. Click the `Add overviews` button in the QMT `Tools` window  to open the overview tool.
 1. Click the `Open` (`Add map files to list`) icon (![](QMapTool/images/PathBlue.png)) and select a raster map. The raster map is loaded into the QMT map window.
 1. Select up to 6 zoom levels for which overviews should be created. _Remark:_ The selected value is used as reduction factor for the original image size.
-1. Select the `Overview as external file` checkbox (the overview file has an additional `OVR` extension added to the map file name, this file is a multipage TIFF file, 
+1. Select the `Overview as external file` checkbox (the overview file has an additional `OVR` extension added to the map filename, this file is a multipage TIFF file, 
    its pages can be checked/rendered in an image viewer). 
 1. Click the `Start` button to create the overview file.
 1. The shell window (if activated) shows the used GDAL commands and the progress of the operation.

@@ -51,7 +51,7 @@ Referenced maps in the OziExplorer format can be prepared for QMS as follows:
 * Use the QMapTool to cut the map to the necessary shape. For details compare the [QMapTool documentation](https://github.com/Maproom/qmapshack/wiki/CutTool).
   The result is a new file `rastermap_cut.tif` in the QMS map directory.
 * Open QMapShack and select the menu entry `Tool - VRT Builder`.  
-* Insert `rastermap_cut.tif` as source file name, insert a target file name and select the creation of overviews for better rendering of the map. 
+* Insert `rastermap_cut.tif` as source filename, insert a target filename and select the creation of overviews for better rendering of the map. 
 * Click the `Start` button in the tool.
 * Activate the new map in QMapShack.
 
@@ -203,7 +203,7 @@ _Create a basic WCS file:_
     * the _CoverageName_ node is the identifier for the elevation dataset (in simple words the layer),
     * the _Version_ is the WCS version that is used in the communication. If you don't know the version, try the default value 1.0.0 (read remarks about versions below).
 * The given example can be used to get online elevation data from the Spanish IGN server.
-* The URL of the WCS and the coverage names are usually provided  by authorities and data providers on their web sites. If you only know the WCS URL, you can try to get the   available coverage names by requesting the capabilities file in a web browser. (e.g.:  `http://www.example.com/example?request=Getcapabilities`).
+* The URL of the WCS and the coverage names are usually provided  by authorities and data providers on their websites. If you only know the WCS URL, you can try to get the   available coverage names by requesting the capabilities file in a web browser. (e.g.:  `http://www.example.com/example?request=Getcapabilities`).
 
 
 _Remarks:_
@@ -225,7 +225,7 @@ For Windows user, there is an integrated batch file, which will do all necessary
 [here](https://openmtbmap.org/de/tutorials/mkgmap/).
 
 In Linux, please check, if the package `p7zip-full` is installed – we need it to unpack the .exe file. Open the console and execute *sudo apt-get install p7zip-full* . We need 
-[Mkgmap](http://www.mkgmap.org.uk/), too. Also Java is required.
+[Mkgmap](https://www.mkgmap.org.uk/), too. Also Java is required.
 
 1. Download openmtbmap-ALPS and the latest version of mkgmap
 1. Create a folder like ~/openmtbmap_alps and unzip your downloaded version
@@ -253,7 +253,7 @@ Links (with further information and some tutorials):
 
 * [openmtbmap.org](https://openmtbmap.org/)
 * [velomap.org](https://velomap.org/)
-* [Mkgmap](http://www.mkgmap.org.uk/)
+* [Mkgmap](https://www.mkgmap.org.uk/)
 
 ### Script
 

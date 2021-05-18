@@ -14,7 +14,7 @@
 
 # POI files and POI
 
-***Early release of the description of upcoming feature - feature available only in some QMS dev versions!***
+***Feature available starting with QMS dev version commit 8142acee (2021-05-18 07:50:32 +0200)!***
 
 ## Introduction
 

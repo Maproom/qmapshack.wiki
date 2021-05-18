@@ -136,8 +136,8 @@ The following list gives an overview of the locations used for saving setup, con
 * **INI file**
     * *Purpose:* Save most of the QMS setup and configuration information in a usual INI file structure
     * *Commandline:* `qmapshack.exe -c my_inifile.ini`
-    * *Location (Windows):* defined with INI file name, if necessary, `my_inifile.ini` should include complete path
-    * *Location (Linux):* defined with INI file name, if necessary, `my_inifile.ini` should include complete path
+    * *Location (Windows):* defined with INI filename, if necessary, `my_inifile.ini` should include complete path
+    * *Location (Linux):* defined with INI filename, if necessary, `my_inifile.ini` should include complete path
 * **Registry (Windows only)** 
     * *Purpose:* Save most of the QMS setup and configuration information in a structure similar to the one used in QMS INI file. Registry is used, if no INI file is given on commandline.
     * *Location (Windows):* `HKCU\Software\QLandkarte\QMapShack`

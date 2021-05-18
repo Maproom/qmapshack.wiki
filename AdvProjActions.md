@@ -33,8 +33,7 @@ Files with GIS data (e.g. GPX files) can be loaded as new projects
 
 With the last 2 options the user can transfer quickly GIS data from a file to a database.
 
-The name of a new project from a GPX file is the name saved in the GPX metadata part of the file or, if this name is missing, the file
-name.
+The name of a new project from a GPX file is the name saved in the GPX metadata part of the file or, if this name is missing, the filename.
 
 ### Export database to GPX file
 
