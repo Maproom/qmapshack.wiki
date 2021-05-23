@@ -320,7 +320,7 @@ For SSL support, the 2 DLLs libcrypto-1_1-x64.dll and libssl-1_1-x64.dll from [O
 If you made it until here, it should not be too difficult for you to build them from source
 
 * Download the latest source of OpenSSL 1.1.x from [here](https://www.openssl.org/source/)
-* Follow the steps from [INSTALL.W64](https://github.com/openssl/openssl/blob/OpenSSL_1_1_1-stable/INSTALL.W64) to build libcrypto-1_1-x64.dll and libssl-1_1-x64.dll
+* Follow the steps from [NOTES.WIN](https://github.com/openssl/openssl/blob/OpenSSL_1_1_1-stable/NOTES.WIN) to build libcrypto-1_1-x64.dll and libssl-1_1-x64.dll
 * Adapt copyfiles.bat (step I.3) and QMapShack_Installer.nsi (step I.4) to deploy libcrypto-1_1-x64.dll and libssl-1_1-x64.dll to the directory where QMapShack is installed.
 
 Note: If you don't want to compile these libraries, you can also copy them from an existing QMS installation.
