@@ -196,17 +196,19 @@ Notes:
 - Qt5.12.10 is a long term release. So we might stick on it for a while.
 - If you prefer offline installation you can choose the right package in OFFLINE INSTALLERS section of that page
 
-### C5.) Compile the QuaZip library https://stachenov.github.io/quazip/
-- Get the latest version from the github download page https://github.com/stachenov/quazip/releases
+### C5.) Compile the QuaZip 1.x library https://stachenov.github.io/quazip/
+- Get the latest QuaZip 1.x version from the github download page https://github.com/stachenov/quazip/releases
 - unzip the file
 - Start the CMake GUI (you did install CMake before, didn't you)
 - Enter the path to the source directory (where you unzipped the sources to)
 - Enter the path where you want to build the quazip-library (should be a new directory)
 - Select "Visual Studio 15 2017 Win64" and "Use default native compilers"
-- add these two entries before running configure:
+- add these entries before running configure:
 
          CMAKE_PREFIX_PATH C:/Qt5/5.12.10/msvc2017_64    <-- this path has to match the actual Qt-installation
-         ZLIB_INCLUDE_DIRS C:/Qt5/5.12.10/msvc2017_64/include/QtZlib 
+         CMAKE_INSTALL_PREFIX M:/lib2017/QUAZIP_1        <-- this is where the compiled Quazip 1.1 will be installed to
+         ZLIB_ROOT M:/lib2017/zlib                       <-- this tells where to find the zlib headers
+         ZLIB_LIBRARY M:/lib2017/zlib/lib/zlibwapi.lib   <-- this tells where to find the zlib library
 
 - click 'configure'
     - verify no 'NOTFOUND' entries remain
@@ -215,14 +217,7 @@ Notes:
 
 - in Visual Studio select the solution configuration type 'Release' or 'RelWithDebInfo' (must match the configuration used to build QMS)
 - Right-Click on the ALL_BUILD project and select build to start the compilation
-- the last step created subdirectories 'Release' resp. 'RelWithDebInfo' in the quazip-build-directory. Within this directory the new build quazip5.dll and lib are to be found.
-- quazip-headerfiles are to be found in quazip-source-directory, subdirectory 'quazip'
-- create a new directory to collect quazip binaries and includes, e.g.
-~~~~
-  M:\lib2017\QUAZIP
-~~~~
-- In that directory, create a sub-directory 'include' and there copy the quazip header files 
-- In that directory, create a sub-directory 'lib' and there copy the quazip5.dll and lib files 
+- Right-Click on the INSTALL project and select build to start the isntallation
 
 ### C6.) Compile the jpeg library http://www.ijg.org/
 Note: libjpeg is needed for qmt_map2jnx. Other parts of QMapshack may use the jpeg libraries included in Qt or GDAL.
