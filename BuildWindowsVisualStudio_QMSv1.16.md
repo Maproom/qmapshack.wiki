@@ -15,8 +15,8 @@ _This page is the working draft for those changes_
     * [Required tools for building and installing](#required-tools-for-building-and-installing)
     * [Compile instructions](#compile-instructions)
         * [C0.) Install Microsoft Visual Studio 2017 (short: VS2017)](#c0-install-microsoft-visual-studio-2017-short-vs2017)
-        * [C1.) Compile the GDAL library, http://www.gdal.org/](#c1-compile-the-gdal-library-httpwwwgdalorg)
-        * [C2.) Compile the PROJ library http://trac.osgeo.org/proj/](#c2-compile-the-proj-library-httptracosgeoorgproj)
+        * [C1.) Compile the PROJ library http://trac.osgeo.org/proj/](#c1-compile-the-proj-library-httptracosgeoorgproj)
+        * [C2.) Compile the GDAL library, http://www.gdal.org/](#c2-compile-the-gdal-library-httpwwwgdalorg)
         * [C3.) Compile the routino library http://www.routino.org](#c3-compile-the-routino-library-httpwwwroutinoorg)
         * [C4.) Install Qt5.11 or above http://qt-project.org](#c4-install-qt511-or-above-httpqt-projectorg)
         * [C5.) Compile the QuaZip library https://stachenov.github.io/quazip/](#c5-compile-the-quazip-library-httpsstachenovgithubioquazip)
@@ -91,62 +91,7 @@ Install at least the "workload" packages for
 - Desktop Development with C++
 - Universal Windows Platform including?! the latest Windows 10 SDK (e.g. 10.0.16299.0)
 
-
-
-### C1.) Compile the GDAL library, http://www.gdal.org/
-Build instructions inspired by
-  http://trac.osgeo.org/gdal/wiki/BuildingOnWindows,
-  http://dominoc925.blogspot.de/2013/03/build-64-bit-gdal-for-windows.html
-
-If you need support for formats such as WCS, WMS, WMTS, MBTiles: see 
-[Compile the GDAL library with additional formats](BuildWindowsGdalWithAdditionalFormats)
-
-- Download the source code of the version 2.3.1 (or latest)
-  from http://trac.osgeo.org/gdal/wiki/DownloadSource or http://download.osgeo.org/gdal/ and unzip
-- Create a file nmake.local next to nmake.opt, with the following lines,
-  according to your build environment [my settings are given as example]
-  
-        #nmake.local - is included by nmake.opt
-
-        #1. GENERAL switches to build gdal 2.3.1 with VS2017
-
-        #1.1 MSVC_VER=1910 corresponds to Visual Studio 2017
-        MSVC_VER=1910
-
-        #1.2 GDAL_HOME specifies where the build results will be stored
-        # NOTE: try to avoid path names with spaces and non-ASCII characters and in case of trouble try without quotes
-        GDAL_HOME = "M:\lib2017\gdal"
-
-        #1.3 Build for x64!
-        WIN64=YES
-
-        #2. OPTIONAL specific switches to use sqlite and CURL, thus enabling WCS, WMS, WMTS, MBTiles formats
-
-        #2.1 SQLite Libraries
-        SQLITE_INC=-IM:\lib2017\sqlite
-        SQLITE_LIB=M:\lib2017\sqlite\sqlite3.lib
-
-        #2.2 cURL
-        CURL_DIR=M:\lib2017\cURL
-        CURL_INC = -I$(CURL_DIR)/include
-        CURL_LIB = $(CURL_DIR)/lib/libcurl.lib wsock32.lib wldap32.lib winmm.lib
-
-        #2.3 zLIB
-        ZLIB_EXTERNAL_LIB = 1
-        ZLIB_INC = -IM:\lib2017\zlib\include
-        ZLIB_LIB = M:\lib2017\zlib\lib\zlibwapi.lib
-
-
-- On the Windows Desktop:
-  select Start | All Programs | Visual Studio 2017 | VS 2017 x64 Native Tools Command Prompt.
-- in the command prompt:
-  change directory to the extracted GDAL source code root folder
-~~~~
-  nmake /f makefile.vc
-  nmake /f makefile.vc devinstall
-~~~~
-
-### C2.) Compile the PROJ library http://trac.osgeo.org/proj/
+### C1.) Compile the PROJ library http://trac.osgeo.org/proj/
 
 - Download the source code of the version 6.0 (or latest)
   from https://proj.org/ and unzip it
@@ -171,6 +116,64 @@ CMAKE configuration:
 - Generate
 - Open Project
 - In VS20017 first run ALL_BUILD, then run INSTALL
+
+### C2.) Compile the GDAL library, http://www.gdal.org/
+Build instructions inspired by
+  http://trac.osgeo.org/gdal/wiki/BuildingOnWindows,
+  http://dominoc925.blogspot.de/2013/03/build-64-bit-gdal-for-windows.html
+
+If you need support for formats such as WCS, WMS, WMTS, MBTiles: see 
+[Compile the GDAL library with additional formats](BuildWindowsGdalWithAdditionalFormats)
+
+- Download the source code of the version 2.3.1 (or latest)
+  from http://trac.osgeo.org/gdal/wiki/DownloadSource or http://download.osgeo.org/gdal/ and unzip
+- Create a file nmake.local next to nmake.opt, with the following lines,
+  according to your build environment [my settings are given as example]
+  
+> #nmake.local - is included by nmake.opt
+
+> #1. GENERAL switches to build gdal 3.3.0 with VS2017
+
+> #1.1 MSVC_VER=1910 corresponds to Visual Studio 2017
+> MSVC_VER=1910
+
+> #1.2 GDAL_HOME specifies where the build results will be stored
+> # NOTE: try to avoid path names with spaces and non-ASCII characters and in case of trouble try without quotes
+> GDAL_HOME = "M:\lib2017\gdal_330"
+
+> #1.3 Build for x64!
+> WIN64=YES
+
+> #1.4 PROJ dependency
+> PROJ_INCLUDE = -IM:\lib2017\PROJ8\include
+> PROJ_LIBRARY = M:\lib2017\PROJ8\lib\proj.lib shell32.lib ole32.lib
+
+> #2. OPTIONAL specific switches to use sqlite and CURL, thus enabling WCS, WMS, WMTS, MBTiles formats
+
+> #2.1 SQLite Libraries
+> SQLITE_INC=-IM:\lib2017\sqlite
+> SQLITE_LIB=M:\lib2017\sqlite\sqlite3.lib
+
+> #2.2 cURL
+> CURL_DIR=M:\lib2017\cURL
+> CURL_INC = -I$(CURL_DIR)/include
+> CURL_LIB = $(CURL_DIR)/lib/libcurl.lib wsock32.lib wldap32.lib winmm.lib
+
+> #2.3 zLIB
+> ZLIB_EXTERNAL_LIB = 1
+> ZLIB_INC = -IM:\lib2017\zlib\include
+> ZLIB_LIB = M:\lib2017\zlib\lib\zlibwapi.lib
+
+
+- On the Windows Desktop:
+  select Start | All Programs | Visual Studio 2017 | VS 2017 x64 Native Tools Command Prompt.
+- in the command prompt:
+  change directory to the extracted GDAL source code root folder
+~~~~
+  nmake /f makefile.vc
+  nmake /f makefile.vc devinstall
+~~~~
+
 
 
 
