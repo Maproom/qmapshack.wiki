@@ -307,7 +307,7 @@ this step is not necessary.
   lines in the copyfiles.bat and QMapShack_Installer.nsi scripts which are described
   in the next steps.
 
-### I3.) (Optional) Build libraries libeay32.dll and ssleay32.dll
+### I3.) (Optional) Build libraries libcrypto-1_1-x64.dll and libssl-1_1-x64.dll
 
 (For OpenSSL source look [here](https://www.openssl.org/source/)).
 
@@ -315,13 +315,13 @@ Qt5 binaries are delivered without SSL support due to legal restrictions in
 some countries. See [qt-5-ssl](https://doc.qt.io/qt-5/ssl.html).
 This may hinder some kinds of web maps (TMS, WMTS) to be downloaded properly.
 
-For SSL support, the 2 DLLs libeay32.dll and ssleay32.dll from [OpenSSL](https://www.openssl.org/source/) are needed.
+For SSL support, the 2 DLLs libcrypto-1_1-x64.dll and libssl-1_1-x64.dll from [OpenSSL](https://www.openssl.org/source/) are needed.
 
 If you made it until here, it should not be too difficult for you to build them from source
 
 * Download the latest source of OpenSSL 1.1.x from [here](https://www.openssl.org/source/)
-* Follow the steps from [INSTALL.W64](https://github.com/openssl/openssl/blob/OpenSSL_1_0_2-stable/INSTALL.W64) to build libeay32.dll and ssleay32.dll
-* Adapt copyfiles.bat (step I.3) and QMapShack_Installer.nsi (step I.4) to deploy libeay32.dll and ssleay32.dll to the directory where QMapShack is installed.
+* Follow the steps from [INSTALL.W64](https://github.com/openssl/openssl/blob/OpenSSL_1_1_1-stable/INSTALL.W64) to build libcrypto-1_1-x64.dll and libssl-1_1-x64.dll
+* Adapt copyfiles.bat (step I.3) and QMapShack_Installer.nsi (step I.4) to deploy libcrypto-1_1-x64.dll and libssl-1_1-x64.dll to the directory where QMapShack is installed.
 
 Note: If you don't want to compile these libraries, you can also copy them from an existing QMS installation.
 
