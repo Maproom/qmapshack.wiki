@@ -5,7 +5,8 @@ Prev () | [Home](Home) | [Manual](DocMain) | [Index](AxAdvIndex) | () Next
 
 _With the forthcoming version 1.16, some changes in the dependencies are expected._
 _Therefore the build description has to be adapted._
-_This page is the working draft for those changes_
+_This page is the working draft for those changes_ 
+_As of now (23-May-2021), it is 99% complete_
 
 ***Table of contents***
 
