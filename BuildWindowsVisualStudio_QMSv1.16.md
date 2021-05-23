@@ -273,7 +273,7 @@ If you want to develop for QMapshack, have a look at [DeveloperCommitCode](https
 - Configure
     - In the first run there will be errors.
     - Now enter the directories where you have installed Qt5, GDAL,
-      PROJ, routino and quazip, JPEG to the respective variables.
+      PROJ, routino and quazip, JPEG, ZLIB to the respective variables (QT_DEV_PATH, GDAL_DEV_PATH, PROJ_DEV_PATH, ROUTINO_DEV_PATH, QuaZip-Qt5_DIR, JPEG_DEV_PATH, ZLIB_ROOT, ZLIB_LIBRARY) .
     - Only change the UPDATE_TRANSLATIONS option in you know what you are doing. See the [DeveloperTranslate Wiki page](DeveloperTranslate) for details.
     - After that, Configure again.
     - Notes: 
