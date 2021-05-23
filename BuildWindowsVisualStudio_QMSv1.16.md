@@ -124,7 +124,7 @@ CMAKE configuration:
 Build instructions inspired by
   http://trac.osgeo.org/gdal/wiki/BuildingOnWindows,
   http://dominoc925.blogspot.de/2013/03/build-64-bit-gdal-for-windows.html
-Note that GDAL since version 3.0 depends on PROJ. Therefore youe have to build PROJ before GDAl and also you have to provide references to the PROJ headers and libraries to the GDAL build process.
+Note that GDAL since version 3.0 depends on PROJ (minimum version PROJ7). Therefore you have to build PROJ before GDAl and also you have to provide references to the PROJ headers and libraries to the GDAL build process.
 
 If you need support for formats such as WCS, WMS, WMTS, MBTiles: see 
 [Compile the GDAL library with additional formats](BuildWindowsGdalWithAdditionalFormats)
