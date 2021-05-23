@@ -73,8 +73,8 @@ Note: You don't have to buy Visual Studio 2017. The free-of-charge Visual Studio
 ## Required tools for building and installing
 
 - Microsoft Visual Studio 2017 (short: VS2017)
-- CMake 3.15 or later, available at http://www.cmake.org/
-- Qt5.11 or later from http://qt-project.org/downloads
+- CMake 3.20 or later, available at http://www.cmake.org/
+- Qt5.12.10 or later from http://qt-project.org/downloads
 - The mingw64 toolchain (http://mingw-w64.org) is needed to compile the routino library.
   For installation, follow the instructions at the beginning of the build_routino.bat which you can find in \msvc_64 directory
 - NSIS, available at http://nsis.sourceforge.net/Main_Page
@@ -93,7 +93,7 @@ Install at least the "workload" packages for
 
 ### C1.) Compile the PROJ library http://trac.osgeo.org/proj/
 
-- Download the source code of the version 6.0 (or latest)
+- Download the source code of the version 8.0 (or latest)
   from https://proj.org/ and unzip it
 - Have a look at the [installation instructions](https://proj.org/install.html#cmake)
 - Have a look at the README
@@ -186,14 +186,14 @@ Note: you might have to install TortoiseSVN or any other svn client
   which you can find in \msvc_64 directory of your QMS source directory
 - It may be necessary to switch off antivirus software before compilation (Avast has been reported to block compilation by one user)
 
-### C4.) Install Qt5.11 or above http://qt-project.org
+### C4.) Install Qt5.12.10 or above http://qt-project.org
 - Download the Qt5 Windows Online Installer from http://qt-project.org/downloads and run it
     - Install the MSVC 2017 64-bit component
     - Install the Qt WebEngine component
 
 Notes: 
 
-- QMS as of August 2018 or later needs at least Qt5.8. The Windows build has initially be tested with Qt 5.11.1 so far. Since February 2019, Qt 5.12.1 is used.
+- Qt5.12.10 is a long term release. So we might stick on it for a while.
 - If you prefer offline installation you can choose the right package in OFFLINE INSTALLERS section of that page
 
 ### C5.) Compile the QuaZip library https://stachenov.github.io/quazip/
@@ -205,8 +205,8 @@ Notes:
 - Select "Visual Studio 15 2017 Win64" and "Use default native compilers"
 - add these two entries before running configure:
 
-         CMAKE_PREFIX_PATH C:/Qt5/5.12.1/msvc2017_64    <-- this path has to match the actual Qt-installation
-         ZLIB_INCLUDE_DIRS C:/Qt5/5.12.1/msvc2017_64/include/QtZlib 
+         CMAKE_PREFIX_PATH C:/Qt5/5.12.10/msvc2017_64    <-- this path has to match the actual Qt-installation
+         ZLIB_INCLUDE_DIRS C:/Qt5/5.12.10/msvc2017_64/include/QtZlib 
 
 - click 'configure'
     - verify no 'NOTFOUND' entries remain
