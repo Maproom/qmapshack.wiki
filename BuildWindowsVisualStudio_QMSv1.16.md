@@ -42,9 +42,10 @@ _This page is the working draft for those changes_
  
 # Compiling and Building QMapShack for Windows
 
-Since QMapShack Release 1.12.0, Microsoft Visual Studio 2017 (VS2017) is needed to build QMapShack for Windows
-
-For earlier releases, have a look at [BuildWindowsVisualStudio2013](BuildWindowsVisualStudio2013)
+With QMapShack Release 1.16.0, some dependencies have changed.
+- PROJ is required at least in version 8
+- GDALis recommended at least in version 3
+- QUAZIP is required in version 1.x
 
 ## Foreword
 
