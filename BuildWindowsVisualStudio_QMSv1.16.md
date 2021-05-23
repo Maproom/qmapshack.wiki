@@ -273,8 +273,7 @@ If you want to develop for QMapshack, have a look at [DeveloperCommitCode](https
 - Configure
     - In the first run there will be errors.
     - Now enter the directories where you have installed Qt5, GDAL,
-      PROJ.4, routino and quazip, JPEG to the respective variables.
-    - in addition to the usual defines for QUAZIP you may have to specify the path where zlib.h is being found. Zlib is being shipped with Qt5 but is not included within the cmake-find-files Qt does provide. (set QUAZIP_ZLIB_INCLUDE_DIR to e.g. C:/Qt/5.11.1/msvc2017_64/include/QtZlib)
+      PROJ, routino and quazip, JPEG to the respective variables.
     - Only change the UPDATE_TRANSLATIONS option in you know what you are doing. See the [DeveloperTranslate Wiki page](DeveloperTranslate) for details.
     - After that, Configure again.
     - Notes: 
@@ -320,7 +319,7 @@ For SSL support, the 2 DLLs libeay32.dll and ssleay32.dll from [OpenSSL](https:/
 
 If you made it until here, it should not be too difficult for you to build them from source
 
-* Download the latest source of OpenSSL 1.0.2 from [here](https://www.openssl.org/source/)
+* Download the latest source of OpenSSL 1.1.x from [here](https://www.openssl.org/source/)
 * Follow the steps from [INSTALL.W64](https://github.com/openssl/openssl/blob/OpenSSL_1_0_2-stable/INSTALL.W64) to build libeay32.dll and ssleay32.dll
 * Adapt copyfiles.bat (step I.3) and QMapShack_Installer.nsi (step I.4) to deploy libeay32.dll and ssleay32.dll to the directory where QMapShack is installed.
 
