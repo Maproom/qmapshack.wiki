@@ -121,11 +121,12 @@ CMAKE configuration:
 Build instructions inspired by
   http://trac.osgeo.org/gdal/wiki/BuildingOnWindows,
   http://dominoc925.blogspot.de/2013/03/build-64-bit-gdal-for-windows.html
+Note that GDAL since version 3.0 depends on PROJ. Therefore youe have to build PROJ before GDAl and also you have to provide references to the PROJ headers and libraries to the GDAL build process.
 
 If you need support for formats such as WCS, WMS, WMTS, MBTiles: see 
 [Compile the GDAL library with additional formats](BuildWindowsGdalWithAdditionalFormats)
 
-- Download the source code of the version 2.3.1 (or latest)
+- Download the source code of the version 3.3.0 (or latest)
   from http://trac.osgeo.org/gdal/wiki/DownloadSource or http://download.osgeo.org/gdal/ and unzip
 - Create a file nmake.local next to nmake.opt, with the following lines,
   according to your build environment [my settings are given as example]
@@ -172,8 +173,6 @@ If you need support for formats such as WCS, WMS, WMTS, MBTiles: see
   nmake /f makefile.vc
   nmake /f makefile.vc devinstall
 ~~~~
-
-
 
 
 ### C3.) Compile the routino library http://www.routino.org
