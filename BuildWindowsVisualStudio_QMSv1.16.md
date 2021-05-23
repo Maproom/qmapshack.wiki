@@ -103,14 +103,17 @@ Install at least the "workload" packages for
 
 CMAKE configuration:
 
-- select BUILD_LIBPROJ_SHARED (tick the box / set to TRUE/YES)
+- select BUILD_SHARED_LIBS (tick the box / set to TRUE/YES)
 - set CMAKE_INSTALL_PREFIX to a directory where you want the files to be installed.
-    - E.g. to `M:\lib2017\PROJ`
+    - E.g. to `M:\lib2017\PROJ8`
     - This directly needs also to be set in QMS copyfiles.bat as the root of files to be copied
 - set all the parameters related to SQLITE with meaningful values
     - EXE_SQLITE3 must be the full file path to sqlite3.exe
     - SQLITE3_INCLUDE_DIR must be the path to the sqlite files folder
     - SQLITE3_LIBRARY must be the full file path to sqlite3.lib
+- unselect ENABLE_TIFF (untick the box / set to FALSE/NO) unless you want to build with TIFF support (out of scope for now)
+- unselect ENABLE_CURL (untick the box / set to FALSE/NO) unless you want to build with CURL support (out of scope for now)
+- unselect BUILD_PROJSYNC (untick the box / set to FALSE/NO) unless you want to build with CURL support (out of scope for now)
 
 - Configure
 - Generate
