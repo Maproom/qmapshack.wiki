@@ -209,7 +209,7 @@ Notes:
 - Select "Visual Studio 15 2017 Win64" and "Use default native compilers"
 - add these entries before running configure:
 
-         CMAKE_PREFIX_PATH C:/Qt5/5.12.10/msvc2017_64    <-- this path has to match the actual Qt-installation
+         CMAKE_PREFIX_PATH C:/Qt/5.12.10/msvc2017_64    <-- this path has to match the actual Qt-installation
          CMAKE_INSTALL_PREFIX M:/lib2017/QUAZIP_1        <-- this is where the compiled Quazip 1.1 will be installed to
          ZLIB_ROOT M:/lib2017/zlib                       <-- this tells where to find the zlib headers
          ZLIB_LIBRARY M:/lib2017/zlib/lib/zlibwapi.lib   <-- this tells where to find the zlib library
