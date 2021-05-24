@@ -47,7 +47,7 @@ Finally don't forget to activate the usage of those libraries in the nmake.opt f
   nmake /f Makefile.vc mode=dll 
   nmake /f Makefile.vc mode=dll WITH_DEVEL=M:\lib2017\curl_deps WITH_ZLIB=dll
 ```
-* from curl-7.61.0\builds\libcurl-vc-x64-release-dll-zlib-dll-ipv6-sspi-winssl, copy the 3 sub-directories to M:\lib2017\cURL
+* from curl-7.61.0\builds\libcurl-vc-x64-release-dll-zlib-dll-ipv6-sspi-schannel, copy the 3 sub-directories to M:\lib2017\cURL
 
 ## sqlite
 
