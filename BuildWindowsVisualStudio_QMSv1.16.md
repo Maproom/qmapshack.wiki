@@ -102,7 +102,7 @@ Install at least the "workload" packages for
     - And it tells you that you need sqlite3 *both during the build process and during runtime*
 - Thus ensure that you have sqlite3 available as described in [Compile the GDAL library with additional formats](BuildWindowsGdalWithAdditionalFormats)
 
-CMAKE configuration:
+CMAKE configuration (you might have to tick the "Advanced" checkbox to make all items visible):
 
 - select BUILD_SHARED_LIBS (tick the box / set to TRUE/YES)
 - set CMAKE_INSTALL_PREFIX to a directory where you want the files to be installed.
