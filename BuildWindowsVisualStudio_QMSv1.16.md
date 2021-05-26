@@ -44,9 +44,11 @@ _As of now (23-May-2021), it is 99% complete_
 # Compiling and Building QMapShack for Windows
 
 With QMapShack Release 1.16.0, some dependencies have changed.
+
 - [PROJ is required at least in version 8](https://github.com/Maproom/qmapshack/issues/337)
 - GDAL is recommended at least in version 3
 - [QUAZIP is required in version 1.x](https://github.com/Maproom/qmapshack/issues/349)
+
 ## Foreword
 
 The following description explains how the QMapShack windows binaries provided for download at https://github.com/Maproom/qmapshack/releases are created.

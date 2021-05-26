@@ -1319,6 +1319,13 @@ Toolbar
                 1. Waypoint|create from POI
                 1. POI|use as waypoint
                 
+                
+            * [Why are new waypoints always saved in a single workspace project?](DocFaqHandling#user-content-why-are-new-waypoints-always-saved-in-a-single-workspace-project)
+            * [Where are new waypoints and tracks saved?](DocFaqHandling#user-content-where-are-new-waypoints-and-tracks-saved) 
+                1. Project|active            
+                1. Active project|use of
+                1. Waypoint|select project for
+                
             * [How to find distance between waypoints](DocFaqHandling#user-content-how-to-find-distance-between-waypoints)
             Find waypoint distance
                 1. Waypoint|distance

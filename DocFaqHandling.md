@@ -5,7 +5,9 @@
 
 * [Frequently Asked Questions - Data handling](#user-content-frequently-asked-questions---data-handling)
     * [How to create waypoint from POI (point of interest) in map?](#user-content-how-to-create-waypoint-from-poi-point-of-interest-in-map)
-    * [How to find distance between waypoints](#user-content-how-to-find-distance-between-waypoints)
+    * [Why are new waypoints always saved in a single workspace project?](#user-content-why-are-new-waypoints-always-saved-in-a-single-workspace-project)
+    * [Where are new waypoints and tracks saved?](#user-content-where-are-new-waypoints-and-tracks-saved)
+    * [How to find distance between waypoints?](#user-content-how-to-find-distance-between-waypoints)
     * [Which track data is saved in GPX files?](#user-content-which-track-data-is-saved-in-gpx-files)
     * [How to access data from legacy Garmin devices?](#user-content-how-to-access-data-from-legacy-garmin-devices)
     * [What is the difference between speed and gpxtpx:speed?](#user-content-what-is-the-difference-between-speed-and-gpxtpxspeed)
@@ -25,7 +27,28 @@ If the mouse pointer is moved on a POI in a vector map, a small red square aroun
 
 ![Waypoint from POI](images/DocFaq/WPTfromPOI.png "Waypoint created from POI")
 
-## How to find distance between waypoints
+## Why are new waypoints always saved in a single workspace project?
+
+_(See next [topic][SaveWpt])_
+
+## Where are new waypoints and tracks saved?
+
+_(Inspired by the discussion of [QMS issue #394][Issue394])_
+
+There can be several or even many projects in the QMS workspace. When creating new GIS objects (waypoints, tracks, ...) within QMS they have to be assigned to an existing or a new workspace project. The following selection resp. input window appears for this purpose: 
+
+![Project for waypoint][WptProject] 
+
+In this window, the user has to select an existing project or define a new project (type its name in the edit field) as the target location of the new object.
+
+If many objects are to be created for the same project, this procedure is cumbersome. Therefore, the user can specify a project in which all newly created GIS objects are saved. This selection is made via the menu entry `Active project` in the context menu of the selected project. A project selected in this way is called an active project. It is marked with a yellow asterisk in front of the project name in the workspace:
+
+![Active project][ProjActive]
+
+If an active project exists, then the previously described selection window no longer appears. Further details on active projects are described in [section `Active projects`][ActProj].
+
+
+## How to find distance between waypoints?
 
 * _Find the direct distance from a waypoint to some other point:_ set a waypoint and move it to the other point.
   This will give you the distance and the course (direction) to the other point. When done abort the operation (right mouse click) and remove the waypoint.
@@ -221,7 +244,7 @@ QMS offers various ways to build this new track:
     
 * _Using [track routing][TrkRouting0]:_
     * [Select the first point of the new track][TrkNew]. If necessary, change the zoom level of the map to hit an existing track as exactly as possible.
-    * In the options toolbar select the routing option `T` (press key `T`).
+    * In the options toolbar, select the routing option `T` (press key `T`).
     * Move the mouse pointer along the first existing track segment. The track under the mouse will be highlighted in yellow.
     
         ![Routing following tracks][TrkRouting]
@@ -256,8 +279,13 @@ Data objects in QMS are identified by an internal unique key. Cloned objects hav
 
 The situation is slightly different in a QMS database. A database consists of a table for all database folders, a table for all data objects, and a reference table in which each data object is assigned to one or several folders. There is no way to copy or clone a data object directly in the database. Such operations must be carried out by loading the involved database folders as projects into the workspace, copying or cloning objects here, and then saving the workspace projects back to the database. As a result, there are 2 entries for the same object in the reference table pointing to different folders.    
 
-[Mendiak]: https://www.mendiak.net/viewtopic.php?t=61085&p=760483#p760483 "Compose tracks from pieces"
 
+[Issue394]:   https://github.com/Maproom/qmapshack/issues/394#issuecomment-846633072 "Issue 394: save waypoints"
+[Mendiak]:    https://www.mendiak.net/viewtopic.php?t=61085&p=760483#p760483         "Compose tracks from pieces"
+[naviboard]:  https://www.naviboard.de/thread/66043-kopieren-vs-klonen/?postID=530723#post530723 "Copy vs. clone"
+
+[SaveWPT]:    #user-content-where-are-new-waypoints-and-tracks-saved     "Target of saving"
+[ActProj]:    AdvProjActions#user-content-active-projects                "Active projects"
 [TrkCut]:     DocGisItemsTrk#user-content-cut-track
 [TrkReverse]: DocGisItemsTrk#user-content-view--edit-details
 [TrkCombine]: DocGisItemsTrk#user-content-combine-tracks
@@ -266,11 +294,13 @@ The situation is slightly different in a QMS database. A database consists of a 
 [TrkRouting0]: DocGisItemsRouting#user-content-description-of-routing-methods-in-qmapshack
 
 
-[TrkExist]:   images/DocFaq/TracksExist.png   "3 existing tracks"
-[TrkWanted]:  images/DocFaq/TrackWanted.png   "Wanted new track"
-[TrkRouting]: images/DocFaq/TrackRouting.png  "Routing following tracks"
+[WptProject]: images/DocGisItemsWpt/WptProject.jpg  "Select project for waypoint" 
+[ProjActive]: images/DocFaq/ProjActive.png          "Marker for active project"
 
-[naviboard]:  https://www.naviboard.de/thread/66043-kopieren-vs-klonen/?postID=530723#post530723 "Copy vs. clone"
+[TrkExist]:   images/DocFaq/TracksExist.png         "3 existing tracks"
+[TrkWanted]:  images/DocFaq/TrackWanted.png         "Wanted new track"
+[TrkRouting]: images/DocFaq/TrackRouting.png        "Routing following tracks"
+
 
 - - -
 [Prev](DocFaqData) (Databases and projects) | [Home](Home) | [Manual](DocMain) | [Index](AxAdvIndex) | [Top](#) | (Routing) [Next](DocFaqRouting)

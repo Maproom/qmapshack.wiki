@@ -1,3 +1,5 @@
+[Prev](AxGlossary) (Glossary) | [Home](Home) | [Manual](DocMain) | [Index](AxAdvIndex) | () Next
+- - -
 
 # Index
 
@@ -31,6 +33,9 @@ _The symbol_ " ⊞ " _is used as a separator in the case that several links belo
 
 **Active project, create new data**
 :  [Active projects](AdvProjActions#user-content-active-projects "Active projects")
+
+**Active project, use of**
+:  [Where are new waypoints and tracks saved?](DocFaqHandling#user-content-where-are-new-waypoints-and-tracks-saved "Where are new waypoints and tracks saved?")
 
 **Activity, assign color to**
 :  [View & edit details](DocGisItemsTrk#user-content-view--edit-details "View & edit details")
@@ -1046,7 +1051,7 @@ _The symbol_ " ⊞ " _is used as a separator in the case that several links belo
 :  [How to create waypoint from POI (point of interest) in map?](DocFaqHandling#user-content-how-to-create-waypoint-from-poi-point-of-interest-in-map "-")
 
 **Project, active**
-:  [Active projects](AdvProjActions#user-content-active-projects "Active projects")
+:  [Active projects](AdvProjActions#user-content-active-projects "Active projects") ⊞ [Where are new waypoints and tracks saved?](DocFaqHandling#user-content-where-are-new-waypoints-and-tracks-saved "Where are new waypoints and tracks saved?")
 
 **Project, copy**
 :  [Copy project](AdvProjActions#user-content-copy-project "Copy project")
@@ -1823,6 +1828,9 @@ _The symbol_ " ⊞ " _is used as a separator in the case that several links belo
 **Waypoint, proximity**
 :  [How to find distance between waypoints](DocFaqHandling#user-content-how-to-find-distance-between-waypoints "How to find distance between waypoints")
 
+**Waypoint, select project for**
+:  [Where are new waypoints and tracks saved?](DocFaqHandling#user-content-where-are-new-waypoints-and-tracks-saved "Where are new waypoints and tracks saved?")
+
 **Waypoint, with blue icon**
 :  [Why are waypoints shown with a blue dot icon?](DocFaqMaps#user-content-why-are-waypoints-shown-with-a-blue-dot-icon "Why are waypoints shown with a blue dot icon?")
 
@@ -1921,3 +1929,6 @@ _The symbol_ " ⊞ " _is used as a separator in the case that several links belo
 
 **Workspace, setup**
 :  [Workspace setup](AdvSetup#user-content-workspace-setup "Workspace setup")
+
+- - -
+[Prev](AxGlossary) (Glossary) | [Home](Home) | [Manual](DocMain) | [Index](AxAdvIndex) | [Top](#) | () Next
