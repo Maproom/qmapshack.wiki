@@ -57,7 +57,7 @@ Referenced maps in the OziExplorer format can be prepared for QMS as follows:
 
 ### ECW, MBTILES and MrSID maps
 
-_(Updated for QMS 1.12.3  2019-02-10)_
+_(Updated for QMS 1.16.0  2021-05-25)_
 
 MBTiles is a file format for storing map tiles in a single file. It is, technically, a SQLite database and my contain raster as well as vector data. Starting at QMS 1.12.0 the QMS Windows installer includes support for MBTiles files with raster data. 
 
@@ -67,31 +67,29 @@ MrSID stands for **M**ulti**r**esolution **S**eamless **I**mage **D**atabase. It
 
 Both ECW and MrSID need some special preparation of the installed QMapShack package as described below for Windows10 64-bit systems (the approach for Linux-type systems should be similar but was not tested).
 
-* This procedure is valid for __QMS 1.12.3__ and newer versions compiled with __GDAL 2.4__ and MSVC2017, therefore links provided pointing to `GISInternals` installers are suitable for these versions. The GISInternals installers will add some plugins to the GDAL package. 
-* Previously installed ECW, MrSID, or MBTiles plugins  for  QMapshack versions prior to 1.12.3 WON'T work with newer versions. So, you have to update the plugins:
+* This procedure is valid for __QMS 1.16.0__ and newer versions compiled with __GDAL 3.3__ and MSVC2017, therefore links provided pointing to `GISInternals` installers are suitable for these versions. The GISInternals installers will add some plugins to the GDAL package. 
+* Previously installed ECW, or MrSID plugins  for  QMapshack versions prior to 1.16.0 WON'T work with newer versions. So, you have to update the plugins:
     * if you are updating from QMS 1.12.0 or newer, simply install the new plugin overwritting the old one and it will work.
-    * if you are updating from a version prior to 1.12.0 and you had installed some of the plugins, is highly recommended to make a CLEAN INSTALLATION of QMS 1.12.3 or newer to get rid of files that you  had added to the root folder of QMS and no longer have utility, and then install the correct plugins as explained below.
+    * if you are updating from a version prior to 1.12.0 and you had installed some of the plugins, is highly recommended to make a CLEAN INSTALLATION of QMS 1.16.0 or newer to get rid of files that you  had added to the root folder of QMS and no longer have utility, and then install the correct plugins as explained below.
 * Pay attention to the fact that the GISinternals installers _DO NOT ASK_ for an installation path. They always write to `C:\Program Files\GDAL` (or something similar depending on your system language). Therefore, if you already have a GDAL version installed at that location for other purposes, you should rename this folder (e.g. to `GDALBAK`) before running the installers in order to preserve the old installation. Once the task is done you can delete the GDAL folder created by GISinternals installers and rename back the original GDAL folder.
 * (_OPTIONAL_) You would like to make a copy of the original QMapShack root folder (e.g. to `QMapShack-BAK`). In this way you can run QMS from the folder with plugins installed, or you can run  the original one from the BAK folder without plugins. Your configuration remains the same for both of them and you could easily turn back, if you don't like the changes. 
 
 
 #### Add ECW plugin
 
-1. Download and execute this [ECW plugin installer](http://download.gisinternals.com/sdk/downloads/release-1911-x64-gdal-2-4-0-mapserver-7-2-1/gdal-204-1911-x64-ecw-33.msi) from GISinternals.
+1. Download and execute this [ECW plugin installer](https://download.gisinternals.com/sdk/downloads/release-1916-x64-gdal-3-3-0-mapserver-7-6-3/gdal-303-1916-x64-ecw-55.msi) from GISinternals.
 1. Go to the folder where the plugin has been installed, typically `C:\Program Files\GDAL`.
-1. Copy the `gdalplugins` and `license` folders to the QMS root folder, typically `C:\Program Files\QMapShack`.
-1. Copy `libecwj2.dll` to the QMS root folder.
+1. Copy the `gdalplugins` and `license` folders to the QMS root folder, typically `C:\Program Files\QMapShack`(Overwrite old files if prompted).
+1. Copy `NCSEcw.dll` to the QMS root folder.
+2. (optional) The `libecwj2.dll` file provided for the older plugin is no longer necessary, you can delete it from the QMS root folder.
 
 #### Add MrSID plugin
+_(It seems that there is no plugin yet matching GDAL 3.0.3 and MSVC2017 at GISInternals. This section will need to be updated if a MrSID plugin becomes available.)_ 
 
-1. Download and execute this [MrSid plugin installer](http://download.gisinternals.com/sdk/downloads/release-1911-x64-gdal-2-4-0-mapserver-7-2-1/gdal-204-1911-x64-mrsid.msi) from  GISinternals.
-1. Go to the folder where the plugin has been installed, typically `C:\Program Files\GDAL`.
-1. Copy the `gdalplugins` and `license` folders to the QMS root folder, typically `C:\Program Files\QMapShack`.
-1. Copy  the 3 files `lti_dsdk_9.5.dll, lti_lidar_dsdk_1.1.dll, tbb.dll` to the QMS root folder.
 
 #### Updating QMS after install plugins
 
-* When you upgrade QMapShack from 1.12.3 to a newer version the ECW and MrSID plugins remain intact, nothing else needs to be done.
+* When you upgrade QMapShack from 1.16.0 to a newer version the ECW and MrSID plugins remain intact, nothing else needs to be done.
 
 #### Remarks on proprietary map formats
 
