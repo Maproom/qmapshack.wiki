@@ -137,39 +137,39 @@ If you need support for formats such as WCS, WMS, WMTS, MBTiles: see
 - Create a file nmake.local next to nmake.opt, with the following lines,
   according to your build environment [my settings are given as example]
   
-      #nmake.local - is included by nmake.opt
+        #nmake.local - is included by nmake.opt
 
-      #1. GENERAL switches to build gdal 3.3.0 with VS2017
+        #1. GENERAL switches to build gdal 3.3.0 with VS2017
 
-      #1.1 MSVC_VER=1910 corresponds to Visual Studio 2017
-      MSVC_VER=1910
+        #1.1 MSVC_VER=1910 corresponds to Visual Studio 2017
+        MSVC_VER=1910
 
-      #1.2 GDAL_HOME specifies where the build results will be stored
-      # NOTE: try to avoid path names with spaces and non-ASCII characters and in case of trouble try without quotes
-      GDAL_HOME = "M:\lib2017\gdal_330"
+        #1.2 GDAL_HOME specifies where the build results will be stored
+        # NOTE: try to avoid path names with spaces and non-ASCII characters and in case of trouble try without quotes
+        GDAL_HOME = "M:\lib2017\gdal_330"
 
-      #1.3 Build for x64!
-      WIN64=YES
+        #1.3 Build for x64!
+        WIN64=YES
 
-      #1.4 PROJ dependency
-      PROJ_INCLUDE = -IM:\lib2017\PROJ8\include
-      PROJ_LIBRARY = M:\lib2017\PROJ8\lib\proj.lib shell32.lib ole32.lib
+        #1.4 PROJ dependency
+        PROJ_INCLUDE = -IM:\lib2017\PROJ8\include
+        PROJ_LIBRARY = M:\lib2017\PROJ8\lib\proj.lib shell32.lib ole32.lib
 
-      #2. OPTIONAL specific switches to use sqlite and CURL, thus enabling WCS, WMS, WMTS, MBTiles formats
+        #2. OPTIONAL specific switches to use sqlite and CURL, thus enabling WCS, WMS, WMTS, MBTiles formats
 
-      #2.1 SQLite Libraries
-      SQLITE_INC=-IM:\lib2017\sqlite
-      SQLITE_LIB=M:\lib2017\sqlite\sqlite3.lib
+        #2.1 SQLite Libraries
+        SQLITE_INC=-IM:\lib2017\sqlite
+        SQLITE_LIB=M:\lib2017\sqlite\sqlite3.lib
 
-      #2.2 cURL
-      CURL_DIR=M:\lib2017\cURL
-      CURL_INC = -I$(CURL_DIR)/include
-      CURL_LIB = $(CURL_DIR)/lib/libcurl.lib wsock32.lib wldap32.lib winmm.lib
+        #2.2 cURL
+        CURL_DIR=M:\lib2017\cURL
+        CURL_INC = -I$(CURL_DIR)/include
+        CURL_LIB = $(CURL_DIR)/lib/libcurl.lib wsock32.lib wldap32.lib winmm.lib
 
-      #2.3 zLIB
-      ZLIB_EXTERNAL_LIB = 1
-      ZLIB_INC = -IM:\lib2017\zlib\include
-      ZLIB_LIB = M:\lib2017\zlib\lib\zlibwapi.lib
+        #2.3 zLIB
+        ZLIB_EXTERNAL_LIB = 1
+        ZLIB_INC = -IM:\lib2017\zlib\include
+        ZLIB_LIB = M:\lib2017\zlib\lib\zlibwapi.lib
 
 - On the Windows Desktop:
   select Start | All Programs | Visual Studio 2017 | VS 2017 x64 Native Tools Command Prompt.
