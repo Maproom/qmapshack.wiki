@@ -26,7 +26,7 @@ POI files can be found in different formats. QMS can handle POIs the following o
 
 * POIs contained in vector maps (for more information see section ["How to create waypoint from POI in map?"][POI2WPTvec]  
 * POIs contained in POI files with SQLite3 database format (discussed on this page)
-* POIs contained in GPX files (discussed on this page)
+* POIs contained in GPX files (***Feature not yet implemented - everything on this page related to the use of GPX files not yet available in QMS!***)
 
 You can find various POI sources on the Internet. Some of the best known are offered by [Mapsforge][Mapsforge] and [GWDG][OpenAndroMaps], which are based on [OpenStreetMap][OSM] data. There, large POI files in [SQLite][SQLite] format are made available for many countries. POI files from other sources, like [PocketNavigation][POIPocketNav] or [GPS Data Team][POIGPSData], are not considered in this section.
 
