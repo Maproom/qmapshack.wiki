@@ -25,6 +25,7 @@ ___Do not edit - automatically created from DocMain!___
                 * [Prerequisites](DocGetQMapShack#user-content-prerequisites)
                 * [Obtaining the Source](DocGetQMapShack#user-content-obtaining-the-source)
                 * [Compiling and Installing](DocGetQMapShack#user-content-compiling-and-installing)
+            * [From AppImage](DocGetQMapShack#user-content-from-appimage)
     * Compile instructions
         * [Windows with VisualStudio 2013](BuildWindowsVisualStudio2013)
             * [Foreword](BuildWindowsVisualStudio2013#user-content-foreword)
@@ -490,7 +491,7 @@ ___Do not edit - automatically created from DocMain!___
         * [How to create waypoint from POI (point of interest) in map?](DocFaqHandling#user-content-how-to-create-waypoint-from-poi-point-of-interest-in-map)
         * [Why are new waypoints always saved in a single workspace project?](DocFaqHandling#user-content-why-are-new-waypoints-always-saved-in-a-single-workspace-project)
         * [Where are new waypoints and tracks saved?](DocFaqHandling#user-content-where-are-new-waypoints-and-tracks-saved)
-        * [How to find distance between waypoints](DocFaqHandling#user-content-how-to-find-distance-between-waypoints)
+        * [How to find distance between waypoints?](DocFaqHandling#user-content-how-to-find-distance-between-waypoints)
         * [Which track data is saved in GPX files?](DocFaqHandling#user-content-which-track-data-is-saved-in-gpx-files)
         * [How to access data from legacy Garmin devices?](DocFaqHandling#user-content-how-to-access-data-from-legacy-garmin-devices)
         * [What is the difference between speed and gpxtpx:speed?](DocFaqHandling#user-content-what-is-the-difference-between-speed-and-gpxtpxspeed)

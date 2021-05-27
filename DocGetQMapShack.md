@@ -3,15 +3,16 @@
 
 ***Table of contents***
 
-* [Install QMapShack](#install-qmapshack)
-    * [Windows](#windows)
-    * [OS X](#os-x)
-    * [Linux](#linux)
-        * [From distribution's package system](#from-distributions-package-system)
-        * [From Source](#from-source)
-            * [Prerequisites](#prerequisites)
-            * [Obtaining the Source](#obtaining-the-source)
-            * [Compiling and Installing](#compiling-and-installing)
+* [Install QMapShack](#user-content-install-qmapshack)
+    * [Windows](#user-content-windows)
+    * [OS X](#user-content-os-x)
+    * [Linux](#user-content-linux)
+        * [From distribution's package system](#user-content-from-distributions-package-system)
+        * [From Source](#user-content-from-source)
+            * [Prerequisites](#user-content-prerequisites)
+            * [Obtaining the Source](#user-content-obtaining-the-source)
+            * [Compiling and Installing](#user-content-compiling-and-installing)
+        * [From AppImage](#user-content-from-appimage)    
 
 * * * * * * * * * *
  
@@ -122,6 +123,14 @@ And run:
 And install the application with:
 
     sudo make install
+
+### From AppImage
+
+QMapShack AppImages are provided for [Fedora 33, openSUSE 15.2, and Ubuntu 18.04][QMSReleases] (scroll down to "Assets"!) and for some [other Linux versions][apprepo]. 
+
+[apprepo]:     https://apprepo.de/appimage/qmapshack                      "QMS AppImage"
+[QMSReleases]: https://github.com/Maproom/qmapshack/releases/tag/V_1.16.0 "QMS AppImages"
+
 
 - - -
 [Prev](DocMain) (Manual) | [Home](Home) | [Manual](DocMain) | [Index](AxAdvIndex) | [Top](#) | (Windows with VisualStudio 2013) [Next](BuildWindowsVisualStudio2013)

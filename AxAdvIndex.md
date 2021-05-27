@@ -46,6 +46,9 @@ _The symbol_ " ⊞ " _is used as a separator in the case that several links belo
 **Activity, of track**
 :  [View & edit details](DocGisItemsTrk#user-content-view--edit-details "View & edit details")
 
+**AppImage, for QMS**
+:  [From AppImage](DocGetQMapShack#user-content-from-appimage "From AppImage")
+
 **ArcGIS, accessed with TMS**
 :  [Use ArcGIS server as TMS server](DocMapsTipsOnline#user-content-use-arcgis-server-as-tms-server "Use ArcGIS server as TMS server")
 
@@ -678,6 +681,9 @@ _The symbol_ " ⊞ " _is used as a separator in the case that several links belo
 **Installation, raster map**
 :  [Installing Raster Maps or DEM Data](DocInstallMapDem#user-content-installing-raster-maps-or-dem-data "Installing Raster Maps or DEM Data")
 
+**Installation, using AppImage**
+:  [From AppImage](DocGetQMapShack#user-content-from-appimage "From AppImage")
+
 **Installation, Windows**
 :  [Windows with VisualStudio 2017](BuildWindowsVisualStudio "Windows with VisualStudio 2017") ⊞ [Windows](DocGetQMapShack#user-content-windows "Windows")
 
@@ -706,6 +712,9 @@ _The symbol_ " ⊞ " _is used as a separator in the case that several links belo
 
 **Linux Mint, install QMS with PROJ 8**
 :  [Linux Mint 20.1](BuildLinuxMintPROJ8 "Linux Mint 20.1")
+
+**Linux, QMS AppImage**
+:  [From AppImage](DocGetQMapShack#user-content-from-appimage "From AppImage")
 
 **Logfile, enable debug output**
 :  [Commandline parameters](DocCmdOptions "Commandline parameters")
@@ -1802,7 +1811,7 @@ _The symbol_ " ⊞ " _is used as a separator in the case that several links belo
 :  [View & edit details](DocGisItemsWpt#user-content-view--edit-details "View & edit details")
 
 **Waypoint, distance**
-:  [How to find distance between waypoints](DocFaqHandling#user-content-how-to-find-distance-between-waypoints "How to find distance between waypoints")
+:  [How to find distance between waypoints?](DocFaqHandling#user-content-how-to-find-distance-between-waypoints "How to find distance between waypoints?")
 
 **Waypoint, edit window**
 :  [View & edit details](DocGisItemsWpt#user-content-view--edit-details "View & edit details")
@@ -1826,7 +1835,7 @@ _The symbol_ " ⊞ " _is used as a separator in the case that several links belo
 :  [Project waypoint](DocGisItemsWpt#user-content-project-waypoint "Project waypoint")
 
 **Waypoint, proximity**
-:  [How to find distance between waypoints](DocFaqHandling#user-content-how-to-find-distance-between-waypoints "How to find distance between waypoints")
+:  [How to find distance between waypoints?](DocFaqHandling#user-content-how-to-find-distance-between-waypoints "How to find distance between waypoints?")
 
 **Waypoint, select project for**
 :  [Where are new waypoints and tracks saved?](DocFaqHandling#user-content-where-are-new-waypoints-and-tracks-saved "Where are new waypoints and tracks saved?")
