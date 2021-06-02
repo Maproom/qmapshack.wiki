@@ -280,12 +280,13 @@ pause
 
 Alternatively, a wrapper script based on above information can make Mapsforge maps available in QMapShack, amongst others OpenAndroMaps maps. In addition, it allows for initially selecting a Mapsforge map and theme and later on switching easily map and theme while QMapShack keeps running. Script _Mapsforge_for_QMapShack.tcl_ is written in Tcl/Tk command language and is executable on Microsoft Windows and Linux operating system. Execution requires Tcl/Tk 8.6 or newer command interpreter to be installed. Tcl/Tk binaries for Microsoft Windows can be downloaded e.g. from [this repository](https://bitbucket.org/tombert/tcltk/downloads/), binaries for Linux are part of distribution and can be installed by corresponding package manager.
 
-Recent Mapsforge tile server as of December 10th, 2020 ...
+Recent Mapsforge tile server as of May 31st, 2021 ...
 
 * is able to serve multiple maps. Thus adjacent maps overlap seamlessly and allow for cross-regional planning.
 * accepts Mapsforge rendertheme version 4 XML files containing styles and overlays.
 * accepts style and a list of overlays as optional parameters.
 * allows for choosing between 2 Mapsforge renderers as optional parameter, _database_ (default renderer) and _direct_.
+* allows for contrast stretching in order to increase contrast of rendered Mapsforge maps.
 
 Before using script, some script variables settings (folders, executables, ...) have to be modified to match local installation and environment. These variables are described and set at the beginning of script.
 
@@ -297,10 +298,10 @@ wish Mapsforge_for_QMapShack.tcl
 
 Select Mapsforge preferred maps language, renderer, map(s), theme, style and overlays, press wrapper's _QMapShack_ button to start QMapShack and activate selected map(s) by QMapShack's maps list _Mapsforge_ item. After changing any setting, first press _QMapShack_ button, then right-click QMapShack's maps list and force QMapShack to reload maps.
 
-For a screenshot of wrapper's GUI see [here](https://user-images.githubusercontent.com/62614244/107853192-de206b80-6e14-11eb-81d2-128ad7205050.png "Mapsforge for QMS").
+For a screenshot of wrapper's GUI see [here](https://user-images.githubusercontent.com/62614244/120495434-febd0300-c3bc-11eb-8a20-ee4d024ae7de.png "Mapsforge for QMS").
 
-Script _Mapsforge_for_QMapShack.tcl_ in English language (as of February 13th, 2021) can be downloaded from [here](https://github.com/Maproom/qmapshack/files/5975819/Mapsforge_for_QMapShack.zip).   
-Script _Mapsforge_für_QMapShack.tcl_ in German language (as of February 13th, 2021) can be downloaded from [here](https://github.com/Maproom/qmapshack/files/5975820/Mapsforge_fur_QMapShack.zip).  
+Script _Mapsforge_for_QMapShack.tcl_ in English language (as of June 2nd, 2021) can be downloaded from [here](https://github.com/Maproom/qmapshack/files/6585131/Mapsforge_for_QMapShack.zip).   
+Script _Mapsforge_für_QMapShack.tcl_ in German language (as of June 2nd, 2021) can be downloaded from [here](https://github.com/Maproom/qmapshack/files/6585135/Mapsforge_fur_QMapShack.zipp).  
 Script expects recent Mapsforge tile server to be installed or will fail otherwise.
 
 How to install _Mapsforge for QMapShack_ wrapper in Microsoft Windows:
@@ -313,7 +314,8 @@ How to install _Mapsforge for QMapShack_ wrapper in Microsoft Windows:
 3. Download Mapsforge maps, e.g. [OpenAndroMaps](https://www.openandromaps.org/), and download Mapsforge themes, e.g. OpenAndroMaps map styles _Elevate_ or _Elements_.
 4. Download and install Tcl/Tk scripting language version 8.6 or newer binaries. 
 
-    Binaries may be found and downloaded from [this site](https://bitbucket.org/tombert/tcltk/downloads/). Unpack recent archive file _[tcltk86-8.6.11.1.tcl86.Win10.x86_64.tgz](https://bitbucket.org/tombert/tcltk/downloads/tcltk86-8.6.11.1.tcl86.Win10.x86_64.tgz)_ and copy contents of subfolder _tcltk86-8.6.11.1.tcl86.Win10.x86_64_ into your Tcl/Tk installation folder, e.g. _%programfiles%/Tcl_
+    Windows binaries may be found and downloaded from [this site](https://bitbucket.org/tombert/tcltk/downloads/). As of April 30th, 2021 current stable Windows version is 8.6.11.3. Unpack recent archive file _tcltk86-8.6.11.3.tcl86.Win10.x86_64.tgz_ and copy contents of subfolder _tcltk86-8.6.11.3.tcl86.Win10.x86_64_ into your Tcl/Tk installation folder, e.g. _%programfiles%/Tcl_.
+    Linux binaries are part of Linux distribution and may get installed from package repositories.
 
     
 5. Download English wrapper script _Mapsforge_for_QMapShack.tcl_ or German wrapper script _Mapsforge_für_QMapShack.tcl_. 
