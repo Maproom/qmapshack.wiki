@@ -301,7 +301,7 @@ Select Mapsforge preferred maps language, renderer, map(s), theme, style and ove
 For a screenshot of wrapper's GUI see [here](https://user-images.githubusercontent.com/62614244/120495434-febd0300-c3bc-11eb-8a20-ee4d024ae7de.png "Mapsforge for QMS").
 
 Script _Mapsforge_for_QMapShack.tcl_ in English language (as of June 2nd, 2021) can be downloaded from [here](https://github.com/Maproom/qmapshack/files/6585131/Mapsforge_for_QMapShack.zip).   
-Script _Mapsforge_für_QMapShack.tcl_ in German language (as of June 2nd, 2021) can be downloaded from [here](https://github.com/Maproom/qmapshack/files/6585135/Mapsforge_fur_QMapShack.zipp).  
+Script _Mapsforge_für_QMapShack.tcl_ in German language (as of June 2nd, 2021) can be downloaded from [here](https://github.com/Maproom/qmapshack/files/6585135/Mapsforge_fur_QMapShack.zip).  
 Script expects recent Mapsforge tile server to be installed or will fail otherwise.
 
 How to install _Mapsforge for QMapShack_ wrapper in Microsoft Windows:
