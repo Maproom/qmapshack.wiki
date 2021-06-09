@@ -81,9 +81,10 @@ Both ECW and MrSID need some special preparation of the installed QMapShack pack
 1. Go to the folder where the plugin has been installed, typically `C:\Program Files\GDAL`.
 1. Copy the `gdalplugins` and `license` folders to the QMS root folder, typically `C:\Program Files\QMapShack`(Overwrite old files if prompted).
 1. Copy `NCSEcw.dll` to the QMS root folder.
-2. (optional) The `libecwj2.dll` file provided for the older plugin is no longer necessary, you can delete it from the QMS root folder.
+1. (optional) The `libecwj2.dll` file provided for the older plugin is no longer necessary, you can delete it from the QMS root folder.
 
 #### Add MrSID plugin
+
 _(It seems that there is no plugin yet matching GDAL 3.0.3 and MSVC2017 at GISInternals. This section will need to be updated if a MrSID plugin becomes available.)_ 
 
 

@@ -21,13 +21,9 @@ ___Do not edit - automatically created from DocMain!___
         * [OS X](DocGetQMapShack#user-content-os-x)
         * [Linux](DocGetQMapShack#user-content-linux)
     * Compile instructions
-        * [Windows with VisualStudio 2013](BuildWindowsVisualStudio2013)
-        * [Windows with VisualStudio 2017](BuildWindowsVisualStudio)
-        * [Ubuntu-14.04](Ubuntu-14.04-HowTo)
-        * [Ubuntu-18, Ubuntu-20](Ubuntu-HowTo)
-        * [Linux Mint 19.x](BuildLinuxMint19)
+        * Windows
+        * Linux    
         * [OSX](BuildOSX)
-        * Linux compile instructions for PROJ version 8
     * [Create Offline Documentation](OfflineDocumentation)
         * [Introduction](OfflineDocumentation#user-content-introduction)
         * [Installing and using QMS help browser](OfflineDocumentation#user-content-installing-and-using-qms-help-browser)

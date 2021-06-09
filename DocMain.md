@@ -24,18 +24,20 @@ Users can find short quickstart help here:
 
     * [Install QMapShack](DocGetQMapShack)
     * Compile instructions
-        * [Windows with VisualStudio 2013](BuildWindowsVisualStudio2013)
-        * [Windows with VisualStudio 2017](BuildWindowsVisualStudio)
+        * Windows
+            * [Windows with VisualStudio 2013](BuildWindowsVisualStudio2013)
+            * [Windows with VisualStudio 2017](BuildWindowsVisualStudio)
+            * [Windows with VisualStudio 2017 & PROJ version 8](BuildWindowsVisualStudio_QMSv116) 
             * [GDAL support for additional map formats](BuildWindowsGdalWithAdditionalFormats)
-        * [Ubuntu-14.04](Ubuntu-14.04-HowTo)
-        * [Ubuntu-18, Ubuntu-20](Ubuntu-HowTo)
-        * [Linux Mint 19.x](BuildLinuxMint19)
+        * Linux    
+            * [Ubuntu-14.04](Ubuntu-14.04-HowTo)
+            * [Ubuntu-18, Ubuntu-20](Ubuntu-HowTo)
+            * [Linux Mint 19.x](BuildLinuxMint19)
+            * Linux with PROJ version 8
+                * [Ubuntu](BuildUbuntuPROJ8)
+                * [Linux Mint 20.1](BuildLinuxMintPROJ8)
+                * [Fedora 33](BuildFedoraPROJ8)
         * [OSX](BuildOSX)
-        * Linux compile instructions for PROJ version 8
-            * [Ubuntu](BuildUbuntuPROJ8)
-            * [Linux Mint 20.1](BuildLinuxMintPROJ8)
-            * [Fedora 33](BuildFedoraPROJ8)
-        
     * [Create Offline Documentation](OfflineDocumentation)
 
 * Using QMapShack

@@ -137,6 +137,7 @@ This page gives an overview of all QMS actions that can be triggered via the mai
 | | Set Track Color>>> | - | - | - | - |
 | | Replace Elevation by DEM | - | - | - | - |
 | | Copy Track with Waypoints | - | - | - | - |
+| | Convert to Route | - | - | - | - |
 | | Toggle Nogo-Line | - | true | - | - |
 | | Delete | - | - | - | - |
 | **Single Route** | . | . | . | . | . |  
@@ -249,7 +250,7 @@ This page gives an overview of all QMS actions that can be triggered via the mai
  
 
 
-(_Overview derived from commit 8142acee - 2021-05-18 07:50:32 +0200)_ 
+(_Overview derived from commit 35293692 - 2021-06-08 18:17:44 +0200)_ 
 
 
 

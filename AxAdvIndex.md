@@ -1259,6 +1259,12 @@ _The symbol_ " ⊞ " _is used as a separator in the case that several links belo
 **Route, convert to track**
 :  [Other actions](DocGisItemsRte#user-content-other-actions "Other actions")
 
+**Route, create from track range**
+:  [Use track-to-route conversion](DocGisItemsRte#user-content-use-track-to-route-conversion "Use track-to-route conversion")
+
+**Route, create from track**
+:  [Use track-to-route conversion](DocGisItemsRte#user-content-use-track-to-route-conversion "Use track-to-route conversion")
+
 **Route, create from waypoints**
 :  [Use list of routing points](DocGisItemsRte#user-content-use-list-of-routing-points "Use list of routing points")
 
@@ -1543,6 +1549,9 @@ _The symbol_ " ⊞ " _is used as a separator in the case that several links belo
 **Track range, assign activity**
 :  [Assign activity to range](DocGisItemsTrkRange#user-content-assign-activity-to-range "Assign activity to range")
 
+**Track range, convert to route**
+:  [Use track-to-route conversion](DocGisItemsRte#user-content-use-track-to-route-conversion "Use track-to-route conversion")
+
 **Track range, show/hide points**
 :  [Hide or show trackpoints in range](DocGisItemsTrkRange#user-content-hide-or-show-trackpoints-in-range "Hide or show trackpoints in range") ⊞ [Select track range in map view](DocGisItemsTrkRange#user-content-select-track-range-in-map-view "Select track range in map view")
 
@@ -1590,6 +1599,9 @@ _The symbol_ " ⊞ " _is used as a separator in the case that several links belo
 
 **Track, convert subpoint filter**
 :  [Convert track subpoints to points](DocGisItemsTrkFilters#user-content-convert-track-subpoints-to-points "Convert track subpoints to points")
+
+**Track, convert to route**
+:  [Use track-to-route conversion](DocGisItemsRte#user-content-use-track-to-route-conversion "Use track-to-route conversion")
 
 **Track, create with track routing**
 :  [How to compose a track from pieces of other tracks?](DocFaqHandling#user-content-how-to-compose-a-track-from-pieces-of-other-tracks "How to compose a track from pieces of other tracks?")

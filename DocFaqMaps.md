@@ -121,7 +121,7 @@ Here is an overview of some web services (composed by Mitxel in the [QMapShack n
     
     _URL:_ https://hiking.waymarkedtrails.org/#routelist?map=13!%2!%1
 
-    _Hints:_ Clicking on the name in the tracklist opens additional information about the track and you can download the track. In the upper menu you can change the settings to get cycling trails, MTB trails,...
+    _Hints:_ Clicking on the name in the track list opens additional information about the track and you can download the track. In the upper menu you can change the settings to get cycling trails, MTB trails,...
 
 * __Waymarked cycling trails__
     

@@ -1,4 +1,4 @@
-Prev () | [Home](Home) | [Manual](DocMain) | [Index](AxAdvIndex) | () Next
+[Prev](BuildWindowsVisualStudio) (Windows with VisualStudio 2017) | [Home](Home) | [Manual](DocMain) | [Index](AxAdvIndex) | (GDAL support for additional map formats) [Next](BuildWindowsGdalWithAdditionalFormats)
 - - -
 
 **DRAFT DRAFT DRAFT DRAFT DRAFT DRAFT**
@@ -10,34 +10,34 @@ _As of now (23-May-2021), it is 99% complete_
 
 ***Table of contents***
 
-* [Compiling and Building QMapShack for Windows](#compiling-and-building-qmapshack-for-windows)
-    * [Foreword](#foreword)
-    * [General remarks](#general-remarks)
-    * [Required tools for building and installing](#required-tools-for-building-and-installing)
-    * [Compile instructions](#compile-instructions)
-        * [C0.) Install Microsoft Visual Studio 2017 (short: VS2017)](#c0-install-microsoft-visual-studio-2017-short-vs2017)
-        * [C1.) Compile the PROJ library http://trac.osgeo.org/proj/](#c1-compile-the-proj-library-httptracosgeoorgproj)
-        * [C2.) Compile the GDAL library, http://www.gdal.org/](#c2-compile-the-gdal-library-httpwwwgdalorg)
-        * [C3.) Compile the routino library http://www.routino.org](#c3-compile-the-routino-library-httpwwwroutinoorg)
-        * [C4.) Install Qt5.11 or above http://qt-project.org](#c4-install-qt511-or-above-httpqt-projectorg)
-        * [C5.) Compile the QuaZip library https://stachenov.github.io/quazip/](#c5-compile-the-quazip-1.x-library-httpsstachenovgithubioquazip)
-        * [C6.) Compile the jpeg library http://www.ijg.org/](#c6-compile-the-jpeg-library-httpwwwijgorg)
-        * [C7.) Get the QMapShack source from the repository, e.g.](#c7-get-the-qmapshack-source-from-the-repository-eg)
-        * [C8.) Start the CMake GUI (you did install CMake before, didn't you)](#c8-start-the-cmake-gui-you-did-install-cmake-before-didnt-you)
-        * [C9.) Open the generated build\QMapShack.sln with VS2017](#c9-open-the-generated-buildqmapshacksln-with-vs2017)
-    * [Creating a Windows binary installer](#creating-a-windows-binary-installer)
-        * [I1.) Download the VC redistributable installer](#i1-download-the-vc-redistributable-installer)
-        * [I2.) (Optional) Download libmysql.dll from mariadb](#i2-optional-download-libmysqldll-from-mariadb)
-        * [I3.) (Optional) Build libraries libeay32.dll and ssleay32.dll](#i3-optional-build-libraries-libeay32dll-and-ssleay32dll)
-        * [I4.) Copy all required files to intermediate directory](#i4-copy-all-required-files-to-intermediate-directory)
-        * [I5.) Create the installer with NSIS(3.0b1)](#i5-create-the-installer-with-nsis30b1)
-    * [TroubleShooting](#troubleshooting)
-    * [Debugging with VS2013 !!!TODO Update for VS2017!!!](#debugging-with-vs2013-todo-update-for-vs2017)
-        * [D1.) Set the solution configuration type to "RelWithDebInfo"](#d1-set-the-solution-configuration-type-to-relwithdebinfo)
-        * [D2.) Right-click on the "qmapshack" project and open the "Properties" dialog](#d2-right-click-on-the-qmapshack-project-and-open-the-properties-dialog)
-        * [D3.) Compile](#d3-compile)
-        * [D4.) Run/Debug preparations](#d4-rundebug-preparations)
-        * [D5.) Run/Debug](#d5-rundebug)
+* [Compiling and Building QMapShack for Windows](#user-content-compiling-and-building-qmapshack-for-windows)
+    * [Foreword](#user-content-foreword)
+    * [General remarks](#user-content-general-remarks)
+    * [Required tools for building and installing](#user-content-required-tools-for-building-and-installing)
+    * [Compile instructions](#user-content-compile-instructions)
+        * [C0.) Install Microsoft Visual Studio 2017 (short: VS2017)](#user-content-c0-install-microsoft-visual-studio-2017-short-vs2017)
+        * [C1.) Compile the PROJ library http://trac.osgeo.org/proj/](#user-content-c1-compile-the-proj-library-httptracosgeoorgproj)
+        * [C2.) Compile the GDAL library, http://www.gdal.org/](#user-content-c2-compile-the-gdal-library-httpwwwgdalorg)
+        * [C3.) Compile the routino library http://www.routino.org](#user-content-c3-compile-the-routino-library-httpwwwroutinoorg)
+        * [C4.) Install Qt5.12.10 or above http://qt-project.org](#user-content-c4-install-qt51210-or-above-httpqt-projectorg)
+        * [C5.) Compile the QuaZip 1.x library https://stachenov.github.io/quazip/](#user-content-c5-compile-the-quazip-1x-library-httpsstachenovgithubioquazip)
+        * [C6.) Compile the jpeg library http://www.ijg.org/](#user-content-c6-compile-the-jpeg-library-httpwwwijgorg)
+        * [C7.) Get the QMapShack source from the repository, e.g.](#user-content-c7-get-the-qmapshack-source-from-the-repository-eg)
+        * [C8.) Start the CMake GUI (you did install CMake before, didn't you)](#user-content-c8-start-the-cmake-gui-you-did-install-cmake-before-didnt-you)
+        * [C9.) Open the generated build\QMapShack.sln with VS2017](#user-content-c9-open-the-generated-buildqmapshacksln-with-vs2017)
+    * [Creating a Windows binary installer](#user-content-creating-a-windows-binary-installer)
+        * [I1.) Download the VC redistributable installer](#user-content-i1-download-the-vc-redistributable-installer)
+        * [I2.) (Optional) Download libmysql.dll from mariadb](#user-content-i2-optional-download-libmysqldll-from-mariadb)
+        * [I3.) (Optional) Build libraries libcrypto-1_1-x64.dll and libssl-1_1-x64.dll](#user-content-i3-optional-build-libraries-libcrypto-1_1-x64dll-and-libssl-1_1-x64dll)
+        * [I4.) Copy all required files to intermediate directory](#user-content-i4-copy-all-required-files-to-intermediate-directory)
+        * [I5.) Create the installer with NSIS(3.0b1)](#user-content-i5-create-the-installer-with-nsis30b1)
+    * [TroubleShooting](#user-content-troubleshooting)
+    * [Debugging with VS2013 !!!TODO Update for VS2017!!!](#user-content-debugging-with-vs2013-todo-update-for-vs2017)
+        * [D1.) Set the solution configuration type to "RelWithDebInfo"](#user-content-d1-set-the-solution-configuration-type-to-relwithdebinfo)
+        * [D2.) Right-click on the "qmapshack" project and open the "Properties" dialog](#user-content-d2-right-click-on-the-qmapshack-project-and-open-the-properties-dialog)
+        * [D3.) Compile](#user-content-d3-compile)
+        * [D4.) Run/Debug preparations](#user-content-d4-rundebug-preparations)
+        * [D5.) Run/Debug](#user-content-d5-rundebug)
 
 * * * * * * * * * *
  
@@ -411,4 +411,4 @@ Now you can _really_ start debugging!
 Right-click on "qmapshack" project and select Debug -> Start new instance
 
 - - -
-Prev () | [Home](Home) | [Manual](DocMain) | [Index](AxAdvIndex) | [Top](#) | () Next
+[Prev](BuildWindowsVisualStudio) (Windows with VisualStudio 2017) | [Home](Home) | [Manual](DocMain) | [Index](AxAdvIndex) | [Top](#) | (GDAL support for additional map formats) [Next](BuildWindowsGdalWithAdditionalFormats)

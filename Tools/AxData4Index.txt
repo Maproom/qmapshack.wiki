@@ -95,6 +95,36 @@ ___Basic usage___
       * [D4.) Run/Debug preparations](BuildWindowsVisualStudio#user-content-d4-rundebug-preparations)
       * [D5.) Run/Debug](BuildWindowsVisualStudio#user-content-d5-rundebug)
       
+    * [Windows with VisualStudio 2017 & PROJ version 8](BuildWindowsVisualStudio_QMSv116)
+        * [Foreword](BuildWindowsVisualStudio_QMSv116#user-content-foreword)
+        * [General remarks](BuildWindowsVisualStudio_QMSv116#user-content-general-remarks)
+        * [Required tools for building and installing](BuildWindowsVisualStudio_QMSv116#user-content-required-tools-for-building-and-installing)
+        * [Compile instructions](BuildWindowsVisualStudio_QMSv116#user-content-compile-instructions)
+        * [C0.) Install Microsoft Visual Studio 2017 (short: VS2017)](BuildWindowsVisualStudio_QMSv116#user-content-c0-install-microsoft-visual-studio-2017-short-vs2017)
+        * [C1.) Compile the PROJ library http://trac.osgeo.org/proj/](BuildWindowsVisualStudio_QMSv116#user-content-c1-compile-the-proj-library-httptracosgeoorgproj)
+        * [C2.) Compile the GDAL library, http://www.gdal.org/](BuildWindowsVisualStudio_QMSv116#user-content-c2-compile-the-gdal-library-httpwwwgdalorg)
+        * [C3.) Compile the routino library http://www.routino.org](BuildWindowsVisualStudio_QMSv116#user-content-c3-compile-the-routino-library-httpwwwroutinoorg)
+        * [C4.) Install Qt5.12.10 or above http://qt-project.org](BuildWindowsVisualStudio_QMSv116#user-content-c4-install-qt51210-or-above-httpqt-projectorg)
+        * [C5.) Compile the QuaZip 1.x library https://stachenov.github.io/quazip/](BuildWindowsVisualStudio_QMSv116#user-content-c5-compile-the-quazip-1x-library-httpsstachenovgithubioquazip)
+        * [C6.) Compile the jpeg library http://www.ijg.org/](BuildWindowsVisualStudio_QMSv116#user-content-c6-compile-the-jpeg-library-httpwwwijgorg)
+        * [C7.) Get the QMapShack source from the repository, e.g.](BuildWindowsVisualStudio_QMSv116#user-content-c7-get-the-qmapshack-source-from-the-repository-eg)
+        * [C8.) Start the CMake GUI (you did install CMake before, didn't you)](BuildWindowsVisualStudio_QMSv116#user-content-c8-start-the-cmake-gui-you-did-install-cmake-before-didnt-you)
+        * [C9.) Open the generated build\QMapShack.sln with VS2017](BuildWindowsVisualStudio_QMSv116#user-content-c9-open-the-generated-buildqmapshacksln-with-vs2017)
+        * [Creating a Windows binary installer](BuildWindowsVisualStudio_QMSv116#user-content-creating-a-windows-binary-installer)
+        * [I1.) Download the VC redistributable installer](BuildWindowsVisualStudio_QMSv116#user-content-i1-download-the-vc-redistributable-installer)
+        * [I2.) (Optional) Download libmysql.dll from mariadb](BuildWindowsVisualStudio_QMSv116#user-content-i2-optional-download-libmysqldll-from-mariadb)
+        * [I3.) (Optional) Build libraries libcrypto-1_1-x64.dll and libssl-1_1-x64.dll](BuildWindowsVisualStudio_QMSv116#user-content-i3-optional-build-libraries-libcrypto-1_1-x64dll-and-libssl-1_1-x64dll)
+        * [I4.) Copy all required files to intermediate directory](BuildWindowsVisualStudio_QMSv116#user-content-i4-copy-all-required-files-to-intermediate-directory)
+        * [I5.) Create the installer with NSIS(3.0b1)](BuildWindowsVisualStudio_QMSv116#user-content-i5-create-the-installer-with-nsis30b1)
+        * [TroubleShooting](BuildWindowsVisualStudio_QMSv116#user-content-troubleshooting)
+        * [Debugging with VS2013 !!!TODO Update for VS2017!!!](BuildWindowsVisualStudio_QMSv116#user-content-debugging-with-vs2013-todo-update-for-vs2017)
+        * [D1.) Set the solution configuration type to "RelWithDebInfo"](BuildWindowsVisualStudio_QMSv116#user-content-d1-set-the-solution-configuration-type-to-relwithdebinfo)
+        * [D2.) Right-click on the "qmapshack" project and open the "Properties" dialog](BuildWindowsVisualStudio_QMSv116#user-content-d2-right-click-on-the-qmapshack-project-and-open-the-properties-dialog)
+        * [D3.) Compile](BuildWindowsVisualStudio_QMSv116#user-content-d3-compile)
+        * [D4.) Run/Debug preparations](BuildWindowsVisualStudio_QMSv116#user-content-d4-rundebug-preparations)
+        * [D5.) Run/Debug](BuildWindowsVisualStudio_QMSv116#user-content-d5-rundebug)      
+      
+      
     * [GDAL support for additional map formats](BuildWindowsGdalWithAdditionalFormats)
         * [zlib](BuildWindowsGdalWithAdditionalFormats#user-content-zlib)
         * [cURL](BuildWindowsGdalWithAdditionalFormats#user-content-curl)
@@ -141,10 +171,6 @@ ___Basic usage___
         * [Download and install QMapShack](BuildLinuxMint19#user-content-download-and-install-qmapshack)
         * [Run QMapShack](BuildLinuxMint19#user-content-run-qmapshack)
      
-    * [OSX](BuildOSX)  
-         1. Compilation|OSX
-         1. Mac OSX|compilation    
-
     * [Ubuntu](BuildUbuntuPROJ8)
          1. Install|on Ubuntu
          1. Ubuntu|install QMS with PROJ 8
@@ -185,6 +211,10 @@ ___Basic usage___
         * [Install Routino](BuildFedoraPROJ8#user-content-install-routino)
         * [Install QMapShack](BuildFedoraPROJ8#user-content-install-qmapshack)
         * [Run QMapShack](BuildFedoraPROJ8#user-content-run-qmapshack)         
+    
+    * [OSX](BuildOSX)  
+         1. Compilation|OSX
+         1. Mac OSX|compilation    
     
     * [Create Offline Documentation](OfflineDocumentation)
          1. Documentation|use offline version
@@ -707,6 +737,13 @@ ___Basic usage___
                 
             * [Use map window](DocGisItemsRte#user-content-use-map-window)
                 1. Route|create in map window
+                
+            * [Use track-to-route conversion](DocGisItemsRte#user-content-use-track-to-route-conversion) 
+                1. Route|create from track
+                1. Track|convert to route
+                1. Route|create from track range
+                1. Track range|convert to route
+                
                 
         * [View & edit details](DocGisItemsRte#user-content-view--edit-details)
             1. Route|view details

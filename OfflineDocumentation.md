@@ -1,4 +1,4 @@
-[Prev](BuildFedoraPROJ8) (Fedora 33) | [Home](Home) | [Manual](DocMain) | [Index](AxAdvIndex) | (Getting started) [Next](DocGettingStarted)
+[Prev](BuildOSX) (OSX) | [Home](Home) | [Manual](DocMain) | [Index](AxAdvIndex) | (Getting started) [Next](DocGettingStarted)
 - - -
 
 ***Table of contents***
@@ -94,4 +94,4 @@ _Remark:_ The files necessary for the QMS/QMT offline help can be created locall
 [HelpSource]: https://github.com/Maproom/qmapshack/tree/dev/src/qmapshack/doc "QMS help source"
 
 - - -
-[Prev](BuildFedoraPROJ8) (Fedora 33) | [Home](Home) | [Manual](DocMain) | [Index](AxAdvIndex) | [Top](#) | (Getting started) [Next](DocGettingStarted)
+[Prev](BuildOSX) (OSX) | [Home](Home) | [Manual](DocMain) | [Index](AxAdvIndex) | [Top](#) | (Getting started) [Next](DocGettingStarted)

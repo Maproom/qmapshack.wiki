@@ -48,6 +48,7 @@ A track range can be selected either in a map view or in the edit window of the 
 |  ![PointShow.png](images/icons/PointShow.png) | Show selected track points. |
 |  ![Activity.png](images/icons/Activity.png) | Select activity for selected range. |
 |  ![Copy.png](images/icons/Copy.png) | Copy selected track points. |
+|  ![Route.png](images/icons/Route.png) | Convert selected track points to route. |
 |  ![DeleteMultiple.png](images/icons/DeleteMultiple.png) | Delete selected track points. |
 |  ![Apply.png](images/icons/Apply.png) | Setup range tool behavior. |
 |  ![SelectStartNextPoint.png](images/icons/SelectStartNextPoint.png) | Move start of range toward start of track. If you keep the key pressed the action is repeated.  |
