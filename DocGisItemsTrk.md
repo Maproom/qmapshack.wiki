@@ -232,7 +232,7 @@ Quite often tracks are downloaded from some track server. Such tracks may consis
 
 ![Wrong order of track segments][TrkSeg]
 
-This track consists of 3 segments. The orientation of the second one is the opposite to the orientation of the other two. QMS offers the `Split segments into tracks` filter to cope with this situation. Applying this filter to the given track results in the 3 tracks with 1 segment each as shown in the second image. The orientation of the second segment (the red one) is opposite to the orientation of the other two segments. Using the context menu entry `Reverse track` for the second segment and joining after that all segments properly with the help of the context menu entry `Combine tracks` creates a new track with one segment only as shown at the bottom of the previous image.
+This track consists of 3 segments. The orientation of the second one is the opposite to the orientation of the other two. QMS offers the `Split segments into tracks` filter to cope with this situation. Applying this filter to the given track results in the 3 tracks with 1 segment each as shown in the second image. The orientation of the second segment (the red one) is opposite to the orientation of the other two segments. Using the context menu entry `Reverse track` for the second segment and joining after that all segments properly with the help of the context menu entry `Combine tracks` creates a new track.
 
 
 ## Avoid and remove invalid data in a track
