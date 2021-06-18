@@ -134,6 +134,7 @@ Waypoints and routes are not synonyms in QMS although they have some common feat
 | can be saved | ✔  |  ✖   | |
 | can be deleted | ✔  | ✖  | |
 | can be copied to waypoint | (✖)   | ✔  | |
+| can  be searched/filtered | all QMS filters can be used (strings in name, description, elevation, date, ...) | only predefined categories can be used for filtering/searching | |
 | sources | GPX and similar files, QMS, GPS receivers, POIs  | vector maps, POI files| |
 
 
