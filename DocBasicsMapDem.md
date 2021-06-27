@@ -314,7 +314,7 @@ How to install _Mapsforge for QMapShack_ wrapper in Microsoft Windows:
 3. Download Mapsforge maps, e.g. [OpenAndroMaps](https://www.openandromaps.org/), and download Mapsforge themes, e.g. OpenAndroMaps map styles _Elevate_ or _Elements_.
 4. Download and install Tcl/Tk scripting language version 8.6 or newer binaries. 
 
-    Windows binaries may be found and downloaded from [this site](https://bitbucket.org/tombert/tcltk/downloads/). As of April 30th, 2021 current stable Windows version is 8.6.11.3. Unpack recent archive file _tcltk86-8.6.11.3.tcl86.Win10.x86_64.tgz_ and copy contents of subfolder _tcltk86-8.6.11.3.tcl86.Win10.x86_64_ into your Tcl/Tk installation folder, e.g. _%programfiles%/Tcl_.
+    After moving from Bitbucket to GitHub, Windows binaries now may be found and downloaded from [this site](https://github.com/teclab-at/tcltk/tree/tcl86/releases/). As of June 27th, 2021 current stable Windows version is 8.6.11.4. Unpack recent archive file _tcltk86-8.6.11.4.tcl86.Win10.x86_64.tgz_ and copy contents of subfolder _tcltk86-8.6.11.4.tcl86.Win10.x86_64_ into your Tcl/Tk installation folder, e.g. _%programfiles%/Tcl_.
     Linux binaries are part of Linux distribution and may get installed from package repositories.
 
     
