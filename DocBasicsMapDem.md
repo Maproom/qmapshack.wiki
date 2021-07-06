@@ -228,32 +228,28 @@ Instead of a `<ServerUrl>`: the layer has a `<Script>`: tag with JavaScript code
 
 Whilst QMapShack doesn't support Mapsforge maps (i.e. from [openandromaps.org](https://www.openandromaps.org/)), you can use a local tile server and a TMS file to display the maps nevertheless.
 
-To set up the tile server, you have to download (or clone) the [mapsforgesrv with gradle repository](https://github.com/telemaxx/mapsforgesrv_with_gradle) and copy the contents of the `jars_ready2use` folder to an easily accessible path. You can delete the rest.
+To set up the tile server, you have to download (or clone) appropriate branch of [mapsforgesrv repository](https://github.com/telemaxx/mapsforgesrv), either _master_ for Java11 and newer or _Java8_ for Java8 and newer. Copy the contents of the `jars_ready2use` folder to an easily accessible path. You can delete the rest.
 
 Now download some map of interest into any folder that suits you. To conveniently start the tile server create a .cmd file where you copied the contents of `jars_ready2use` and add this as contents:
 
 ```bat
-java -jar MapsforgeSrv.jar -m \path\to\map
+java -jar \path\to\jarfile.jar -m \path\to\mapfile.map
 pause
 ```
 
 Double-click the .cmd file to start tileserver, you should get something like this as output:
 
 ```bat
-MapsforgeSrv - a Mapsforge tile server
+MapsforgeSrv - a mapsforge tile server. version: 0.16.1
 no port given, using 8080
-Map file: baden-wuerttemberg_ML.map
+Map file: Alps_oam.osm.map
 Theme: OSMARENDER
-preferredLanguage, using null
-2020-01-28 18:50:16.171:INFO::main: Logging initialized @531ms to org.eclipse.je
-tty.util.log.StdErrLog
+2021-07-06 11:20:56.296:INFO::main: Logging initialized @343ms to org.eclipse.jetty.util.log.StdErrLog
+Map file: Alps_oam.osm.map, supported languages: de,en,fr,it,sl
 listening on localhost port:8080
-2020-01-28 18:50:17.766:INFO:oejs.Server:main: jetty-9.4.25.v20191220; built: 20
-19-12-20T17:00:00.294Z; git: a9729c7e7f33a459d2616a8f9e9ba8a90f432e95; jvm 1.8.0
-_241-b07
-2020-01-28 18:50:17.906:INFO:oejs.AbstractConnector:main: Started ServerConnecto
-r@4387b79e{HTTP/1.1,[http/1.1]}{localhost:8080}
-2020-01-28 18:50:17.911:INFO:oejs.Server:main: Started @2297ms
+2021-07-06 11:20:56.491:INFO:oejs.Server:main: jetty-9.4.41.v20210516; built: 2021-05-16T23:56:28.993Z; git: 98607f93c7833e7dc59489b13f3cb0a114fb9f4c; jvm 1.8.0_291-b10
+2021-07-06 11:20:57.053:INFO:oejs.AbstractConnector:main: Started ServerConnector@5474c6c{HTTP/1.1, (http/1.1)}{localhost:8080}
+2021-07-06 11:20:57.058:INFO:oejs.Server:main: Started @1121ms
 ```
 
 If this is successful, you can add a TMS file to your QMS map folder with following contents:
@@ -262,28 +258,35 @@ If this is successful, you can add a TMS file to your QMS map folder with follow
 <TMS>
 <Layer idx="0">
 <Title>Mapname</Title>
-<MinZoomLevel>3</MinZoomLevel>
-<MaxZoomLevel>15</MaxZoomLevel>
+<MinZoomLevel>1</MinZoomLevel>
+<MaxZoomLevel>17</MaxZoomLevel>
 <ServerUrl>http://localhost:8080/%1/%2/%3.png?textScale=1.2&amp;userScale=0.8</ServerUrl>
 </Layer>
 </TMS>
 ```
 
-`textScale` scales the size of the text, the `userScale` scales the size of symbols (it should, it probably only does for SVG symbols). Further options are explained on the [git site of the tile server](https://github.com/telemaxx/mapsforgesrv_with_gradle).
+`textScale` scales the size of the text, the `userScale` scales the size of symbols (it should, it probably only does for SVG symbols). Further options are explained on the [git site of the tile server](https://github.com/telemaxx/mapsforgesrv).
 
-If you want to use a different style for the map, you can download any style that does not use style menus. This is since the tile server (as of 28.01.2020) does not support style menus. From openandromaps.org you can download the `Elevate 2 (Mapsforge 0.3)` style. Again, save this file to some convenient folder and edit the contents for your .cmd file to:
+If you want to use a different theme for the map, you can download any theme that does or does not use style menus. This is because recent tile server supports style menus too. From openandromaps.org you can download the `Elevate 4` theme aka OpenAndroMaps style. Again, save theme files to some convenient folder and edit the contents for your .cmd file to:
 
 ```bat
-java -jar MapsforgeSrv.jar -m \path\to\map -t \path\to\style
+java -jar \path\to\jarfile.jar -m \path\to\mapfile.map -t \path\to\themefile.xml
 pause
 ```
 
-Alternatively, a wrapper script based on above information can make Mapsforge maps available in QMapShack, amongst others OpenAndroMaps maps. In addition, it allows for initially selecting a Mapsforge map and theme and later on switching easily map and theme while QMapShack keeps running. Script _Mapsforge_for_QMapShack.tcl_ is written in Tcl/Tk command language and is executable on Microsoft Windows and Linux operating system. Execution requires Tcl/Tk 8.6 or newer command interpreter to be installed. Tcl/Tk binaries for Microsoft Windows can be downloaded e.g. from [this repository](https://bitbucket.org/tombert/tcltk/downloads/), binaries for Linux are part of distribution and can be installed by corresponding package manager.
+or
+
+```bat
+java -jar \path\to\jarfile.jar -m \path\to\mapfile.map -t \path\to\themefile.xml -s \style\of\theme
+pause
+```
+
+Alternatively, a wrapper script based on above information can make Mapsforge maps available in QMapShack, amongst others OpenAndroMaps maps. In addition, it allows for initially selecting a Mapsforge map and theme and later on switching easily map and theme while QMapShack keeps running. Script _Mapsforge_for_QMapShack.tcl_ is written in Tcl/Tk command language and is executable on Microsoft Windows and Linux operating system. Execution requires Tcl/Tk 8.6 or newer command interpreter to be installed. Tcl/Tk binaries for Microsoft Windows can be downloaded e.g. from [this repository](https://github.com/teclab-at/tcltk/tree/tcl86/releases/), binaries for Linux are part of distribution and can be installed by corresponding package manager.
 
 Recent Mapsforge tile server as of May 31st, 2021 ...
 
 * is able to serve multiple maps. Thus adjacent maps overlap seamlessly and allow for cross-regional planning.
-* accepts Mapsforge rendertheme version 4 XML files containing styles and overlays.
+* accepts Mapsforge rendertheme version 5 XML files containing styles and overlays.
 * accepts style and a list of overlays as optional parameters.
 * allows for choosing between 2 Mapsforge renderers as optional parameter, _database_ (default renderer) and _direct_.
 * allows for contrast stretching in order to increase contrast of rendered Mapsforge maps.
@@ -307,9 +310,9 @@ Script expects recent Mapsforge tile server to be installed or will fail otherwi
 How to install _Mapsforge for QMapShack_ wrapper in Microsoft Windows:
 
 1. If not yet installed, download and install Java.
-2. Download [Mapsforge Tile Server](https://github.com/telemaxx/mapsforgesrv_with_gradle) as ZIP file by clicking green _Code_ button.  
+2. Open project [Mapsforge Tile Server](https://github.com/telemaxx/mapsforgesrv) and select appropriate branch, either _master_ for Java11 and newer or _Java8_ for Java8 and newer. Download project as ZIP file by clicking green _Code_ button.  
 
-    Extract subfolder _jars_ready2use_ from downloaded ZIP file _mapsforgesrv_with_gradle-master.zip_ and copy subfolder _jars_ready2use_ into your Mapsforge Tile Server installation folder, e.g. _%programfiles%/MapsforgeTileServer_
+    Extract subfolder _jars_ready2use_ from downloaded ZIP file either _mapsforgesrv-master.zip_ or _mapsforgesrv-Java8.zip_ and copy subfolder _jars_ready2use_ into your Mapsforge Tile Server installation folder, e.g. _%programfiles%/MapsforgeTileServer_
     
 3. Download Mapsforge maps, e.g. [OpenAndroMaps](https://www.openandromaps.org/), and download Mapsforge themes, e.g. OpenAndroMaps map styles _Elevate_ or _Elements_.
 4. Download and install Tcl/Tk scripting language version 8.6 or newer binaries. 
