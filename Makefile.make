@@ -93,7 +93,7 @@ VERBOSE ::=
 
 # Example of OS-specific setup:
 ifeq ($(OS),Windows_NT)
-    PYTHON        ::= c:/uti/python38/python.exe
+    PYTHON        ::= c:/uti/python39/python.exe
     HELPGENERATOR ::= d:/Qt/5.12.3/5.14.0/msvc2017_64/bin/qhelpgenerator.exe
     ASSISTANT     ::= d:/Qt/5.12.3/5.14.0/msvc2017_64/bin/assistant.exe
 else
@@ -136,8 +136,8 @@ ifdef VERBOSE
     $(info .   assistant (ASSISTANT):          $(ASSISTANT))                     # assistant doesn't have -v parameter   
     $(info .   Python executable (PYTHON):     $(PYTHON))
     $(info .      version:                     $(shell $(PYTHON) -V))
-    $(info .      Markdown:                    $(shell $(PYTHON) -c "import markdown;print(markdown.__version__)"))
-    $(info .      PIL/Pillow:                  $(shell $(PYTHON) -c "import PIL;print(PIL.__version__)"))
+    $(info .      Markdown:                    $(shell $(PYTHON) -c 'import markdown;print(markdown.__version__)'))
+    $(info .      PIL/Pillow:                  $(shell $(PYTHON) -c 'import PIL;print(PIL.__version__)'))
     $(info .   Git:                            $(shell git --version))
     $(info )
 endif
