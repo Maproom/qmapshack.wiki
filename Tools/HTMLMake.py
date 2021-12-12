@@ -288,7 +288,7 @@ class Slugify():
     rimglnk = re.compile(r"\!\[([^]]*)\]\([^)]*\)")        # mask for image links
     ritalic = re.compile(r"(?<![^\s])_([^_]+)_(?![^\s])")  # mask for italic markdown with underscores
 
-    keeplist_cat = ["Ll", "Lo", "Nd", "Nl", "Pc", "Pd"]    # keep characters with these Unicode categories
+    keeplist_cat = ["Ll", "Lo", "Lt", "Mn", "Nd", "Nl", "Pc"]    # keep characters with these Unicode categories
     droplist_cat = ["Cf", "Pe", "Ps"]                      # drop characters with these Unicode categories
     drop_nonascii = ["No", "Pf", "Pi", "Po", "Sc", "Sk", "Sm", "So"]  # drop in Wiki, keep non-ASCII in Chrome
 
@@ -327,6 +327,9 @@ class Slugify():
 
         elif ucd.category(char) == "Lu":
             return char.lower() if is_ascii(char) else char
+            
+        elif ucd.category(char) == "Pd":
+            return "-" if char == "-" else ""        
 
         elif ucd.category(char) == "Zs":
             return "-"
@@ -367,7 +370,7 @@ def DoIt():
     # convert all files to HTML
     for mdfile in FILES2CONVERT:
 
-        # _Sidebar,md is part of the QMS Wiki, but not used in Qt help
+        # _Sidebar.md is part of the QMS Wiki, but not used in Qt help
         if "_Sidebar" in mdfile:
             continue
 
