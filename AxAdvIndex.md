@@ -93,6 +93,9 @@ _The symbol_ " ⊞ " _is used as a separator in the case that several links belo
 **Calculated data, of track**
 :  [Recorded and calculated tracks](DocGisItemsTrk#user-content-recorded-and-calculated-tracks "Recorded and calculated tracks")
 
+**Certificates, online DEM data**
+:  [How to resolve SSL certificate problems?](DocFaqConfig#user-content-how-to-resolve-ssl-certificate-problems "How to resolve SSL certificate problems?")
+
 **Clone, data**
 :  [What is the difference between a clone and a copy of a QMS GIS object?](DocFaqHandling#user-content-what-is-the-difference-between-a-clone-and-a-copy-of-a-qms-gis-object "What is the difference between a clone and a copy of a QMS GIS object?")
 
@@ -312,6 +315,9 @@ _The symbol_ " ⊞ " _is used as a separator in the case that several links belo
 
 **Delete data, in workspace & database**
 :  [Workspace and database windows](AdvProjects#user-content-workspace-and-database-windows "Workspace and database windows")
+
+**DEM data, certificates for online data**
+:  [How to resolve SSL certificate problems?](DocFaqConfig#user-content-how-to-resolve-ssl-certificate-problems "How to resolve SSL certificate problems?")
 
 **DEM file, range of use**
 :  [Range of use of elevation data](AdvMapDetails#user-content-range-of-use-of-elevation-data "Range of use of elevation data")

@@ -6,6 +6,7 @@
 * [Frequently Asked Questions - Configuring and running QMapShack](#user-content-frequently-asked-questions---configuring-and-running-qmapshack)
     * [Can I run several QMS instances at the same time?](#user-content-can-i-run-several-qms-instances-at-the-same-time)
     * [Why does QMS ask for authorization on start-up (Ubuntu version)](#user-content-why-does-qms-ask-for-authorization-on-start-up-ubuntu-version)
+    * [How to resolve SSL certificate problems?](#user-content-how-to-resolve-ssl-certificate-problems)
     * [User-relevant QMapShack directories (Windows version)](#user-content-user-relevant-qmapshack-directories-windows-version)
     * [How to change the GUI language?](#user-content-how-to-change-the-gui-language)
     * [Where does QMS save setup, configuration, and other information?](#user-content-where-does-qms-save-setup-configuration-and-other-information)
@@ -61,6 +62,13 @@ The following approach for avoiding this authorization was recommended in the [Q
         <allow_active>yes</allow_active> 
 
 * Do not forget to back up original file!
+
+## How to resolve SSL certificate problems?
+
+SSL certification while accessing map or DEM servers may fail due to various reasons. 
+
+The discussion of [QMS issue #464](https://github.com/Maproom/qmapshack/issues/464) gives some recommendations for tackling this issue on Linux systems.
+
 
 ## User-relevant QMapShack directories (Windows version)
 

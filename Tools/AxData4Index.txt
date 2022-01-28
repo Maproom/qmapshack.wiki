@@ -1293,6 +1293,10 @@ Toolbar
         Ubuntu: Authorization of QMS 
             1. Authorization|of Ubuntu user
             1. QMapShack|Ubuntu authorization
+            
+        * [How to resolve SSL certificate problems?](DocFaqConfig#user-content-how-to-resolve-ssl-certificate-problems)
+            1. DEM data|certificates for online data
+            1. Certificates|online DEM data            
                       
         * [User-relevant QMapShack directories (Windows version)](DocFaqConfig#user-content-user-relevant-qmapshack-directories-windows-version)
         User-relevant directories (Windows)

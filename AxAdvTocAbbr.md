@@ -132,6 +132,7 @@ ___Do not edit - automatically created from DocMain!___
     * [Configuring and running](DocFaqConfig)
         * [Can I run several QMS instances at the same time?](DocFaqConfig#user-content-can-i-run-several-qms-instances-at-the-same-time)
         * [Why does QMS ask for authorization on start-up (Ubuntu version)](DocFaqConfig#user-content-why-does-qms-ask-for-authorization-on-start-up-ubuntu-version)
+        * [How to resolve SSL certificate problems?](DocFaqConfig#user-content-how-to-resolve-ssl-certificate-problems)
         * [User-relevant QMapShack directories (Windows version)](DocFaqConfig#user-content-user-relevant-qmapshack-directories-windows-version)
         * [How to change the GUI language?](DocFaqConfig#user-content-how-to-change-the-gui-language)
         * [Where does QMS save setup, configuration, and other information?](DocFaqConfig#user-content-where-does-qms-save-setup-configuration-and-other-information)
