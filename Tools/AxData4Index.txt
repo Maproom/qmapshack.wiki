@@ -434,7 +434,9 @@ ___Basic usage___
             1. Google maps|search
             1. OSM Nomatim|search
             1. Geonames|search
-            1. Geosearch| with Google, Geonames, Nomatim
+            1. Geosearch|with Google, Geonames, Nomatim
+            1. Geosearch|location for coordinates
+            1. Coordinates|search for location
             
             
     * [Data in QMapShack](DocGisItems)

@@ -53,6 +53,18 @@ Here are a few search result examples using different search info and different 
     * Google:
     
         ![Google address search](images/DocSearchGoogle/GeosearchAddressGoogle.jpg "Google address search")
+        
+* Search for latitude/longitude coordinates (supported by Nomatim and Google, Tour Eiffel, France):
+
+    * OSM Nomatim:
+    
+        ![Nomatim coordinate search](images/DocSearchGoogle/GeosearchCoordNomatim.jpg "Nomatim coordinate search")
+
+    * Google:
+    
+        ![Google coordinate search](images/DocSearchGoogle/GeosearchCoordGoogle.jpg "Google coordinate search")
+    
+        
 
 The search results are displayed as child items (waypoints) of the search project. From here you can copy the search results to an existing or a new project using the context menu or drag-n-drop.
 
