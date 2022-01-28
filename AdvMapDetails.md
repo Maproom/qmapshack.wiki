@@ -161,6 +161,8 @@ The behavior of the elevation-related data under the mouse cursor (the ones show
 
 ## Elevation shading
 
+*(implemented with [pull request QM-476](https://github.com/Maproom/qmapshack/pull/477), 2022-01-24 13:57 MEZ)* 
+
 This feature can be used to use a color spectrum to show elevation. To do this set values for the lower and the upper limits for the color spectrum. Press the `Legend` button (gray button background if pressed) to show a legend at the top-right edge of the map window. Use the opacity slider for changing the visibility of the background map.
 
 ![Elevation shading][EleShading]
