@@ -147,6 +147,9 @@ _The symbol_ " ⊞ " _is used as a separator in the case that several links belo
 **Coordinate system, setup with EPSG code**
 :  [Is it possible to use EPSG codes for the coordinate system setup?](DocFaqMaps#user-content-is-it-possible-to-use-epsg-codes-for-the-coordinate-system-setup "Is it possible to use EPSG codes for the coordinate system setup?")
 
+**Coordinates, search for location**
+:  [Geosearch](DocSearchGoogle "Geosearch")
+
 **Copy, data**
 :  [What is the difference between a clone and a copy of a QMS GIS object?](DocFaqHandling#user-content-what-is-the-difference-between-a-clone-and-a-copy-of-a-qms-gis-object "What is the difference between a clone and a copy of a QMS GIS object?")
 
@@ -425,6 +428,9 @@ _The symbol_ " ⊞ " _is used as a separator in the case that several links belo
 **Elevation data, use of online data**
 :  [Online DEM data](DocMapsTipsRasterDEM#user-content-online-dem-data "Online DEM data")
 
+**Elevation, by color**
+:  [Elevation shading](AdvMapDetails#user-content-elevation-shading "Elevation shading")
+
 **Elevation, DEM data**
 :  [Handle invalid elevation data](DocGisItemsTrkElevation#user-content-handle-invalid-elevation-data "Handle invalid elevation data")
 
@@ -442,6 +448,9 @@ _The symbol_ " ⊞ " _is used as a separator in the case that several links belo
 
 **Elevation, limit**
 :  [Adjustable elevation properties](AdvMapDetails#user-content-adjustable-elevation-properties "Adjustable elevation properties")
+
+**Elevation, shading**
+:  [Elevation shading](AdvMapDetails#user-content-elevation-shading "Elevation shading")
 
 **EPSG, use for coordinate system setup**
 :  [Is it possible to use EPSG codes for the coordinate system setup?](DocFaqMaps#user-content-is-it-possible-to-use-epsg-codes-for-the-coordinate-system-setup "Is it possible to use EPSG codes for the coordinate system setup?")
@@ -545,6 +554,9 @@ _The symbol_ " ⊞ " _is used as a separator in the case that several links belo
 :  [Geocaches](DocGisItemsWpt#user-content-geocaches "Geocaches")
 
 **Geonames, search**
+:  [Geosearch](DocSearchGoogle "Geosearch")
+
+**Geosearch, location for coordinates**
 :  [Geosearch](DocSearchGoogle "Geosearch")
 
 **Geosearch, with Google, Geonames, Nomatim**

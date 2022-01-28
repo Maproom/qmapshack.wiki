@@ -1091,6 +1091,10 @@ ___Basic usage___
         1. Elevation data|range of use
         1. Elevation data|from several files
         
+    * [Elevation shading](AdvMapDetails#user-content-elevation-shading)
+        1. Elevation|shading
+        1. Elevation|by color
+        
     * [Map scale type](AdvMapDetails#user-content-map-scale-type)    
     Change scale type
     +Change scale type (logarithmic/square)

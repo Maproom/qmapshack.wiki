@@ -8,6 +8,7 @@
     * [Use of map visibility range](#user-content-use-of-map-visibility-range)
     * [Adjustable elevation properties](#user-content-adjustable-elevation-properties)
     * [Range of use of elevation data](#user-content-range-of-use-of-elevation-data)
+    * [Elevation shading](#user-content-elevation-shading)
     * [Map scale type](#user-content-map-scale-type)
     * [Projection and datum](#user-content-projection-and-datum)
     * [Fullscreen display](#user-content-fullscreen-display)
@@ -79,7 +80,7 @@ A green line segment in the visibility slider now shows the user-defined visibil
 
 To change a visibility range click the button on the side of the range you want to change. The button color changes to green. Select the new zoom level and click again the same button to define a new size of the range.
 
-A visibility range can be removed by clicks on the red buttons on the left and the right side of the slider.
+A visibility range can be removed by clicking on the red buttons on the left and the right side of the slider.
 
 This feature allows you to switch from one map to another one depending on the zoom level. Simply activate the maps to be used and define for the maps consecutive visibility ranges as shown in the following images. 
 
@@ -114,11 +115,12 @@ The following image shows the layout of the various selection possibilities in t
     * Slope selection
     * Slope colors and custom slope settings
     * Elevation limit
+    * Elevation shading (color map by elevation)
 
 _Comments:_
 
-* The opacity slider controls the visibility (opacity) of the hill-shading, slope, and elevation limit layers on a map.
-* The visibility range controls the zoom levels for which is used for hill-shading, slope, and elevation limit layers are displayed.
+* The opacity slider controls the visibility (opacity) of the hill-shading, slope, elevation limit, and elevation shading layers on a map.
+* The visibility range controls the zoom levels for which is used for hill-shading, slope, elevation limit, and elevation shading layers are displayed.
 * The hill-shading slider controls the intensity used for the display of hill-shading.
 * The slope selection allows choosing one of the predefined slope models. In the case of the "__custom__" model,
   the user can define 5 personal slope levels (click on a value and adjust it).
@@ -129,7 +131,7 @@ _Comments:_
 
 A *range of use* of elevation data is the range between some maximum zoom level and some minimum zoom level at which the DEM is used in a QMS map view for creating data objects, for hill-shading, for showing slopes, and for some other purposes.
 
-Elevation data can be considered as some kind of map (an elevation map). That is the reason why elevation range selection is done in the same way as for [visibility range selection][MapRange] of maps. Therefore, handling of the range selection slider is not repeated here.
+Elevation data can be considered as some kind of map (an elevation map). That is the reason why elevation range selection is done in the same way as for [visibility range selection][MapRange] of maps. Therefore, the handling of the range selection slider is not repeated here.
 
 DEM files may consist of data with different precision. Defining (disjoint) use ranges for each DEM file makes it possible to use high precision elevation data when zoomed to a level with high detail of the map and to use less precise elevation data when working with an overview map.
 
@@ -156,6 +158,16 @@ If no ranges are defined, then all features selected in all DEM files are drawn 
 If elevation data is required for a data object, the activated DEM files are searched starting with the top-most one for valid elevation data. Elevation data is taken from the first DEM file that can provide it regardless of the use ranges. As a consequence, activated DEM files should be arranged by the precision of the elevation data with the highest precision on top.
 
 The behavior of the elevation-related data under the mouse cursor (the ones shown in the status line of the QMS GUI) is slightly different. In this case, the use ranges are respected. Elevation and slope at the mouse cursor are taken from the first DEM file with a matching use range containing the elevation for the given position. If there is no matching range, then elevation is not shown in the status bar.
+
+## Elevation shading
+
+This feature can be used to use a color spectrum to show elevation. To do this set values for the lower and the upper limits for the color spectrum. Press the `Legend` button (gray button background if pressed) to show a legend at the top-right edge of the map window. Use the opacity slider for changing the visibility of the background map.
+
+![Elevation shading][EleShading]
+
+The precision of the coloring depends on the precision of the DEM data used. In the following snapshot, a worldwide and therefore less precise data model is used for almost the same area to show the difference.
+
+![Elevation shading - less precise][EleShadingWorld]
 
 ## Map scale type
 
@@ -364,6 +376,9 @@ This synchronization of maps in different map views can be switched on with the 
 [EleRange1]:  images/DocAdv/EleRange1.png  "Elevation data from DEM"
 
 [EleOverlap]: images/DocAdv/EleOverlap.jpg "Overlapping elevation ranges"        
+
+[EleShading]:      images/DocAdv/EleShading.jpg      "Elevation shading"
+[EleShadingWorld]: images/DocAdv/EleShadingWorld.jpg "Elevation shading (world data)"
 
 - - -
 [Prev](AdvProjActions) (General Actions) | [Home](Home) | [Manual](DocMain) | [Index](AxAdvIndex) | [Top](#) | (Tips & tricks for online maps) [Next](DocMapsTipsOnline)

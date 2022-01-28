@@ -104,6 +104,7 @@ _Hillshading_ (1) will overlay the map with a gray shaded relief. You can fine t
 
 ![Alt text](images/DocControlMapDem/maproom10.png)
 
+Compare section [Adjustable elevation properties](AdvMapDetails#user-content-adjustable-elevation-properties) for additional details.
 
 - - -
 [Prev](DocBasicsMapDem) (Maps & DEM) | [Home](Home) | [Manual](DocMain) | [Index](AxAdvIndex) | [Top](#) | (Sources of QMapShack-compatible maps and elevation data) [Next](DocMapDemSources)

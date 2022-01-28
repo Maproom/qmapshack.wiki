@@ -1,6 +1,3 @@
-[Prev](QMTAxMenuStructure) (Main menu overview) | [Home](QMTHome) | [Manual](QMTDocMain) | [Index](QMTAxAdvIndex) | (Index) [Next](QMTAxAdvIndex)
-- - -
-
 # Complete table of contents
 
 ___Do not edit - automatically created from DocMain!___
@@ -61,6 +58,3 @@ ___Do not edit - automatically created from DocMain!___
     * [Q](QMTAxAdvIndex#user-content-q)
     * [R](QMTAxAdvIndex#user-content-r)
     * [S](QMTAxAdvIndex#user-content-s)
-
-- - -
-[Prev](QMTAxMenuStructure) (Main menu overview) | [Home](QMTHome) | [Manual](QMTDocMain) | [Index](QMTAxAdvIndex) | [Top](#) | (Index) [Next](QMTAxAdvIndex)
