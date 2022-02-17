@@ -668,6 +668,9 @@ _The symbol_ " ⊞ " _is used as a separator in the case that several links belo
 **History, of data changes**
 :  [Undo & redo](DocGisItems#user-content-undo--redo "Undo & redo")
 
+**Hotkeys, table of**
+:  [Hotkeys](AxHotkeys "Hotkeys")
+
 
 ## I
 
@@ -708,6 +711,9 @@ _The symbol_ " ⊞ " _is used as a separator in the case that several links belo
 
 ## K
 
+
+**Keys, table of hotkeys**
+:  [Hotkeys](AxHotkeys "Hotkeys")
 
 **Keyword, add to data**
 :  [Tagging data](DocDataSearch#user-content-tagging-data "Tagging data")
@@ -972,6 +978,9 @@ _The symbol_ " ⊞ " _is used as a separator in the case that several links belo
 **Menu, Workspace**
 :  [Working with Projects](DocWorkingWithProjects "Working with Projects")
 
+**Mouse, flip mouse wheel**
+:  [Workspace](DocControlMapDem#user-content-workspace "Workspace")
+
 **MrSID, use for maps**
 :  [ECW, MBTILES and MrSID maps](DocMapsTipsRasterDEM#user-content-ecw-mbtiles-and-mrsid-maps "ECW, MBTILES and MrSID maps")
 
@@ -996,6 +1005,9 @@ _The symbol_ " ⊞ " _is used as a separator in the case that several links belo
 
 ## N
 
+
+**Night/day, switching color scheme of vector maps**
+:  [Workspace](DocControlMapDem#user-content-workspace "Workspace")
 
 **NMEA, QMS restrictions**
 :  [NMEA and other restrictions](DocRealtime#user-content-nmea-and-other-restrictions "NMEA and other restrictions")

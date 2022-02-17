@@ -340,6 +340,9 @@ ___Basic usage___
                     1. Map view|add
                     1. Map view|clone
                     1. Menu|View
+                    1. Night/day|switching color scheme of vector maps
+                    1. Mouse|flip mouse wheel
+                    
 
                 * [Map and DEM](DocControlMapDem#user-content-map-and-dem)
                     1. Map|opacity
@@ -1736,6 +1739,11 @@ ___Quickstart pages:___
 * [Quickstart Spanish](DocQuickStartSpanish) 
   1. Quickstart help|Spanish     
     
+___Appendix:___
+
+* [Hotkeys](AxHotkeys)    
+  1. Hotkeys|table of
+  1. Keys|table of hotkeys
     
 ___No indices maintained in the following sections:___
 
@@ -1757,7 +1765,7 @@ ___No indices maintained in the following sections:___
 
 * [Playground - start your new Wiki page](DocPlayground)
 * [How to piss off open source developers](DocPissOffDevelopers)
-* [Hotkeys](AxHotkeys)
+
 * [Main and context menu overview](AxMenuStructure)
 
 
