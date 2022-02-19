@@ -346,8 +346,8 @@ _The symbol_ " ⊞ " _is used as a separator in the case that several links belo
 **DEM, from GeoTIFF**
 :  [How to use DEM data in GeoTIFF or ESRI Grid ASCII format?](DocFaqDEM#user-content-how-to-use-dem-data-in-geotiff-or-esri-grid-ascii-format "How to use DEM data in GeoTIFF or ESRI Grid ASCII format?")
 
-**DEM, hill shading**
-:  [Adjustable elevation properties](AdvMapDetails#user-content-adjustable-elevation-properties "Adjustable elevation properties") ⊞ [DEM Files](DocControlMapDem#user-content-dem-files "DEM Files")
+**DEM, hillshading**
+:  [Adjustable elevation properties](AdvMapDetails#user-content-adjustable-elevation-properties "Adjustable elevation properties") ⊞ [DEM Files](DocControlMapDem#user-content-dem-files "DEM Files") ⊞ [Hillshading](AdvMapDetails#user-content-hillshading "Hillshading")
 
 **DEM, installation**
 :  [Installing Raster Maps or DEM Data](DocInstallMapDem#user-content-installing-raster-maps-or-dem-data "Installing Raster Maps or DEM Data")
@@ -453,7 +453,7 @@ _The symbol_ " ⊞ " _is used as a separator in the case that several links belo
 :  [Handle invalid elevation data](DocGisItemsTrkElevation#user-content-handle-invalid-elevation-data "Handle invalid elevation data")
 
 **Elevation, limit**
-:  [Adjustable elevation properties](AdvMapDetails#user-content-adjustable-elevation-properties "Adjustable elevation properties")
+:  [Adjustable elevation properties](AdvMapDetails#user-content-adjustable-elevation-properties "Adjustable elevation properties") ⊞ [Elevation limit](AdvMapDetails#user-content-elevation-limit "Elevation limit")
 
 **Elevation, shading**
 :  [Elevation shading](AdvMapDetails#user-content-elevation-shading "Elevation shading")
@@ -656,11 +656,11 @@ _The symbol_ " ⊞ " _is used as a separator in the case that several links belo
 **Help, install and use**
 :  [Installing and using QMS help browser](OfflineDocumentation#user-content-installing-and-using-qms-help-browser "Installing and using QMS help browser")
 
-**Hill shading, DEM**
+**Hillshading, DEM**
 :  [DEM Files](DocControlMapDem#user-content-dem-files "DEM Files")
 
-**Hill shading, visualization**
-:  [Adjustable elevation properties](AdvMapDetails#user-content-adjustable-elevation-properties "Adjustable elevation properties")
+**Hillshading, visualization**
+:  [Adjustable elevation properties](AdvMapDetails#user-content-adjustable-elevation-properties "Adjustable elevation properties") ⊞ [Hillshading](AdvMapDetails#user-content-hillshading "Hillshading")
 
 **History, cut history list**
 :  [Undo & redo](DocGisItems#user-content-undo--redo "Undo & redo")
@@ -1472,6 +1472,12 @@ _The symbol_ " ⊞ " _is used as a separator in the case that several links belo
 
 **Slope, calculate terrain slope**
 :  [Calculate terrain slope](DocGisItemsTrkFilters#user-content-calculate-terrain-slope "Calculate terrain slope")
+
+**Slope, coloring**
+:  [Slope coloring](AdvMapDetails#user-content-slope-coloring "Slope coloring")
+
+**Slope, shading**
+:  [Slope shading](AdvMapDetails#user-content-slope-shading "Slope shading")
 
 **Slope, visualization**
 :  [Adjustable elevation properties](AdvMapDetails#user-content-adjustable-elevation-properties "Adjustable elevation properties")

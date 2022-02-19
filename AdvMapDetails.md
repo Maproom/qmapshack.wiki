@@ -7,8 +7,12 @@
     * [Adjustable map properties](#user-content-adjustable-map-properties)
     * [Use of map visibility range](#user-content-use-of-map-visibility-range)
     * [Adjustable elevation properties](#user-content-adjustable-elevation-properties)
-    * [Range of use of elevation data](#user-content-range-of-use-of-elevation-data)
-    * [Elevation shading](#user-content-elevation-shading)
+        * [Range of use of elevation data](#user-content-range-of-use-of-elevation-data)
+        * [Hillshading](#user-content-hillshading)
+        * [Slope shading](#user-content-slope-shading)
+        * [Slope coloring](#user-content-slope-coloring)
+        * [Elevation limit](#user-content-elevation-limit)
+        * [Elevation shading](#user-content-elevation-shading)
     * [Map scale type](#user-content-map-scale-type)
     * [Projection and datum](#user-content-projection-and-datum)
     * [Fullscreen display](#user-content-fullscreen-display)
@@ -98,44 +102,51 @@ In the following example, 4 different maps of different types with different lev
 
 ## Adjustable elevation properties
 
-After activating elevation data (DEM data), some properties that control the display of this data in a map view
+*(valid starting with pull request [QMS-487], commit 1371478, Fri Feb 18 01:57:31 2022 +0100)*
+
+
+After activating elevation data (DEM data), some properties that control the rendering of this data in a map view
 can be adjusted.
 
-The following image shows the layout of the various selection possibilities in the DEM window:
+The following image shows the layout of the various selection and rendering possibilities in the DEM window for an activated DEM data set:
 
 ![DEM properties selection](images/DocAdv/DemProperties.jpg "Elevation data properties selection")
 
 *List of properties (from top to bottom):*
 
-* Filter to find your DEM data set in the list of loaded DEM data sets (type the name of the DEM data into the edit field)
-* Name of DEM data. A small triangle in front of the name indicates that the DEM data is active, i.e. used by QMS. Clicking the triangle opens the adjustable properties for this DEM data:
-    * Opacity
-    * Visibility range (range of data use)
-    * Hill-shading intensity
-    * Slope selection
-    * Slope colors and custom slope settings
-    * Elevation limit
-    * Elevation shading (color map by elevation)
+* Filter field to find your DEM data set in the list of loaded DEM data sets (type the name of the DEM data into the edit field)
+* Name of DEM data set. A small triangle in front of the name indicates that the DEM data is active, i.e. used by QMS. Clicking the triangle opens the adjustable properties for this DEM data set:
+    * Opacity of all DEM data related map overlays
+    * [Visibility range][visrange] (zoom range where DEM data is used)
+    * [Hillshading][glossary] with intensity slider
+    * [Slope shading][glossary] (grayscale shading) with intensity slider
+    * [Slope coloring][glossary]
+    * Ranges used for slope coloring with predefined and custom slope settings
+    * [Elevation limit][elelimit]
+    * [Elevation shading][glossary] (show elevation by color)
+    * Minimum and maximum elevation used for elevation shading
 
 _Comments:_
 
-* The opacity slider controls the visibility (opacity) of the hill-shading, slope, elevation limit, and elevation shading layers on a map.
-* The visibility range controls the zoom levels for which is used for hill-shading, slope, elevation limit, and elevation shading layers are displayed.
-* The hill-shading slider controls the intensity used for the display of hill-shading.
+* The opacity slider controls the visibility (opacity) of the hillshading, slope, elevation limit, and elevation shading layers on a map.
+* The visibility range controls the zoom levels for which hillshading, slope, elevation limit, and elevation shading layers are displayed.
+* The hillshading slider controls the intensity used for the display of hillshading.
 * The slope selection allows choosing one of the predefined slope models. In the case of the "__custom__" model,
   the user can define 5 personal slope levels (click on a value and adjust it).
 * If the elevation limit property is selected, then an extra magenta-colored layer is drawn on the map showing areas above the given limit. This is of special interest when planning aviation routes.
+* Tooltips are available for the slider and the label fields.
+* All elevation-related properties work best if high-precision DEM data sets are used. 
+* DEM data sets consist of single tiles. From time to time these tiles don't fit together smoothly. One reason for this can be a necessary preliminary format and coordinate system transformation step to make the data accessible for QMS. This explains the small strips in the following images.
 
+### Range of use of elevation data
 
-## Range of use of elevation data
-
-A *range of use* of elevation data is the range between some maximum zoom level and some minimum zoom level at which the DEM is used in a QMS map view for creating data objects, for hill-shading, for showing slopes, and for some other purposes.
+A *range of use* of elevation data is the range between some maximum zoom level and some minimum zoom level at which the DEM data is used in a QMS map view for creating data objects, for hillshading, for showing slopes, and for some other purposes.
 
 Elevation data can be considered as some kind of map (an elevation map). That is the reason why elevation range selection is done in the same way as for [visibility range selection][MapRange] of maps. Therefore, the handling of the range selection slider is not repeated here.
 
 DEM files may consist of data with different precision. Defining (disjoint) use ranges for each DEM file makes it possible to use high precision elevation data when zoomed to a level with high detail of the map and to use less precise elevation data when working with an overview map.
 
-The red overlay in the next image shows the area where elevation data of the used DEM file `N51E010` is available. Here, a use range is not selected (both slider buttons are green). The QMS status line displays the elevation at the mouse pointer if it is inside the data range of this DEM file. Elevation data from this DEM file is not available for locations outside the red area.
+The magenta overlay in the next image shows the area where elevation data of the used DEM file `N51E010` is available. Here, a use range is not selected (both slider buttons are green). The QMS status line displays the elevation at the mouse pointer if it is inside the data range of this DEM file. Elevation data from this DEM file is not available for locations outside the magenta area.
 
 ![Extend of elevation tile][EleTile]
 
@@ -143,13 +154,13 @@ Now, let's activate a second DEM file, and let's define a use range for each of 
 
 ![Elevation data from DEM][EleRange1]
 
-The zoom in the left image is in the use range of the first DEM file (check the position of the slider handle!) but not in the use range of the second DEM file. In this situation, the slope is activated and shown because elevation data is available at this zoom level from the first DEM file. A red elevation limit overlay is not displayed. It is only active for the second DEM file. Elevation data for this DEM file is not available at the given zoom level.
+The zoom in the left image is in the use range of the first DEM file (check the position of the slider handle!) but not in the use range of the second DEM file. In this situation, the slope is activated and shown because elevation data is available at this zoom level from the first DEM file. A magenta elevation limit overlay is not displayed. It is only active for the second DEM file. Elevation data for this DEM file is not available at the given zoom level.
 
-The zoom level in the right image is in the use range of the second DEM file but not in the use range of the first DEM file. Here, the red elevation limit is active and shown. Slopes are not shown. They are not active for the second DEM file. Elevation data is not available at this zoom level for the first DEM file.
+The zoom level in the right image is in the use range of the second DEM file but not in the use range of the first DEM file. Here, the magenta elevation limit is active and shown. Slopes are not shown. They are not active for the second DEM file. Elevation data is not available at this zoom level for the first DEM file.
 
-This example demonstrates how slope, hill-shading, and other elevation features can be made dependent on the zoom level.
+This example demonstrates how slope, hillshading, and other elevation features can be made dependent on the zoom level.
 
-If use ranges of activated DEM files overlap, then all elevation-dependent features of all DEM files in the intersection of the use ranges are displayed as shown in the next image. Here, the slope is derived from the first DEM file and the elevation limit (the reddish-colored part around the waypoint at the summit) from the second one. The reddish area is opaque due to the opacity setting for the second DEM file. Thus, in this area, the slope below the red area is visible, too. 
+If use ranges of activated DEM files overlap, then all elevation-dependent features of all DEM files in the intersection of the use ranges are displayed as shown in the next image. Here, the slope is derived from the first DEM file and the elevation limit (the magenta-colored part around the waypoint at the summit) from the second one. The magenta area is opaque due to the opacity setting for the second DEM file. Thus, in this area, the slope below the magenta area is visible, too. 
 
 If no ranges are defined, then all features selected in all DEM files are drawn as well.
 
@@ -159,17 +170,80 @@ If elevation data is required for a data object, the activated DEM files are sea
 
 The behavior of the elevation-related data under the mouse cursor (the ones shown in the status line of the QMS GUI) is slightly different. In this case, the use ranges are respected. Elevation and slope at the mouse cursor are taken from the first DEM file with a matching use range containing the elevation for the given position. If there is no matching range, then elevation is not shown in the status bar.
 
-## Elevation shading
+### Hillshading
+
+Hillshading simulates a 3-dimensional terrain view based on DEM data by shading light from the northwest on the terrain. Hillshading is activated with a click on the hillshading checkbox. The hillshading slider controls the intensity of hillshading (moving the slider to the right decreases the intensity):
+
+![][hillshadinghigh]
+
+The gray area in the lower right part of the previous image is a result of missing DEM data in this area.
+
+The next image demonstrates the importance of the quality of DEM data for hillshading. The previous image belongs to DEM data with a 1 m grid while the following image belongs to DEM data with a much coarser grid. The result is a more or less washed-out image.
+
+![][hillshadinglow]
+
+Several DEM data sets can be used at the same time as shown in the next image. Here, low-quality DEM data is used in the lower right part of the image and high-quality data in the rest of the image. The opacity of the high precision layer ("lsn" data set) was reduced (check opacity slider position!) so that the lower quality layer can be seen, too.
+
+![][hillshadingmixed]
+
+Using the opacity slider the hillshading layer can be combined with the underlying map layer as can be seen in the next image.
+
+![][hillshadingmap]
+
+
+### Slope shading
+
+Slope shading shows the steepness of a terrain. Slope shading is activated with a click on the slope shading checkbox. The slope shading slider controls the intensity of slope shading (moving the slider to the right increases the intensity). The next image shows how slope shading works in combination with an underlying map:
+
+![][slopeshading]
+
+Slope and hillshading can be combined (in the next image the underlying map is not shown):
+
+![][hillslopeshading]
+
+Using the opacity slider the underlying map can be revealed, too:
+
+![][hillslopeshadingmap]
+
+
+Zooming-in gives a good 3-dimensional impression of the terrain together with the map:
+
+![][hillshadingzoomed]
+
+### Slope coloring
+
+Clicking the slope checkbox predefined or user-defined (custom) slope ranges are mapped to different colors. The colors are then shown as an overlay on the base map.
+The combobox can be used to select between several predefined or customized settings. In the case of custom settings, click a setting and change its value.
+
+![][slopecolor]
+
+### Elevation limit
+
+Clicking the elevation limit checkbox and setting an elevation limit in the spinbox creates a magenta layer showing all parts of the terrain with an elevation above the selected limit:
+
+
+![][elevationlimit]
+
+
+### Elevation shading
 
 *(implemented with [pull request QM-476](https://github.com/Maproom/qmapshack/pull/477), 2022-01-24 13:57 MEZ)* 
 
-This feature can be used to use a color spectrum to show elevation. To do this set values for the lower and the upper limits for the color spectrum. Press the `Legend` button (gray button background if pressed) to show a legend at the top-right edge of the map window. Use the opacity slider for changing the visibility of the background map.
+This feature is using a color spectrum to show elevation. To do this click the elevation shading checkbox and set values for the lower and the upper limits for the color spectrum. Press the `Legend` button (gray button background if pressed) to show a legend at the top-right edge of the map window. Use the opacity slider for changing the visibility of the background map.
 
 ![Elevation shading][EleShading]
 
-The precision of the coloring depends on the precision of the DEM data used. In the following snapshot, a worldwide and therefore less precise data model is used for almost the same area to show the difference.
+The precision of the coloring depends on the precision of the DEM data used. In the following snapshot, a worldwide and therefore less precise data model is used for almost the same area as above to show the difference.
 
 ![Elevation shading - less precise][EleShadingWorld]
+
+The next snapshot was created with the help of a DEM data set with a 1 m grid size. Gray areas either don't have elevation data (dark gray) or elevation data not in the selected elevation intervall (light gray).
+
+![][elevationshading]
+
+Combing elevation, slope, hillshading, and a map results in the following realistic image of the terrain:
+
+![][elevationcombined]
 
 ## Map scale type
 
@@ -208,11 +282,11 @@ _Remark:_ For map rendering projections using lat/lon coordinates are not suppor
 The status line at the bottom of the QMS window shows always the geographical coordinates of the mouse location on the
 map. The map is rendered so that the edges of the map view have constant first resp. second coordinate as defined with the coordinate system for the map. 
 
-If the grid display is switched on (use menu entry `View - Show grid`), then grid lines are drawn on the map. In general, grid lines are curves 
+If the grid display is switched on (use menu entry `View - Show grid`), then gridlines are drawn on the map. In general, gridlines are curves 
 connecting points on the map with equal first resp. second coordinate (in the default case: latitude resp. longitude). 
 Grid coordinates are shown in the status line within square brackets after the geographical coordinates.
 
-If the map coordinate system and the grid coordinate system are equal, then the grid lines are straight lines parallel to the edges of the
+If the map coordinate system and the grid coordinate system are equal, then the gridlines are straight lines parallel to the edges of the
 map view.
 
 Some properties of coordinate systems are illustrated in the following images using a map for the whole of Germany:
@@ -221,8 +295,8 @@ Some properties of coordinate systems are illustrated in the following images us
     * default WGS84 display of map and grid
     * coordinates are longitude and latitude
     * map and grid coordinates are equal
-    * straight grid line
-    * grid lines parallel to the edges of the map view
+    * straight gridline
+    * gridlines parallel to the edges of the map view
     * coordinates and grid coordinates in the status line are equal
     * grid coordinates displayed at the edges of the map view show longitude and latitude
 
@@ -235,7 +309,7 @@ Some properties of coordinate systems are illustrated in the following images us
             
     * grid coordinates are still longitude and latitude
     * map coordinates are UTM (northing/easting)
-    * as a consequence of UTM coordinates in the map and lon/lat coordinates in the grid: grid lines are curved
+    * as a consequence of UTM coordinates in the map and lon/lat coordinates in the grid: gridlines are curved
     * edges of the map view have constant northing resp. easting values
     * map is distorted compared with the previous image due to the use of different coordinate systems
     * coordinates and grid coordinates in the status line are equal (even if the coordinates used for map rendering
@@ -254,8 +328,8 @@ Some properties of coordinate systems are illustrated in the following images us
     * edges of the map view have constant northing resp. easting (latitude resp. longitude vary along these edges!)
     * carefully comparing the next image with the first one in this section shows that there is again a distortion due to the use of 
       different coordinate systems in the 2 images.
-    * straight grid lines
-    * grid lines parallel to the edges of the map view
+    * straight gridlines
+    * gridlines parallel to the edges of the map view
     * grid coordinates at the edges of the map window show northing resp. easting
     * coordinates in the status line are different: lon/lat followed by UTM for grid
  
@@ -263,7 +337,7 @@ Some properties of coordinate systems are illustrated in the following images us
     
 _Remarks:_  
 
-* Curved grid lines and map distortion are clearer visible if the map is displayed at a large scale. The smaller the 
+* Curved gridlines and map distortion are clearly visible if the map is displayed at a large scale. The smaller the 
   map area displayed in the map view the less obvious are these distortions.
 * A side effect of using coordinate systems with different features is the change of the map scale when 
   moving the map over long distances to the north or south (not zooming the map).
@@ -356,31 +430,50 @@ When moving or zooming the map in one view it can be desirable that the maps in 
 
 This synchronization of maps in different map views can be switched on with the menu entry `View - Link map views`. Selecting this menu entry again switches off the synchronization.
 
-**Remark:** Maps in different map views may use different [projection and datum][AdvMapDetails] and [scales][AdvMapScales]. As a result of this, a rectangular map area in one view may fail to be a rectangular area in the other view. Synchronization is not possible in such a case. Thus, before using map synchronization the user has to ensure equal map projections, datums,and scales in the map views. Otherwise, the following error message is shown and synchronization is switched off:
+**Remark:** Maps in different map views may use different [projection and datum][AdvMapDetails] and [scales][AdvMapScales]. As a result of this, a rectangular map area in one view may fail to be a rectangular area in the other view. Synchronization is not possible in such a case. Thus, before using map synchronization the user has to ensure equal map projections, datums, and scales in the map views. Otherwise, the following error message is shown and synchronization is switched off:
 
 ![Error in map synchronization][MapSyncErr]
 
 
-[MapSyncErr]:     images/DocAdv/MapSyncError.png      "Error in map synchronization"
 
 [DocContrMapDEM]: DocControlMapDem#user-content-workspace          "Map properties"
 [AdvMapDetails]:  AdvMapDetails#user-content-projection-and-datum  "Map projection and datum"
 [AdvMapScales]:   AdvMapDetails#user-content-map-scale-type        "Map scale type"
 
-[MapRange]: #user-content-use-of-map-visibility-range "Use of map visibility range"
+[MapRange]:       #user-content-use-of-map-visibility-range        "Use of map visibility range"
+[visrange]:       #user-content-range-of-use-of-elevation-data
+[elelimit]:       #user-content-elevation-limit
+
+[glossary]:       AxGlossary    
     
-[MapScale1]:  images/DocAdv/MapScale1.png  "Map visibility ranges"
-[MapScale2]:  images/DocAdv/MapScale2.png  "Map visibility ranges"
-[MapScale3]:  images/DocAdv/MapScale3.png  "Map visibility ranges"
-[MapScale4]:  images/DocAdv/MapScale4.png  "Map visibility ranges"
+[MapSyncErr]:          images/DocAdv/MapSyncError.png      "Error in map synchronization"
+    
+[MapScale1]:           images/DocAdv/MapScale1.png  "Map visibility ranges"
+[MapScale2]:           images/DocAdv/MapScale2.png  "Map visibility ranges"
+[MapScale3]:           images/DocAdv/MapScale3.png  "Map visibility ranges"
+[MapScale4]:           images/DocAdv/MapScale4.png  "Map visibility ranges"
 
-[EleTile]:    images/DocAdv/EleTile.jpg    "Extend of elevation tile"
-[EleRange1]:  images/DocAdv/EleRange1.png  "Elevation data from DEM"
+[EleTile]:             images/DocAdv/EleTile.jpg    "Extend of elevation tile"
+[EleRange1]:           images/DocAdv/EleRange1.png  "Elevation data from DEM"
+[EleOverlap]:          images/DocAdv/EleOverlap.jpg "Overlapping elevation ranges"        
+[EleShading]:          images/DocAdv/EleShading.jpg      "Elevation shading"
+[EleShadingWorld]:     images/DocAdv/EleShadingWorld.jpg "Elevation shading (world data)"
 
-[EleOverlap]: images/DocAdv/EleOverlap.jpg "Overlapping elevation ranges"        
+[hillshadingzoomed]:   images/DocAdv/HillshadingZoomed.jpg
+[hillshadinglow]:      images/DocAdv/Hillshading_Low.jpg
+[hillshadinghigh]:     images/DocAdv/Hillshading_High.jpg
+[hillshadingmixed]:    images/DocAdv/Hillshading_Mixed.jpg
+[hillshadingmap]:      images/DocAdv/Hillshading_WithMap.jpg
+[hillshadingreduced]:  images/DocAdv/Hillshading_reduced.jpg
+[slopeshading]:        images/DocAdv/Slopeshading.jpg
+[elevationlimit]:      images/DocAdv/ElevationLimit.jpg
+[hillslopeshading]:    images/DocAdv/HillSlopeShading.jpg
+[hillslopeshadingmap]: images/DocAdv/HillSlopeshadingMap.jpg
+[elevationshading]:    images/DocAdv/Elevationshading.jpg
+[elevationcombined]:   images/DocAdv/ElevationCombined.jpg
+[slopecolor]:          images/DocAdv/SlopeCustom.jpg
 
-[EleShading]:      images/DocAdv/EleShading.jpg      "Elevation shading"
-[EleShadingWorld]: images/DocAdv/EleShadingWorld.jpg "Elevation shading (world data)"
+
 
 - - -
 [Prev](AdvProjActions) (General Actions) | [Home](Home) | [Manual](DocMain) | [Index](AxAdvIndex) | [Top](#) | (Tips & tricks for online maps) [Next](DocMapsTipsOnline)

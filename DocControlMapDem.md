@@ -32,7 +32,7 @@ the item at the bottom of the list will overlay all other items
 
 * DEM files are handled by the topmost item fist, down to the bottom item last. Doing
 an elevation data query the first match will stop the query. Thus the topmost item wins.
-Doing hill shading or similar the item at the bottom will overlay all other items.
+Doing hillshading or similar the item at the bottom will overlay all other items.
 
 * The draw order can be changed by moving the item in the list via drag-n-drop.
 

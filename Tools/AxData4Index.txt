@@ -357,8 +357,8 @@ ___Basic usage___
                     
                 * [DEM Files](DocControlMapDem#user-content-dem-files)
                     1. DEM|properties of DEM
-                    1. DEM|hill shading
-                    1. Hill shading|DEM
+                    1. DEM|hillshading
+                    1. Hillshading|DEM
                     
         * [Sources of QMapShack-compatible maps and elevation data](DocMapDemSources)
             1. DEM|sources
@@ -1082,10 +1082,10 @@ ___Basic usage___
         
     * [Adjustable elevation properties](AdvMapDetails#user-content-adjustable-elevation-properties)
     Adjust elevation properties 
-        1. DEM|hill shading
+        1. DEM|hillshading
         1. DEM|slope
         1. Slope|visualization
-        1. Hill shading|visualization
+        1. Hillshading|visualization
         1. DEM|display properties
         1. Elevation|limit
     
@@ -1093,6 +1093,19 @@ ___Basic usage___
         1. DEM file|range of use
         1. Elevation data|range of use
         1. Elevation data|from several files
+        
+    * [Hillshading](AdvMapDetails#user-content-hillshading)
+        1. DEM|hillshading
+        1. Hillshading|visualization
+        
+    * [Slope shading](AdvMapDetails#user-content-slope-shading)
+        1. Slope|shading
+    
+    * [Slope coloring](AdvMapDetails#user-content-slope-coloring)
+        1. Slope|coloring
+    
+    * [Elevation limit](AdvMapDetails#user-content-elevation-limit)   
+        1. Elevation|limit    
         
     * [Elevation shading](AdvMapDetails#user-content-elevation-shading)
         1. Elevation|shading

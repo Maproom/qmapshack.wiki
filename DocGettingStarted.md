@@ -53,7 +53,7 @@ To read more about maps see [_Basics about maps and DEM files_](DocBasicsMapDem)
 
 ## Add digital elevation model
 
-If you want to know the elevation at the mouse cursor's position or you want to overlay some hill shading you need Digital Elevation Model (DEM) data.
+If you want to know the elevation at the mouse cursor's position or you want to overlay some hillshading you need Digital Elevation Model (DEM) data.
 
 Adding files for the Digital Elevation Model (DEM) is very similar to adding maps. This time
 you have to select  _File->Setup DEM Paths_. As with the maps, you have to activate a DEM file before it is used by QMapShack. You do this by a right-click on the DEM file entry in the list and selecting _Activate_. 

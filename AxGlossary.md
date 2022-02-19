@@ -29,8 +29,11 @@
 **Douglas-Peuker filter**
 : A track filter for smoothing recorded tracks and for removing superfluous trackpoints from a track.
 
+**Elevation shading**
+: Elevation shading assigns a color to a pixel-based on the elevation of that pixel (compare topo maps). 
+
 **EPSG code**
-: A 4- or 5-digits code which identifies a geodetic coordinate system or its components (projection, datum). 
+: A 4- or 5-digits code that identifies a geodetic coordinate system or its components (projection, datum). 
 
 **Filter**
 : See __Track filter__.
@@ -39,11 +42,14 @@
 : Abbreviation for **G**eospatial **D**ata **A**bstraction **L**ibrary. Library for handling raster and vector geospatial data formats.
 
 **GIS data**
-: Abbreviation for **G**eographic **I**nformation **S**ystems data.  This data includes all tracks, routes and
+: Abbreviation for **G**eographic **I**nformation **S**ystems data.  This data includes all tracks, routes, and
   waypoints used in QMapShack.
 
 **gmapsupp.img**
 : Typical file name and at the same time term for describing widely used container format for Garmin-style vector maps.
+
+**Hillshading**
+: Hillshading is a technique used to visualize terrain as shaded relief, illuminating it with a hypothetical light source. The illumination value for each location is determined by its orientation to the light source, which is based on slope and orientation of slope. Hillshading simulates a 3-dimensional terrain. In QMS the light source is located in the northwest direction.
 
 **Line**
 : See __Polyline__.
@@ -54,10 +60,10 @@ advantages of the map cache is that cached online map tiles can be displayed imm
 map server.
 
 **Map view**
-: A window where different types of maps and where tracks, routes and waypoints are displayed and handled.
+: A window where different types of maps and where tracks, routes, and waypoints are displayed and handled.
 
 **Maps window/tab**
-: Window/tab in QMapShack where the user can define and activate the vector, raster or online maps for a map view.
+: Window/tab in QMapShack where the user can define and activate the vector, raster, or online maps for a map view.
 
 **No-go area**
 : An area that can't be crossed by a route or a track. In QMS no-go areas can be created from normal areas. The BRouter routing engine can process no-go areas.
@@ -90,19 +96,22 @@ given points. Tracks, routes, and area boundaries are polylines.
 [OpenStreetMap](https://www.OpenStreetMap.org/). To optimize the routing a custom database format is used.
 
 **Slope at geographical location**
-: Value of the steepest ascent or descent at a given geographical location calculated from DEM data. It informs about the steepest ascent resp. descent in the terrain
+: Value of the steepest ascent or descent at a given geographical location (maximum rate of change of elevation between that location and its surroundings) calculated from DEM data. It informs about the steepest ascent resp. descent in the terrain
 around a given location.
-Measured in degrees. Always nonnegative values. Displayed in the QMS status line
-or as adjustable elevation property in a map.
+In QMS measured in degrees. Always nonnegative values. Displayed in the QMS status line
+or as adjustable elevation property in a map as soon as DEM data for the given location are activated.
 
 **Slope of terrain (terrain slope)**
-: Slope at geographical location of a trackpoint. Can be attached with the help of the `Calculate terrain slope` track filter to trackpoints. 
-Can be displayed in a graph in the track edit window. Terrain slope and track slope are to different features of a trackpoint!
+: Slope at the geographical location of a trackpoint. Can be attached with the help of the `Calculate terrain slope` track filter to trackpoints. 
+Can be displayed in a graph in the track edit window. Terrain slope and track slope are two different features of a trackpoint!
 
 **Slope of track**
 : Calculated from the elevation difference and the distance between 2 successive waypoints. It informs about the ascent or descent along the track.
 It can have positive values (for ascent) and negative values (for descent).
 Measured in degrees. Can be displayed in a graph in the track edit window.
+
+**Slope shading**
+: A visualization technique for slopes at geographical locations on maps. Slope values from the lowest to the highest are mapped to different levels of gray (white: lowest slope, black: highest slope). These gray values are shown as an overlay on the base map. QMS offers a second slope shading (coloring) method where (user-defined) slope ranges are mapped to different colors and the colors are shown as an overlay on the base map.
 
 **Terrain slope**
 : See __Slope of terrain__.
@@ -124,11 +133,11 @@ of some track data.
 : See __Track details dialog__.
 
 **Track filter**
-: Tool to manipulate a track in a predefined way. QMS supports track filters for elevation, timestamps, splitting tracks and
+: Tool to manipulate a track in a predefined way. QMS supports track filters for elevation, timestamps, splitting tracks, and
   others.
 
 **Track range**
-: A sequence of trackpoints of a track which can be handled separately (copy, assign activity, hide,
+: A sequence of trackpoints of a track that can be handled separately (copy, assign activity, hide,
   delete, recalculate,...).
 
 **Track segment**
@@ -143,7 +152,7 @@ of some track data.
   called _subpoints_.
 
 **Trackpoint, hidden**
-: Trackpoints in a track which are not displayed in a map view and not used in the calculation of global track data
+: Trackpoints in a track that are not displayed in a map view and not used in the calculation of global track data
   (length, ascent, ...).
 
 **VRT Builder**
@@ -159,7 +168,7 @@ of some track data.
 : A waypoint is a data object defined by a single geographical position/location. It belongs to a workspace project and can be edited and saved. In QMS waypoints and POIs are different objects.
 
 **Waypoint, attached to track**
-: A waypoint that is at the same time a trackpoint of a track. With the help of waypoints attached to a track the user
+: A waypoint that is at the same time a trackpoint of a track. With the help of waypoints attached to a track, the user
   can define track legs for which the roadbook of the track gives additional information.
 
 **WMTS**

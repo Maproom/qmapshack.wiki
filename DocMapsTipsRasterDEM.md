@@ -177,7 +177,7 @@ Place the `.WCS` file in the QMS DEM path and activate it. WCS files are shown a
 
 The first time you load the new online elevation data it will take a while to load the data. The status line remains quiet, be patient! Once the WCS is connected the QMS status line will show the elevation and slope data on the fly, and if you don't ask to hill-shade or colorize large areas, it will run smoothly.
 
-The use of online elevation data is complementary to the use of local DEM files. If you are using intensively hill-shading or coloring slopes, you would like to have local DEMs.
+The use of online elevation data is complementary to the use of local DEM files. If you are using intensively hillshading or coloring slopes, you would like to have local DEMs.
 
 Online elevation data is useful when:
 
