@@ -1,4 +1,4 @@
-[Prev](ReportBugs) (Reporting a bug) | [Home](Home) | [Manual](DocMain) | [Index](AxAdvIndex) | (Coding Guideline) [Next](DeveloperCodingGuideline)
+[Prev](ReportBugs) (Reporting a bug) | [Home](Home) | [Manual](DocMain) | [Index](AxAdvIndex) | (Making a donation) [Next](Donations)
 - - -
 
 ***Table of contents***
@@ -38,4 +38,4 @@ The request should be **self-contained**, avoid untraceable references (such as 
 Your **best chance** to get a new feature is to **implement it on your own** (see section [Developing QMapShack](DeveloperCodingGuideline)).
 
 - - -
-[Prev](ReportBugs) (Reporting a bug) | [Home](Home) | [Manual](DocMain) | [Index](AxAdvIndex) | [Top](#) | (Coding Guideline) [Next](DeveloperCodingGuideline)
+[Prev](ReportBugs) (Reporting a bug) | [Home](Home) | [Manual](DocMain) | [Index](AxAdvIndex) | [Top](#) | (Making a donation) [Next](Donations)

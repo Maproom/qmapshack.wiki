@@ -215,6 +215,11 @@ ___Do not edit - automatically created from DocMain!___
     * [Preface](RequestFeatures#user-content-preface)
     * [Things to include in your request](RequestFeatures#user-content-things-to-include-in-your-request)
         * [Implement it yourself](RequestFeatures#user-content-implement-it-yourself)
+* [Making a donation](Donations)
+    * [Code](Donations#user-content-code)
+    * [Translations](Donations#user-content-translations)
+    * [Documentation](Donations#user-content-documentation)
+    * [Eye Candy](Donations#user-content-eye-candy)
 
 
 ## Developing QMapShack

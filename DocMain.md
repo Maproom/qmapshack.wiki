@@ -99,6 +99,7 @@ Users can find short quickstart help here:
 * [Troubleshooting QMapShack](TroubleShooting)
 * [Reporting a bug](ReportBugs)
 * [Requesting a feature](RequestFeatures)
+* [Making a donation](Donations)
 
 ## Developing QMapShack
 

@@ -382,6 +382,9 @@ _The symbol_ " ⊞ " _is used as a separator in the case that several links belo
 **Documentation, use offline version**
 :  [Create Offline Documentation](OfflineDocumentation "Create Offline Documentation")
 
+**Donations, how to make**
+:  [Making a donation](Donations "Making a donation")
+
 **Douglas-Peuker, filter**
 :  [Douglas-Peuker filter](DocGisItemsTrkFilters#user-content-douglas-peuker-filter "Douglas-Peuker filter")
 

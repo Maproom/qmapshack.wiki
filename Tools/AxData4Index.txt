@@ -1653,6 +1653,13 @@ Toolbar
     * [Things to include in your request](RequestFeatures#user-content-things-to-include-in-your-request)
         * [Implement it yourself](RequestFeatures#user-content-implement-it-yourself)
 
+* [Making a donation](Donations)
+    1. Donations|how to make
+    
+    * [Code](Donations#user-content-code)
+    * [Translations](Donations#user-content-translations)
+    * [Documentation](Donations#user-content-documentation)
+    * [Eye Candy](Donations#user-content-eye-candy)
 
 ___Developing QMapShack___
 
@@ -1787,6 +1794,7 @@ ___No indices maintained in the following sections:___
 * [Basic usage](AxAdvToc#user-content-basic-usage)
 * [Advanced usage](AxAdvToc#user-content-advanced-usage)
 * [Getting Help](AxAdvToc#user-content-getting-help)
+
 * [Developing QMapShack](AxAdvToc#user-content-developing-qmapshack)
 * [Appendix](AxAdvToc#user-content-appendix)
 * [Glossary](AxGlossary)

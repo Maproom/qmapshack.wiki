@@ -1,3 +1,6 @@
+[Prev](RequestFeatures) (Requesting a feature) | [Home](Home) | [Manual](DocMain) | [Index](AxAdvIndex) | (Coding Guideline) [Next](DeveloperCodingGuideline)
+- - -
+
 # How can I make donations to the project
 
 You can donate to the project by providing code, translation, documentation, eye candy:
@@ -33,3 +36,6 @@ crowd of persons. Therefore if you can do better go for it! Icons need to be
 in SVG format. Usually they are scaled to 16x16, 32x32 and 48x48 pixels. 
 You can provide them via pull request. Or ask a developer to help via a ticket
 (feature template) 
+
+- - -
+[Prev](RequestFeatures) (Requesting a feature) | [Home](Home) | [Manual](DocMain) | [Index](AxAdvIndex) | [Top](#) | (Coding Guideline) [Next](DeveloperCodingGuideline)
