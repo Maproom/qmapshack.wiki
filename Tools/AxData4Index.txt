@@ -1742,6 +1742,9 @@ ___Developing QMapShack___
         * [Used anchor building (slugify) method](AxMaintainPageTOC#user-content-used-anchor-building-slugify-method)
         * [Differences in rendering TOCs](AxMaintainPageTOC#user-content-differences-in-rendering-tocs)
 
+___Appendix:___
+
+
 ___Quickstart pages:___
 
 * [Quickstart English](DocQuickStartEnglish) 
@@ -1759,12 +1762,7 @@ ___Quickstart pages:___
 * [Quickstart Spanish](DocQuickStartSpanish) 
   1. Quickstart help|Spanish     
     
-___Appendix:___
 
-* [Hotkeys](AxHotkeys)    
-  1. Hotkeys|table of
-  1. Keys|table of hotkeys
-    
 ___No indices maintained in the following sections:___
 
 
@@ -1786,9 +1784,13 @@ ___No indices maintained in the following sections:___
 * [Playground - start your new Wiki page](DocPlayground)
 * [How to piss off open source developers](DocPissOffDevelopers)
 
+
+* [Hotkeys](AxHotkeys)    
+  1. Hotkeys|table of
+  1. Keys|table of hotkeys
+
+
 * [Main and context menu overview](AxMenuStructure)
-
-
 
 * [Complete table of contents](AxAdvToc)
 * [Basic usage](AxAdvToc#user-content-basic-usage)
@@ -1797,6 +1799,7 @@ ___No indices maintained in the following sections:___
 
 * [Developing QMapShack](AxAdvToc#user-content-developing-qmapshack)
 * [Appendix](AxAdvToc#user-content-appendix)
+
 * [Glossary](AxGlossary)
 * [Index](AxAdvIndex)
 
