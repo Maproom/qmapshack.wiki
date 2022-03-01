@@ -81,7 +81,7 @@ Take the recording of a mountain trip, for example. On certain sections the sign
 
 Anyway QMapShack is following a certain policy on that topic: 
 
-* If data is not created within QMapShack, it is locked. The user can unlock the data, but the data is marked as tainted. If data is tainted it will loose significant information. A track, for example, will loose it's timestamps, as timestamps don't make any sense if you have moved trackpoints. 
+* If data is not created within QMapShack, it is locked. The user can unlock the data, but the data is marked as tainted. 
 
 * Data created within QMapShack can be changed without tainting the element. 
 
@@ -96,7 +96,7 @@ other data such as
 * heart rate
 * temperature
 
-depend on the used device. There can be even a dependence between different data fields. Thus, speed can
+depend on the used device. There can be even a dependency between different data fields. Thus, speed can
 be calculated from locations and timestamps and can be recorded directly.
 
 Timestamps and elevation data can be attached to tracks created in QMS.
