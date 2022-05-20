@@ -29,14 +29,15 @@ Users can find short quickstart help here:
             * [Windows with VisualStudio 2017](BuildWindowsVisualStudio)
             * [Windows with VisualStudio 2017 & PROJ version 8](BuildWindowsVisualStudio_QMSv116) 
             * [GDAL support for additional map formats](BuildWindowsGdalWithAdditionalFormats)
-        * Linux    
+        * Linux with QMapShack versions < 1.16.0
             * [Ubuntu-14.04](Ubuntu-14.04-HowTo)
             * [Ubuntu-18, Ubuntu-20](Ubuntu-HowTo)
             * [Linux Mint 19.x](BuildLinuxMint19)
-            * Linux with PROJ version 8
-                * [Ubuntu](BuildUbuntuPROJ8)
-                * [Linux Mint 20.1](BuildLinuxMintPROJ8)
-                * [Fedora 33](BuildFedoraPROJ8)
+        * Linux with QMapShack versions >= 1.16.0
+            * [Ubuntu version < 22.04](BuildUbuntuPROJ8)
+            * [Ubuntu version 22.04](BuildUbuntu22-04)
+            * [Linux Mint 20.1](BuildLinuxMintPROJ8)
+            * [Fedora 33](BuildFedoraPROJ8)
         * [OSX](BuildOSX)
     * [Create Offline Documentation](OfflineDocumentation)
 

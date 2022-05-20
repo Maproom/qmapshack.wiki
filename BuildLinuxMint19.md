@@ -1,4 +1,4 @@
-[Prev](Ubuntu-HowTo) (Ubuntu-18, Ubuntu-20) | [Home](Home) | [Manual](DocMain) | [Index](AxAdvIndex) | (Ubuntu) [Next](BuildUbuntuPROJ8)
+[Prev](Ubuntu-HowTo) (Ubuntu-18, Ubuntu-20) | [Home](Home) | [Manual](DocMain) | [Index](AxAdvIndex) | (Ubuntu version < 22.04) [Next](BuildUbuntuPROJ8)
 - - -
 
 ***Table of contents***
@@ -141,4 +141,4 @@ into a console window and press `Enter`.
 
 
 - - -
-[Prev](Ubuntu-HowTo) (Ubuntu-18, Ubuntu-20) | [Home](Home) | [Manual](DocMain) | [Index](AxAdvIndex) | [Top](#) | (Ubuntu) [Next](BuildUbuntuPROJ8)
+[Prev](Ubuntu-HowTo) (Ubuntu-18, Ubuntu-20) | [Home](Home) | [Manual](DocMain) | [Index](AxAdvIndex) | [Top](#) | (Ubuntu version < 22.04) [Next](BuildUbuntuPROJ8)

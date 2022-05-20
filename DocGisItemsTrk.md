@@ -160,6 +160,7 @@ The meaning of the toolbar options is shown in the following table:
 |  ![EditDetails.png](images/icons/EditDetails.png) | View details and edit properties of track. |
 |  ![Tag.png](images/icons/Tag.png) | Set tags and rating. |
 |  ![Copy.png](images/icons/Copy.png) | Copy track into another project. |
+|  ![Route.png](images/icons/Route.png) | Convert selected track points to route. |
 |  ![DeleteOne.png](images/icons/DeleteOne.png) | Delete track from project. |
 |  ![TrkProfile.png](images/icons/TrkProfile.png) | Show on-screen profile and detailed information about points. |
 |  ![SelectRange.png](images/icons/SelectRange.png) | Select a range of points. You can use that tool to: ... |

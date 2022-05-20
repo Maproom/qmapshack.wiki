@@ -688,7 +688,7 @@ _The symbol_ " ⊞ " _is used as a separator in the case that several links belo
 :  [Linux Mint 20.1](BuildLinuxMintPROJ8 "Linux Mint 20.1")
 
 **Install, on Ubuntu**
-:  [Ubuntu](BuildUbuntuPROJ8 "Ubuntu")
+:  [Ubuntu version 22.04](BuildUbuntu22-04 "Ubuntu version 22.04") ⊞ [Ubuntu version < 22.04](BuildUbuntuPROJ8 "Ubuntu version < 22.04")
 
 **Installation, language selection and change**
 :  [How to change the GUI language?](DocFaqConfig#user-content-how-to-change-the-gui-language "How to change the GUI language?")
@@ -1785,13 +1785,16 @@ _The symbol_ " ⊞ " _is used as a separator in the case that several links belo
 
 
 **Ubuntu, install QMS with PROJ 8**
-:  [Ubuntu](BuildUbuntuPROJ8 "Ubuntu")
+:  [Ubuntu version < 22.04](BuildUbuntuPROJ8 "Ubuntu version < 22.04")
 
 **Ubuntu-18.04, compilation**
 :  [Ubuntu-18, Ubuntu-20](Ubuntu-HowTo "Ubuntu-18, Ubuntu-20")
 
 **Ubuntu-20.04, compilation**
 :  [Ubuntu-18, Ubuntu-20](Ubuntu-HowTo "Ubuntu-18, Ubuntu-20")
+
+**Ubuntu-22.04, install QMS**
+:  [Ubuntu version 22.04](BuildUbuntu22-04 "Ubuntu version 22.04")
 
 **Undo, edit**
 :  [Undo/redo](DocGisItemsEditMultiple#user-content-undoredo "Undo/redo")

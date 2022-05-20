@@ -171,7 +171,7 @@ ___Basic usage___
         * [Download and install QMapShack](BuildLinuxMint19#user-content-download-and-install-qmapshack)
         * [Run QMapShack](BuildLinuxMint19#user-content-run-qmapshack)
      
-    * [Ubuntu](BuildUbuntuPROJ8)
+    * [Ubuntu version < 22.04](BuildUbuntuPROJ8)
          1. Install|on Ubuntu
          1. Ubuntu|install QMS with PROJ 8
          
@@ -190,6 +190,19 @@ ___Basic usage___
             * [Install QMapShack (expert version)](BuildUbuntuPROJ8#user-content-install-qmapshack-expert-version)
             * [Conclusion](BuildUbuntuPROJ8#user-content-conclusion)        
         
+    * [Ubuntu version 22.04](BuildUbuntu22-04)
+         1. Install|on Ubuntu
+         1. Ubuntu-22.04|install QMS
+    
+        * [Installation of needed packages](BuildUbuntu22-04#user-content-installation-of-needed-packages)
+        * [Install PROJ 9.0.0](BuildUbuntu22-04#user-content-install-proj-900)
+        * [Install GDAL 3.5.0](BuildUbuntu22-04#user-content-install-gdal-350)
+        * [Install QuaZIP 1.3](BuildUbuntu22-04#user-content-install-quazip-13)
+        * [Install Routino](BuildUbuntu22-04#user-content-install-routino)
+        * [Install QMapShack](BuildUbuntu22-04#user-content-install-qmapshack)
+        * [Run QMapShack](BuildUbuntu22-04#user-content-run-qmapshack)
+        * [Adjust user rights for online help (F1)](BuildUbuntu22-04#user-content-adjust-user-rights-for-online-help-f1)
+        * [Install development environment](BuildUbuntu22-04#user-content-install-development-environment)        
         
     * [Linux Mint 20.1](BuildLinuxMintPROJ8)
         1. Linux Mint|install QMS with PROJ 8

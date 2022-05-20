@@ -27,7 +27,7 @@ QMapShack supports the following map formats:
 
  Ext.   | Comment
 --------|-------------
-.img    | Garmin Map Images. This must be the same container files as used on the devices (often named `gmapsupp_*.img`). Garmin map images consisting of several mapsets (required for older Garmin devices) can be used only if all included mapsets use the same type file. Freely available software tools can be used to find the properties of a map image container and to create map images with just 1 mapset from map image containers with several mapsets. A collection with a \*tdb file and several \*img map tile files won't do. *Remark:* The Garmin `gmap` format is not supported!
+.img    | Garmin Map Images. This must be the same container files as used on the devices (often named `gmapsupp_*.img`). Garmin map images consisting of several mapsets (required for older Garmin devices) can be used only if all included mapsets use the same type file. Freely available software tools can be used to find the properties of a map image container and to create map images with just 1 mapset from map image containers with several mapsets. A collection with a `.tdb` file and several `.img` map tile files won't do. *Remark:* The Garmin `gmap` format is not supported!
 
 
 ### Raster Maps
@@ -63,7 +63,7 @@ It is also possible to change the basic projection via "View->Setup Map Workspac
 ## GDAL *.vrt Maps
 
 All raster maps handled by GDAL have to be wrapped by a virtual map. You can do this with _gdalbuildvrt_.
-A virtual map can contain one or several map files (you can replace \*.tif with any other extension supported by GDAL, e.g. \*.hgt).
+A virtual map can contain one or several map files (you can replace `.tif` with any other extension supported by GDAL, e.g. `.hgt`).
 
     gdalbuildvrt My_Map_Name.vrt path1/file1.tif path2/file2.tif
 

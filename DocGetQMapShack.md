@@ -20,8 +20,8 @@
 
 ## Windows
 
-For 64-bit Windows there is a binary installer available [in the download section](https://github.com/Maproom/qmapshack/releases).
-There is also an outdated version for 32 bit Windows. To get up-to-date 32 bit binaries it needs someone maintaining it.
+For 64-bit Windows, there is a binary installer available [in the download section](https://github.com/Maproom/qmapshack/releases).
+There is also an outdated version for 32-bit Windows. To get up-to-date 32-bit binaries it needs someone maintaining.
 
 **Hint:** *Never use non-ASCII characters in installation directory names (limitation due to external packages used by QMapShack)!*
 
@@ -30,7 +30,7 @@ If you want to compile QMapShack for Windows have a look at ["Compiling and Buil
 ## OS X
 
 A binary bundle is available [in the download section](https://github.com/Maproom/qmapshack/releases).
-The binary is build with compatibility for Mac OS X 10.14 and later. 
+The binary is built with compatibility for Mac OS X 10.14 and later. 
 
 The application can also be installed through cask (homebrew addition).
 Installing homebrew and cask, if not already done:
@@ -57,8 +57,8 @@ Additional instructions about how to install can be found [here](BuildOSX)
 
 Many distributions come with a prebuilt version of QMapShack.
 
-Installing via official repository is the preferred way of installing QMapShack.
-Below a (non-exhaustive) list of Linux Distributions shipping QMapShack:
+Installing via the official repository is the preferred way of installing QMapShack.
+Below is a (non-exhaustive) list of Linux Distributions shipping QMapShack:
 
 * [Debian](https://packages.debian.org/testing/qmapshack)
 * [Ubuntu](https://packages.ubuntu.com/xenial/qmapshack)
@@ -82,13 +82,20 @@ To compile QMapShack, you need to have installed:
 * a C++ compiler (supporting C++11)
 
 Prefer installing those dependencies via the distribution's package system.
-You also need to **install the development packages** in order to build QMapShack
+You also need to **install the development packages** to build QMapShack
 
-Additional instructions about how to install can be found
+Additional instructions about how to install can be foundf
 
-* [here](Ubuntu-14.04-HowTo) for Ubuntu-14-04,
-* [here](Ubuntu-HowTo) for Ubuntu-18 and Ubuntu 20,
-* [here](BuildLinuxMint19) for Linux Mint 19.
+* for QMapShack versions < 1.16.0:
+    * [here](Ubuntu-14.04-HowTo) for Ubuntu-14-04,
+    * [here](Ubuntu-HowTo) for Ubuntu-18 and Ubuntu 20,
+    * [here](BuildLinuxMint19) for Linux Mint 19,
+* QMapShack version >= 1.16.0:
+    * [here](BuildUbuntuPROJ8) for Ubuntu version < 22.04,
+    * [here](BuildUbuntu22-04) for Ubuntu version 22.04,
+    * [here](BuildLinuxMintPROJ8) for Linux Mint 20.1.
+    * [here](BuildFedoraPROJ8) for Fedora 33.
+
 
 #### Obtaining the Source
 
@@ -126,10 +133,12 @@ And install the application with:
 
 ### From AppImage
 
-QMapShack AppImages are provided for [Fedora 33, openSUSE 15.2, and Ubuntu 18.04][QMSReleases] (scroll down to "Assets"!) and for some [other Linux versions][apprepo]. 
+QMapShack AppImages are provided for several Linux versions (Fedora, openSUSE, Ubuntu, ...). Detailed information about the supported versions including download links can be found [here][appimagewiki] and [here][appimageinfo]. Some of the AppImages can be downloaded from the "Assets" sections of the [QMapShack release page][QMSReleases] and from [apprepo.de][apprepo], too. 
 
-[apprepo]:     https://apprepo.de/appimage/qmapshack                      "QMS AppImage"
-[QMSReleases]: https://github.com/Maproom/qmapshack/releases/tag/V_1.16.0 "QMS AppImages"
+[appimageinfo]: https://github.com/kkarsten62/QMapShack.AppImage      "QMS AppImage info"
+[appimagewiki]: https://github.com/kkarsten62/QMapShack.AppImage/wiki "QMS AppImage wiki"
+[apprepo]:      https://apprepo.de/appimage/qmapshack                 "QMS AppImage"
+[QMSReleases]:  https://github.com/Maproom/qmapshack/releases         "QMS AppImages"
 
 
 - - -

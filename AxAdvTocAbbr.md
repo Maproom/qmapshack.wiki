@@ -22,7 +22,8 @@ ___Do not edit - automatically created from DocMain!___
         * [Linux](DocGetQMapShack#user-content-linux)
     * Compile instructions
         * Windows
-        * Linux    
+        * Linux with QMapShack versions < 1.16.0
+        * Linux with QMapShack versions >= 1.16.0
         * [OSX](BuildOSX)
     * [Create Offline Documentation](OfflineDocumentation)
         * [Introduction](OfflineDocumentation#user-content-introduction)

@@ -1,4 +1,4 @@
-[Prev](BuildLinuxMint19) (Linux Mint 19.x) | [Home](Home) | [Manual](DocMain) | [Index](AxAdvIndex) | (Linux Mint 20.1) [Next](BuildLinuxMintPROJ8)
+[Prev](BuildLinuxMint19) (Linux Mint 19.x) | [Home](Home) | [Manual](DocMain) | [Index](AxAdvIndex) | (Ubuntu version 22.04) [Next](BuildUbuntu22-04)
 - - -
 
 ***Table of contents***
@@ -299,4 +299,4 @@ If you want to start QMS from the installation directory you have to set the `LD
 [QMS]:          #user-content-install-qmapshack                  "Install QMS"
 
 - - -
-[Prev](BuildLinuxMint19) (Linux Mint 19.x) | [Home](Home) | [Manual](DocMain) | [Index](AxAdvIndex) | [Top](#) | (Linux Mint 20.1) [Next](BuildLinuxMintPROJ8)
+[Prev](BuildLinuxMint19) (Linux Mint 19.x) | [Home](Home) | [Manual](DocMain) | [Index](AxAdvIndex) | [Top](#) | (Ubuntu version 22.04) [Next](BuildUbuntu22-04)

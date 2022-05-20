@@ -32,12 +32,12 @@ You have to register these paths with ***File->Setup Map Paths*** and ***File->S
 
 You can start with the online maps provided by the "Help! I want maps!" button. Basically this will ask you for a 
 path, copy some map files into the path and update the map list. 
-If you have a Garmin device copy the \*.img and \*.jnx maps on the device to the maps folder (for more information see [Basic knowledge about maps](DocBasicsMapDem)). That should give you
+If you have a Garmin device copy the `.img` and `.jnx` maps on the device to the maps folder (for more information see [Basic knowledge about maps](DocBasicsMapDem)). That should give you
 quite a fine collection of maps to be used by QMapShack.
 
 ## Installing Raster Maps or DEM Data
 
-Usually this kind of data is very large. And because it is large, it is split into several files. But, as we have learned, QMapShack needs a single file to be listed. That is the point where GDAL's virtual file format (\*.vrt) jumps in. This is just a text file that defines what files in your folder should be taken as single data set. It sounds more complicated than it really is, because QMapShack provides you a tool. Open it with ***Tool->VRT Builder***.
+Usually this kind of data is very large. And because it is large, it is split into several files. But, as we have learned, QMapShack needs a single file to be listed. That is the point where GDAL's virtual file format (`.vrt`) jumps in. This is just a text file that defines what files in your folder should be taken as single data set. It sounds more complicated than it really is, because QMapShack provides you a tool. Open it with ***Tool->VRT Builder***.
 
 ![Alt text](images/DocBasicsMapDem/qmapshack1.png)
 
@@ -48,14 +48,14 @@ Usually this kind of data is very large. And because it is large, it is split in
 
 When done you can reload the map or DEM list by a right-click on the list. Choose ***Reload Maps*** or ***Reload DEM***. The new map should be listed. Don't forget: You have to activate a map if you want to see it (right-click on the map entry in the list!).
 
-If you want to know more about the details of creating a \*.vrt file jump [here](DocBasicsMapDem#user-content-gdal-vrt-maps)
+If you want to know more about the details of creating a `.vrt` file jump [here](DocBasicsMapDem#user-content-gdal-vrt-maps)
 
 ## Sources of Maps and DEM files
 
 ### Maps
 
 * A nice collection of Garmin vector maps can be found at [_Freizeitkarte OSM_](http://www.freizeitkarte-osm.de/). Next to ready to use maps they publish their tool chain, too. With the tool chain you can produce your own OSM based maps for any region. 
-* You can use the [\*.tms files](https://sourceforge.net/projects/qlandkartegt/files/WMS%20Maps/) from QLandkarte GT (Note: the \*.xml ones won't work)
+* You can use the [.tms files](https://sourceforge.net/projects/qlandkartegt/files/WMS%20Maps/) from QLandkarte GT (Note: the `.xml` ones won't work)
 
 ### DEM
 
