@@ -22,7 +22,7 @@ There are two ways to load GPX or QMS files.
 
 1. When you start QMapShack from the commandline you can add a list of GPX and QMS files
 
-    qmapshack file1.gpx file2.qms
+        qmapshack file1.gpx file2.qms
     
 2. Use the menu _File->Load GIS Data_ (GIS = Geographic Information Systems)
 
