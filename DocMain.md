@@ -97,6 +97,7 @@ Users can find short quickstart help here:
     * [WMS Examples](DocWMSExamples)
     * [WMTS Examples](DocWMTSExamples)
     * [Elevation (DEM) data](DocFaqDEM)
+    * [OpenSource, Donation, etc](DocFaqOpenSource)
 * [Troubleshooting QMapShack](TroubleShooting)
 * [Reporting a bug](ReportBugs)
 * [Requesting a feature](RequestFeatures)

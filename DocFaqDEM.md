@@ -105,4 +105,4 @@ The pixel size shown is measured in coordinate system units (here: in meters). I
 
  
 - - -
-[Prev](DocWMTSExamples) (WMTS Examples) | [Home](Home) | [Manual](DocMain) | [Index](AxAdvIndex) | [Top](#) | (Troubleshooting QMapShack) [Next](TroubleShooting)
+[Prev](DocWMTSExamples) (WMTS Examples) | [Home](Home) | [Manual](DocMain) | [Index](AxAdvIndex) | [Top](#) | (OpenSource, Donation, etc) [Next](DocFaqOpenSource)
