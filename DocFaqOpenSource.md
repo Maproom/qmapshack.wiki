@@ -46,7 +46,8 @@ their own. Therefore the pages are quite up-to-date.
 
 For Windows a single person holds up the quality of the documentation. 
 
-For MacOS the community fails. The documentation is outdated and there is no reliable source for binaries. 
+For MacOS the community fails miserably. The documentation is outdated and there is no reliable 
+source for binaries. 
 
 # I really want that feature, please add it
 
@@ -78,19 +79,19 @@ time on it.
 
 No. You can't. 
 
-Well of course you can give your money to anyone in exchange to add a feature. But
-you can not donate money to the project to get your will. This has a couple of reasons. 
+Well of course you can pay anyone to add a feature for you. But you can not donate money to 
+the project to get a feature. There are a couple of reasons. 
 
 If you pay money for a feature we have a contract. The subject of the contract is the feature, it's 
 flawless function and it's usability over an agreed period of time. In other words the contractor
 has to implement it to your needs, she/he has to fix bugs and maintain the code over the time
 on updates. Quite a responsibility. The QMapShack project will not accept that responsibility.
 
-If you pay money to the project the money must be distributed to real persons in one or the other
-way. How? What would be a fair key of distribution? There are too many persons that contributed 
-a significant load of code over there years making QMapShack to the application it is today. They 
+If you pay money to the project the money must be distributed to real persons. How? What 
+would be a fair key of distribution? There are too many persons that contributed 
+a significant amount of code over the years making QMapShack what it is today. They 
 all did this because they understood the idea of OpenSource. The moment some would gain financial 
-profit and some won't will destroy that. 
+profit and others won't will destroy that. 
 
 A software engineer in the western world costs about 600-800€/day minimum. A feature usually
 consumes a couple of days. Are you really willing to donate that much? If you are, find a freelancer.
@@ -100,24 +101,24 @@ They will do the job for you.
 
 No, you can't. 
 
-If you pay money to the project the money must be distributed to real persons in one or the other
-way. How? What would be a fair key of distribution? There are too many persons that contributed 
-a significant load of code over there years making QMapShack to the application it is today. They 
+If you pay money to the project the money must be distributed to real persons. How? What 
+would be a fair key of distribution? There are too many persons that contributed 
+a significant amount of code over the years making QMapShack what it is today. They 
 all did this because they understood the idea of OpenSource. The moment some would gain financial 
-profit and some won't will destroy that. 
+profit and others won't will destroy that. 
 
 # I want to donate! How?
 
 You can donate to QMapShack by:
 
 * Enhancing the Wiki
-* Advocating for it on social media (but only if you really like it)
+* Advocating for it on social media (only if you really like it ;) )
 * Providing better icons
 * Providing better translations by fixing the spelling, rephrasing strings to be more meaningful, adding more/better tooltips
 * Providing code. Please create a ticket first to discuss what you plan to do
 * Providing binaries
 
-There are probably many other ways. But donating money does not work.
+There are probably many other ways. The only thing that does not work: Donate money.
 
 - - -
 [Prev](DocFaqDEM) (Elevation (DEM) data) | [Home](Home) | [Manual](DocMain) | [Index](AxAdvIndex) | [Top](#) | (Troubleshooting QMapShack) [Next](TroubleShooting)
