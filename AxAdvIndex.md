@@ -822,6 +822,9 @@ _The symbol_ " ⊞ " _is used as a separator in the case that several links belo
 **Map, GEMF**
 :  [Raster Maps](DocBasicsMapDem#user-content-raster-maps "Raster Maps")
 
+**Map, go to position**
+:  [How to move map to a certain location?](DocFaqMaps#user-content-how-to-move-map-to-a-certain-location "How to move map to a certain location?")
+
 **Map, installation**
 :  [Installing Maps](DocInstallMapDem#user-content-installing-maps "Installing Maps")
 
@@ -830,6 +833,9 @@ _The symbol_ " ⊞ " _is used as a separator in the case that several links belo
 
 **Map, Mapsforge**
 :  [Mapsforge Maps](DocBasicsMapDem#user-content-mapsforge-maps "Mapsforge Maps")
+
+**Map, move to location**
+:  [Geosearch](DocSearchGoogle "Geosearch") ⊞ [How to move map to a certain location?](DocFaqMaps#user-content-how-to-move-map-to-a-certain-location "How to move map to a certain location?")
 
 **Map, Norway topo online**
 :  [TMS configuration for Norwegian topo maps](DocMapsTipsOnline#user-content-tms-configuration-for-norwegian-topo-maps "TMS configuration for Norwegian topo maps")
@@ -1179,6 +1185,12 @@ _The symbol_ " ⊞ " _is used as a separator in the case that several links belo
 
 **QMS start, failure**
 :  [What to do if QMS doesn't start?](DocFaqConfig#user-content-what-to-do-if-qms-doesnt-start "What to do if QMS doesn't start?")
+
+**QMS, and open source**
+:  [OpenSource, Donation, etc](DocFaqOpenSource "OpenSource, Donation, etc")
+
+**QMS, donations**
+:  [OpenSource, Donation, etc](DocFaqOpenSource "OpenSource, Donation, etc")
 
 **QMS, load file**
 :  [Load GPX Files](DocHandleGpxFiles#user-content-load-gpx-files "Load GPX Files")

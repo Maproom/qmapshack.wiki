@@ -1,4 +1,4 @@
-[Prev](DocFaqConfig) (Configuring and running) | [Home](Home) | [Manual](DocMain) | [Index](AxAdvIndex) | (Databases and projects) [Next](DocFaqData)
+[Prev](DocFaqDEM) (Elevation (DEM) data) | [Home](Home) | [Manual](DocMain) | [Index](AxAdvIndex) | (Troubleshooting QMapShack) [Next](TroubleShooting)
 - - -
 
 ***Table of contents***

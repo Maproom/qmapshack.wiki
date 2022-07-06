@@ -453,6 +453,7 @@ ___Basic usage___
             1. Geosearch|with Google, Geonames, Nomatim
             1. Geosearch|location for coordinates
             1. Coordinates|search for location
+            1. Map|move to location
             
             
     * [Data in QMapShack](DocGisItems)
@@ -1503,6 +1504,10 @@ Toolbar
                 1. Web services|examples
                 1. Web services|transportation, meteo
             
+            * [How to move map to a certain location?](DocFaqMaps#user-content-how-to-move-map-to-a-certain-location)
+                1. Map|go to position
+                1. Map|move to location
+            
             * [What is the difference between `Copy position` and `Copy position (Grid)`?](DocFaqMaps#user-content-what-is-the-difference-between-copy-position-and-copy-position-grid)
             Position in map
             +What is the difference between map position and map grid position?
@@ -1650,7 +1655,10 @@ Toolbar
                 1. DEM|from ESRI grid
                 1. VRT|get file info with gdalinfo     
                 1. VRT builder|optional parameter                
-            
+         
+        * [OpenSource, Donation, etc](DocFaqOpenSource)    
+            1. QMS|and open source
+            1. QMS|donations            
             
 * [Troubleshooting QMapShack](TroubleShooting)
     * [Create a backtrace of a crash on Linux](TroubleShooting#user-content-create-a-backtrace-of-a-crash-on-linux)

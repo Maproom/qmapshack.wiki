@@ -7,6 +7,7 @@
     * [How to control visibility of POI info?](#how-to-control-visibility-of-poi-info)
     * [Why are waypoints shown with a blue dot icon?](#why-are-waypoints-shown-with-a-blue-dot-icon)
     * [How to find information about a position (a POI) on the Web?](#how-to-find-information-about-a-position-a-poi-on-the-web)
+    * [How to move map to a certain location?](#user-content-how-to-move-map-to-a-certain-location)    
     * [What is the difference between `Copy position` and `Copy position (Grid)`?](#what-is-the-difference-between-copy-position-and-copy-position-grid)
     * [Is there a possibility to display small roads/tracks in a vector map without zooming in too much?](#is-there-a-possibility-to-display-small-roadstracks-in-a-vector-map-without-zooming-in-too-much)
     * [Does QMS support the use of single Garmin-style map tiles?](#does-qms-support-the-use-of-single-garmin-style-map-tiles)
@@ -29,6 +30,7 @@
     * [What are the differences between the WMTS and the WMS approach in QMS?](#user-content-what-are-the-differences-between-the-wmts-and-the-wms-approach-in-qms)      
     * [How to get information about a WMTS or WMS service?](#user-content-how-to-get-information-about-a-wmts-or-wms-service)
 
+    
 * * * * * * * * * *
  
 # Frequently Asked Questions - Maps
@@ -259,6 +261,10 @@ Here is an overview of some web services (composed by Mitxel in the [QMapShack n
 
     _Hints:_ When opening, it will prompt you to log in to OSM. The value after `map=` is the zoom level, you can change it. Contributed by JOSEPV.
 
+
+## How to move map to a certain location?
+
+Centering a map at a certain location defined by its coordinates is possible with the help of the [Geosearch tool][geosearch] in the workspace. Select options "Nomatim" or "Google". Proceed as described for these options in section [Geosearch][geosearch] and double-click on a result. The map will be centered on the search result.
  
 ## What is the difference between `Copy position` and `Copy position (Grid)`?
 
@@ -1283,6 +1289,7 @@ Map information can be obtained with the following steps (details can be found i
 [NoURL]:          #user-content-add-missing-resource-url-to-wmts-file
 [WMTSNoURL]:      #user-content-how-to-use-wmts-files-without-resourceurl       "How to use WMTS files without ResourceURL?"
 [WMTSRequ]:       #user-content-what-requirements-must-a-wmts-file-fulfill      "What requirements must a WMTS file fulfill?"
+[geosearch]:      DocSearchGoogle                                               "Geosearch"    
  
 [BBCapabilities]: https://isk.geobasis-bb.de/mapproxy/dtk50farbe_wmts/service?service=WMTS&request=GetCapabilities "Brandenburg WMTS capabilities"
 [BBserver]:       https://geobasis-bb.de/lgb/de/ "Landesvermessung Brandenburg"
@@ -1306,6 +1313,7 @@ Map information can be obtained with the following steps (details can be found i
 [gdal.wms]:       https://gdal.org/drivers/raster/wms.html   "GDAL WMS driver"
 
 [statkart.no]:    https://opencache.statkart.no/gatekeeper/gk/gk.open_wmts?Version=1.0.0&service=wmts&request=getcapabilities "Norway WMTS"
-    
+
+
 - - -
 [Prev](DocFaqRouting) (Routing) | [Home](Home) | [Manual](DocMain) | [Index](AxAdvIndex) | [Top](#) | (WMS Examples) [Next](DocWMSExamples)

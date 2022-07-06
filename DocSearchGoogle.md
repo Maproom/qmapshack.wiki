@@ -68,6 +68,7 @@ Here are a few search result examples using different search info and different 
 
 The search results are displayed as child items (waypoints) of the search project. From here you can copy the search results to an existing or a new project using the context menu or drag-n-drop.
 
+A double-click on a search result moves the map to the found location.
 
 - - -
 [Prev](DocDataSearch) (Search data) | [Home](Home) | [Manual](DocMain) | [Index](AxAdvIndex) | [Top](#) | (Data in QMapShack) [Next](DocGisItems)

@@ -1,4 +1,4 @@
-[Prev](DocWMTSExamples) (WMTS Examples) | [Home](Home) | [Manual](DocMain) | [Index](AxAdvIndex) | (Troubleshooting QMapShack) [Next](TroubleShooting)
+[Prev](DocWMTSExamples) (WMTS Examples) | [Home](Home) | [Manual](DocMain) | [Index](AxAdvIndex) | (OpenSource, Donation, etc) [Next](DocFaqOpenSource)
 - - -
 
 ***Table of contents***
