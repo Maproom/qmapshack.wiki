@@ -5,6 +5,7 @@
 
 * [Frequently Asked Questions - Elevation data (DEM data)](#user-content-frequently-asked-questions---elevation-data-dem-data)
     * [How to use DEM data in GeoTIFF or ESRI Grid ASCII format?](#user-content-how-to-use-dem-data-in-geotiff-or-esri-grid-ascii-format)
+    * [Why are there data gaps between adjacent DEM tiles?](#user-content-why-are-there-data-gaps-between-adjacent-dem-tiles)
     
 * * * * * * * * * *
  
@@ -82,6 +83,44 @@ The lines following the `Corner coordinates` marker in the output show the area 
 The pixel size shown is measured in coordinate system units (here: in meters). It describes the precision of the DEM data in the file.
 
 *Warning:* Sometimes DEM data are offered for bigger areas (whole countries). When using an ASCII file format (ESRI Grid ASCII or `XYZ` format, too) this may result in very big files and, as a consequence, in considerable degradation of QMS performance.
+
+## Why are there data gaps between adjacent DEM tiles?
+
+*(inspired by [German newsgroup discussion][naviboard])*
+
+In QMS, DEM tiles are called up via VRT files. Each VRT file contains a new virtual DEM tile built from one or more DEM tile files.
+
+Data gaps between DEM tiles can occur if a separate VRT file is used for each tile. These gaps do not occur if adjacent tiles are combined into a single VRT file and thus into a single larger virtual tile.
+
+Tiles belong to a certain area, which can be found, e.g., with `gdalinfo.exe` (included in the QMS directory under Windows). The areas belonging to neighboring tiles fit together seamlessly.
+
+Assume that a VRT file is used for only one tile: This tile is divided into smaller rectangles/squares by a certain number of horizontal and vertical lines (corresponding to the data accuracy). Elevation data are and will only be provided for the center points (grid points) of these squares in the DEM file. If one creates the convex hull of these center points, one obtains a new and smaller area. Elevation values can only be calculated by interpolation in this area. So there remains a narrow border (for 3" accuracy in the width of 1.5") for which no elevation data are available when using a single tile, i.e., elevation data are not available seamlessly.
+
+Here is an example of this situation in QMS obtained by using elevation shading:
+
+![No DEM data][tile3]
+
+The colored area is part of a DEM tile. The small blue strip at the right edge of this area is outside of the convex hull of the grid points. Here, elevation data can't be found by interpolation. QMS inserts elevation 0 as default value. 
+
+The following figure illustrates the described situation in a more formal way for 2 adjacent tiles.
+
+![2 VRT files for DEM tiles][tile1]
+
+Elevation data is available in the red areas. In the grey-shaded strips elevation data is not available. The width of this strip is determined by the grid size of the tile.
+
+If, on the other hand, one uses a single VRT file that contains several DEM tiles, i.e., combines them into a larger one, the procedure just described is used for the larger virtual tile and not for the individual parts. The areas without elevation values are only the outer edges of this virtual tile.
+
+
+![1 VRT file for DEM tiles][tile2]
+
+Thus, it is recommended to create and use a single VRT file for as many related DEM tile files as possible.
+
+[naviboard]: https://www.naviboard.de/thread/67003-dem-nicht-nahtlos
+
+[tile1]:      images/DocFaq/Tiles1.jpg      "2 VRT files for DEM tiles"
+[tile2]:      images/DocFaq/Tiles2.jpg      "1 VRT file for DEM tiles"
+[tile3]:      images/DocFaq/Tiles3.jpg      "Gap in DEM data"
+
 
 [Copernicus]: https://land.copernicus.eu/imagery-in-situ/eu-dem   "Copernicus GeoTiff"
 [DE_ASCII]:   https://gdz.bkg.bund.de/index.php/default/digitale-geodaten/digitale-gelandemodelle/digitales-gelandemodell-gitterweite-200-m-dgm200.html "Germany ESRI Grid ASCII"

@@ -3,17 +3,21 @@
 
 ***Table of contents***
 
-* [How does the QMapShack project understand the idea of OpenSource](#How-does-the-QMapShack-project-understand-the-idea-of-OpenSource)
-* [But you provide binaries next to the source code, not just code](#But-you-provide-binaries-next-to-the-source-code-not-just-code)
-* [But I do not know how to compile binaries](#But-I-do-not-know-how-to-compile-binaries)
-* [I really want that feature, please add it](#I-really-want-that-feature-please-add-it)
-* [If I donate money can I buy a feature?](#If-I-donate-money-can-I-buy-a-feature)
-* [Can't I just donate money?](#Can-t-I-just-donate-money)
-* [I want to donate! How?](#I-want-to-donate-How)
+* [OpenSource, Donation, etc](#user-content-opensource-donation-etc)
+    * [How does the QMapShack project understand the idea of OpenSource](#user-content-how-does-the-qmapshack-project-understand-the-idea-of-opensource)
+    * [But you provide binaries next to the source code, not just code](#user-content-but-you-provide-binaries-next-to-the-source-code-not-just-code)
+    * [But I do not know how to compile binaries](#user-content-but-i-do-not-know-how-to-compile-binaries)
+    * [I really want that feature, please add it](#user-content-i-really-want-that-feature-please-add-it)
+    * [If I donate money can I buy a feature?](#user-content-if-i-donate-money-can-i-buy-a-feature)
+    * [Can't I just donate money?](#user-content-cant-i-just-donate-money)
+    * [I want to donate! How?](#user-content-i-want-to-donate-how)
 
 * * * * * * * * * *
 
-# How does the QMapShack project understand the idea of OpenSource
+# OpenSource, Donation, etc
+
+
+## How does the QMapShack project understand the idea of OpenSource
 
 OpenSource is "open source". The project is maintained and distributed as source code. By that everyone 
 has the full control over the software. It can be compiled to any system. You can investigate the code
@@ -24,7 +28,7 @@ main repository by starting a pull request. But it's also ok to keep you change 
 if you start to distribute binaries with your changes without publishing the code, the project will take 
 legal actions.
 
-# But you provide binaries next to the source code, not just code
+## But you provide binaries next to the source code, not just code
 
 Right. These binaries are not part of the project. They are provided by volunteers spending their free 
 time to contribute to the project. The QMapShack project is acknowledging this effort by providing the
@@ -34,7 +38,7 @@ But face it: If a volunteer decides to quit and no one else picks up the work th
 upcoming versions of QMapShack. However as QMapShack is open source you are able to compile your own
 binaries.
 
-# But I do not know how to compile binaries
+## But I do not know how to compile binaries
 
 Volunteers have spent quite some time to document the process of compiling QMapShack. Give it a try!
 
@@ -49,7 +53,7 @@ For Windows a single person holds up the quality of the documentation.
 For MacOS the community fails miserably. The documentation is outdated and there is no reliable 
 source for binaries. 
 
-# I really want that feature, please add it
+## I really want that feature, please add it
 
 Why? Why should anyone spend their free time on something you need? This is also a question you 
 have to answer in the feature request template. Most users simply rephrase their whish and add: 
@@ -75,7 +79,7 @@ If you have done all of this you really might consider writing the code on your 
 have everything to write a feature request that has a better chance to convince someone else to spend
 time on it.
 
-# If I donate money can I buy a feature?
+## If I donate money can I buy a feature?
 
 No. You can't. 
 
@@ -97,7 +101,7 @@ A software engineer in the western world costs about 600-800€/day minimum. A f
 consumes a couple of days. Are you really willing to donate that much? If you are, find a freelancer.
 They will do the job for you.
 
-# Can't I just donate money?
+## Can't I just donate money?
 
 No, you can't. 
 
@@ -107,7 +111,7 @@ a significant amount of code over the years making QMapShack what it is today. T
 all did this because they understood the idea of OpenSource. The moment some would gain financial 
 profit and others won't will destroy that. 
 
-# I want to donate! How?
+## I want to donate! How?
 
 You can donate to QMapShack by:
 

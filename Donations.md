@@ -1,6 +1,16 @@
 [Prev](RequestFeatures) (Requesting a feature) | [Home](Home) | [Manual](DocMain) | [Index](AxAdvIndex) | (Coding Guideline) [Next](DeveloperCodingGuideline)
 - - -
 
+***Table of contents***
+
+* [How can I make donations to the project](#user-content-how-can-i-make-donations-to-the-project)
+    * [Code](#user-content-code)
+    * [Translations](#user-content-translations)
+    * [Documentation](#user-content-documentation)
+    * [Eye Candy](#user-content-eye-candy)
+    
+* * * * * * * * * *
+ 
 # How can I make donations to the project
 
 You can donate to the project by providing code, translation, documentation, eye candy:

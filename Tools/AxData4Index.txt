@@ -1654,11 +1654,24 @@ Toolbar
                 1. DEM|from GeoTIFF
                 1. DEM|from ESRI grid
                 1. VRT|get file info with gdalinfo     
-                1. VRT builder|optional parameter                
+                1. VRT builder|optional parameter   
+                
+            * [Why are there data gaps between adjacent DEM tiles?](DocFaqDEM#user-content-why-are-there-data-gaps-between-adjacent-dem-tiles)
+                1. DEM|gaps in data
+                1. DEM|use of VRT files
          
         * [OpenSource, Donation, etc](DocFaqOpenSource)    
             1. QMS|and open source
-            1. QMS|donations            
+            1. QMS|donations      
+
+            * [How does the QMapShack project understand the idea of OpenSource](DocFaqOpenSource#user-content-how-does-the-qmapshack-project-understand-the-idea-of-opensource)
+            * [But you provide binaries next to the source code, not just code](DocFaqOpenSource#user-content-but-you-provide-binaries-next-to-the-source-code-not-just-code)
+            * [But I do not know how to compile binaries](DocFaqOpenSource#user-content-but-i-do-not-know-how-to-compile-binaries)
+            * [I really want that feature, please add it](DocFaqOpenSource#user-content-i-really-want-that-feature-please-add-it)
+            * [If I donate money can I buy a feature?](DocFaqOpenSource#user-content-if-i-donate-money-can-i-buy-a-feature)
+            * [Can't I just donate money?](DocFaqOpenSource#user-content-cant-i-just-donate-money)
+            * [I want to donate! How?](DocFaqOpenSource#user-content-i-want-to-donate-how)
+            
             
 * [Troubleshooting QMapShack](TroubleShooting)
     * [Create a backtrace of a crash on Linux](TroubleShooting#user-content-create-a-backtrace-of-a-crash-on-linux)

@@ -346,6 +346,9 @@ _The symbol_ " ⊞ " _is used as a separator in the case that several links belo
 **DEM, from GeoTIFF**
 :  [How to use DEM data in GeoTIFF or ESRI Grid ASCII format?](DocFaqDEM#user-content-how-to-use-dem-data-in-geotiff-or-esri-grid-ascii-format "How to use DEM data in GeoTIFF or ESRI Grid ASCII format?")
 
+**DEM, gaps in data**
+:  [Why are there data gaps between adjacent DEM tiles?](DocFaqDEM#user-content-why-are-there-data-gaps-between-adjacent-dem-tiles "Why are there data gaps between adjacent DEM tiles?")
+
 **DEM, hillshading**
 :  [Adjustable elevation properties](AdvMapDetails#user-content-adjustable-elevation-properties "Adjustable elevation properties") ⊞ [DEM Files](DocControlMapDem#user-content-dem-files "DEM Files") ⊞ [Hillshading](AdvMapDetails#user-content-hillshading "Hillshading")
 
@@ -369,6 +372,9 @@ _The symbol_ " ⊞ " _is used as a separator in the case that several links belo
 
 **DEM, use of online data**
 :  [Online DEM data](DocMapsTipsRasterDEM#user-content-online-dem-data "Online DEM data")
+
+**DEM, use of VRT files**
+:  [Why are there data gaps between adjacent DEM tiles?](DocFaqDEM#user-content-why-are-there-data-gaps-between-adjacent-dem-tiles "Why are there data gaps between adjacent DEM tiles?")
 
 **DEM, VRT file for**
 :  [DEM Files](DocBasicsMapDem#user-content-dem-files "DEM Files") ⊞ [Is it possible to use several VRT files?](DocFaqMaps#user-content-is-it-possible-to-use-several-vrt-files "Is it possible to use several VRT files?")
