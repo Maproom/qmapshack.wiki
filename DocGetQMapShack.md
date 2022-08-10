@@ -64,6 +64,8 @@ Below is a (non-exhaustive) list of Linux Distributions shipping QMapShack:
 * [Ubuntu](https://packages.ubuntu.com/xenial/qmapshack)
 * [OpenSUSE](https://software.opensuse.org/package/qmapshack)
 * [Downloads for Linux (deb, eopkg, rpm, txz, xz, zst) from pkgs.org](https://pkgs.org/download/qmapshack)
+* [archlinux (official release)](https://archlinux.org/packages/community/x86_64/qmapshack)
+    * [AUR (current development version)](https://aur.archlinux.org/packages/qmapshack-git)
 
 Refer to your distribution's manual on how to install packages using the package system.
 
