@@ -292,7 +292,7 @@ A much more sophisticated method is to use interactive `rebase`. Simply commit y
 
 ```sh
 $ git log
-> commit 265ddc4ed5b37a6c1ededef876e7496f5ad85d06 (HEAD -> dev_guide)
+> commit 8291d32ed5b37a6c1ededef876e7496f5ad85d06 (HEAD -> dev_guide)
 > Author: Oliver Eichler <oliver.eichler@dspsolutions.de>
 > Date:   Wed Sep 18 17:30:30 2019 +0200
 >
