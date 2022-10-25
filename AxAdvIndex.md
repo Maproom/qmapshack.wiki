@@ -522,6 +522,9 @@ _The symbol_ " ⊞ " _is used as a separator in the case that several links belo
 **Filter, split segments**
 :  [Split segments into tracks](DocGisItemsTrkFilters#user-content-split-segments-into-tracks "Split segments into tracks")
 
+**Filter, split track**
+:  [Split track into multiple shorter tracks](DocGisItemsTrkFilters#user-content-split-track-into-multiple-shorter-tracks "Split track into multiple shorter tracks")
+
 **Filter, timestamp**
 :  [Timestamps filters](DocGisItemsTrkFilters#user-content-timestamps-filters "Timestamps filters")
 
@@ -1743,6 +1746,9 @@ _The symbol_ " ⊞ " _is used as a separator in the case that several links belo
 
 **Track, selected/highlighted**
 :  [Track states](DocGisItemsTrkInfo#user-content-track-states "Track states")
+
+**Track, split into smaller ones**
+:  [Split track into multiple shorter tracks](DocGisItemsTrkFilters#user-content-split-track-into-multiple-shorter-tracks "Split track into multiple shorter tracks")
 
 **Track, split segments filter**
 :  [Split segments into tracks](DocGisItemsTrkFilters#user-content-split-segments-into-tracks "Split segments into tracks")

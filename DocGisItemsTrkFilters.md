@@ -3,29 +3,30 @@
 
 ***Table of contents***
 
-* [Track filters](#track-filters)
-    * [Point filters](#point-filters)
-        * [Douglas-Peuker filter](#douglas-peuker-filter)
-        * [Zero speed drift knot filter](#zero-speed-drift-knot-filter)
-    * [Elevation filters](#elevation-filters)
-        * [Median filter](#median-filter)
-        * [Interpolation filter](#interpolation-filter)
-        * [Replace elevation data](#replace-elevation-data)
-        * [Offset elevation](#offset-elevation)
-    * [Timestamps filters](#timestamps-filters)
-        * [Change time](#change-time)
-        * [Obscure timestamps](#obscure-timestamps)
-        * [Change speed](#change-speed)
-            * [Constant](#constant)
-            * [Cycling](#cycling)
-            * [Hiking](#hiking)
-    * [Miscellaneous filters](#miscellaneous-filters)
-        * [Remove extension from all trackpoints](#remove-extension-from-all-trackpoints)
-        * [Split segments into tracks](#split-segments-into-tracks)
-        * [Convert track subpoints to points](#convert-track-subpoints-to-points)
-        * [Calculate terrain slope](#calculate-terrain-slope)
-        * [Change start point](#change-start-point)
-        * [Cycling energy use](#cycling-energy-use)
+* [Track filters](#user-content-track-filters)
+    * [Point filters](#user-content-point-filters)
+        * [Douglas-Peuker filter](#user-content-douglas-peuker-filter)
+        * [Zero speed drift knot filter](#user-content-zero-speed-drift-knot-filter)
+    * [Elevation filters](#user-content-elevation-filters)
+        * [Median filter](#user-content-median-filter)
+        * [Interpolation filter](#user-content-interpolation-filter)
+        * [Replace elevation data](#user-content-replace-elevation-data)
+        * [Offset elevation](#user-content-offset-elevation)
+    * [Timestamps filters](#user-content-timestamps-filters)
+        * [Change time](#user-content-change-time)
+        * [Obscure timestamps](#user-content-obscure-timestamps)
+        * [Change speed](#user-content-change-speed)
+            * [Constant](#user-content-constant)
+            * [Cycling](#user-content-cycling)
+            * [Hiking](#user-content-hiking)
+    * [Miscellaneous filters](#user-content-miscellaneous-filters)
+        * [Remove extension from all trackpoints](#user-content-remove-extension-from-all-trackpoints)
+        * [Split segments into tracks](#user-content-split-segments-into-tracks)
+        * [Convert track subpoints to points](#user-content-convert-track-subpoints-to-points)
+        * [Calculate terrain slope](#user-content-calculate-terrain-slope)
+        * [Change start point](#user-content-change-start-point)
+        * [Split track into multiple shorter tracks](#user-content-split-track-into-multiple-shorter-tracks)
+        * [Cycling energy use](#user-content-cycling-energy-use)
 
 * * * * * * * * * *
  
@@ -402,6 +403,12 @@ To use this filter proceed as follows:
     ![Track edit window with changed start](images/DocAdv/ChangeStart2.jpg "Track edit window with changed start")
  
 * Use the `History` tab of the track edit window to undo the filter operation.
+
+### Split track into multiple shorter tracks
+
+(_valid starting with QMS commit aaf04b6 (Fri Oct 21 18:05:32 2022 +0200)_)
+
+Split given track into selected number of shorter tracks. The user can select the target project for the new tracks. The new track names are build from the original track name with an additional suffix of the form `(Part x)`.
 
 ### Cycling energy use
 

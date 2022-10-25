@@ -331,6 +331,7 @@ ___Do not edit - automatically created from DocMain!___
                     * [Convert track subpoints to points](DocGisItemsTrkFilters#user-content-convert-track-subpoints-to-points)
                     * [Calculate terrain slope](DocGisItemsTrkFilters#user-content-calculate-terrain-slope)
                     * [Change start point](DocGisItemsTrkFilters#user-content-change-start-point)
+                    * [Split track into multiple shorter tracks](DocGisItemsTrkFilters#user-content-split-track-into-multiple-shorter-tracks)
                     * [Cycling energy use](DocGisItemsTrkFilters#user-content-cycling-energy-use)
         * [Routes and routing](DocGisItemsRte)
             * [Introduction](DocGisItemsRte#user-content-introduction)

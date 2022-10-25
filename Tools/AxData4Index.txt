@@ -734,6 +734,10 @@ ___Basic usage___
             * [Change start point](DocGisItemsTrkFilters#user-content-change-start-point)
                     1. Track|change start
                     1. Filter|change track start
+                    
+            * [Split track into multiple shorter tracks](DocGisItemsTrkFilters#user-content-split-track-into-multiple-shorter-tracks)
+                    1. Track|split into smaller ones
+                    1. Filter|split track
             
             * [Cycling energy use](DocGisItemsTrkFilters#user-content-cycling-energy-use)
                     1. Track|cycling energy use
