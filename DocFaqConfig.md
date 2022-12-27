@@ -34,7 +34,7 @@ and the files are loaded there silently.
 
 When starting QMS with Ubuntu 18.04 it may happen that a user authorization/authentication is required.
 
-The reason for this is, that QMapShack probes all block devices for GPS devices by mounting them, analyzing their file structure and unmounting them again. This is also done for devices containing the system, as there is no known way to distinguish them from a GPS device. Usually, the unmount for system drives is expected to fail. Most likely, some Ubuntu window managers interfere and ask for authorization.  
+The reason for this is, that QMapShack probes all block devices for GPS devices by mounting them, analyzing their file structure, and unmounting them again. This is also done for devices containing the system, as there is no known way to distinguish them from a GPS device. Usually, the unmount for system drives is expected to fail. Most likely, some Ubuntu window managers interfere and ask for authorization.  
 
 The following approach for avoiding this authorization was recommended in the [QMS issue tracker](https://github.com/Maproom/qmapshack/issues/156):
 
@@ -65,10 +65,16 @@ The following approach for avoiding this authorization was recommended in the [Q
 
 ## How to resolve SSL certificate problems?
 
-SSL certification while accessing map or DEM servers may fail due to various reasons. 
+When trying to use online maps or DEM data it may happen, that the expected data is missing in QMS and that there is no explicit hint from QMS about the reason for this lack of data. One of the reasons can be a missing certificate file.
 
-The discussion of [QMS issue #464](https://github.com/Maproom/qmapshack/issues/464) gives some recommendations for tackling this issue on Linux systems.
+The discussion of [QMS issue #464](https://github.com/Maproom/qmapshack/issues/464) gives some recommendations for tackling this issue on Linux systems. Part of the recommendations described here are also valid for Windows systems.
 
+On Windows, one approach to resolve the certificate issue is the following (communicated by [mitxel-m](https://github.com/Maproom/qmapshack/pull/572#issuecomment-1365259918)):
+
+* Goto [https://curl.se/docs/caextract.html](https://curl.se/docs/caextract.html).
+* Download the file `cacert.pem` from this page.
+* Rename the file to `curl-ca-bundle.crt`.
+* Copy the renamed file to the QMS base directory.
 
 ## User-relevant QMapShack directories (Windows version)
 
@@ -112,7 +118,7 @@ The language used in the QMapShack user interface (GUI) is defined using the fol
                  2017-01-31 13:24:30.594 [debug] locale "de"    
                  2017-01-31 13:24:30.594 [debug] "using file 'c:...\\translations/qmapshack_de.qm' for translations."
      
-            If the language of the operating system is not supported by QMS than these lines have the form
+            If the language of the operating system is not supported by QMS, then these lines have the form
      
                  2017-01-31 13:26:00.785 [debug] locale "de"
                  2017-01-31 13:26:00.785 [warning] "no file found for translations 'c:...\\translations/qmapshack_de' (using default)."
@@ -122,7 +128,7 @@ The language used in the QMapShack user interface (GUI) is defined using the fol
         set LANG=de
         qmapshack.exe
       
-    In this example German will be used as GUI language even if the Windows system language is different.    
+    In this example, German will be used as GUI language even if the Windows system language is different.    
     
 ## Where does QMS save setup, configuration, and other information?
 
@@ -166,7 +172,7 @@ The following list gives an overview of the locations used for saving setup, con
 
 *(Find details and locations of files mentioned in this section [here][SetupFiles])*
 
-In rare cases it can happen that QMS cannot be started because of configuration or data errors.
+In rare cases, it can happen that QMS cannot be started because of configuration or data errors.
 
 To achieve a QMS restart, carry out the following steps one after the other until QMS starts:
 
