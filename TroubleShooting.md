@@ -104,5 +104,35 @@ from [gisinternals](https://gisinternals.com/).
 Proposals for extending the standard GDAL distribution for Windows with some additional plugins that support more raster map formats can be found
 on the ["Tips & tricks for raster maps"](DocMapsTipsRasterDEM) page. 
 
+## Limitations of QMapShack for MacOS, short: QMS
+
+### Launching the app will display a pop up window saying the app is damaged
+
+Beginning with Ventura 13 and Monterey Version 12.6.2 Apple has removed the option to launch apps, downloaded from the internet.
+Instead apps launched from the internet now show a somehow "obscured" alert.
+Previously, one can go to the settings of "Privacy and Security" to allow "Gatekeeper" to launch apps from the internet.
+
+It is still possible to get the previous behaviour by following the instructions [How to Allow Apps to be Downloaded & Opened from Anywhere on MacOS Ventura](https://osxdaily.com/2022/11/17/allow-apps-downloaded-open-anywhere-macos/)
+
+Essentially you first need to run `sudo spctl --master-disable` in the terminal.
+You will get then the option to download from Anywhere in the `System settings -> Security & Privacy -> General`.
+Allow the Option to download from Anywhere.
+Then you can download QMS and confirm the pop-up coming up on launch. This way, you TRUST the source.
+You can also do a `sudo spctl --master-enable` to reverse to Apple standard.
+
+
+
+### "curl: (60) SSL certificate problem: certificate has expired"
+
+QMS is using curl supplied by Apple. If you will get a `"curl: (60) SSL certificate problem: certificate has expired"`, the following steps are recommended:
+
+1. Download certificate: `curl -k https://curl.se/ca/cacert.pem -o ~/.cacert.pem`
+
+2a. Export it in your bash profile: `echo 'export CURL_CA_BUNDLE=~/.cacert.pem' >> ~/.bash_profile`
+
+2b. OR Export it in your zsh profile: `echo 'export CURL_CA_BUNDLE=~/.cacert.pem' >> ~/.zprofile`
+
+Reload your shell, or `source ~/.bash_profile resp source  ~/.zprofile`
+
 - - -
 [Prev](DocFaqOpenSource) (OpenSource, Donation, etc) | [Home](Home) | [Manual](DocMain) | [Index](AxAdvIndex) | [Top](#) | (Reporting a bug) [Next](ReportBugs)
