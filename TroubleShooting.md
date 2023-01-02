@@ -9,6 +9,7 @@
         * [Qt comes without SSL support](#qt-comes-without-ssl-support)
         * [GDAL comes without curl support](#gdal-comes-without-curl-support)
         * [GDAL comes without support for exotic formats](#gdal-comes-without-support-for-exotic-formats)
+    * Limitations of QMapShack for MacOS, short: QMS
 
 * * * * * * * * * *
  
