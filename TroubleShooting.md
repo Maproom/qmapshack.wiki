@@ -9,7 +9,6 @@
         * [Qt comes without SSL support](#qt-comes-without-ssl-support)
         * [GDAL comes without curl support](#gdal-comes-without-curl-support)
         * [GDAL comes without support for exotic formats](#gdal-comes-without-support-for-exotic-formats)
-    * Limitations of QMapShack for MacOS, short: QMS
 
 * * * * * * * * * *
  
@@ -120,8 +119,6 @@ You will get then the option to download from Anywhere in the `System settings -
 Allow the Option to download from Anywhere.
 Then you can download QMS and confirm the pop-up coming up on launch. This way, you TRUST the source.
 You can also do a `sudo spctl --master-enable` to reverse to Apple standard.
-
-
 
 ### "curl: (60) SSL certificate problem: certificate has expired"
 
