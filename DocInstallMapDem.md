@@ -63,6 +63,7 @@ If you want to know more about the details of creating a `.vrt` file jump [here]
 * For Europe the EEA offers [DEM files with quite good resolution](https://www.eea.europa.eu/data-and-maps/data/copernicus-land-monitoring-service-eu-dem). 
 * For Austria you can download quite high detailed data [here](https://www.data.gv.at/katalog/dataset/d88a1246-9684-480b-a480-ff63286b35b7).
 * For Bavaria, the survey authorities offer DEM data as part of their [OpenData program](https://www.ldbv.bayern.de/produkte/weitere/opendata.html). Scroll down until "DGM50 und DGM200".
+* For Italy, you can download 10m detailed data [here](http://tinitaly.pi.ingv.it/Download_Area1_1.html). License CC-BY-4.0.
 
 - - -
 [Prev](DocCmdOptions) (Commandline parameters) | [Home](Home) | [Manual](DocMain) | [Index](AxAdvIndex) | [Top](#) | (Maps & DEM) [Next](DocBasicsMapDem)
