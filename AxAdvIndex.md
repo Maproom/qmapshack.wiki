@@ -46,6 +46,9 @@ _The symbol_ " ⊞ " _is used as a separator in the case that several links belo
 **Activity, of track**
 :  [View & edit details](DocGisItemsTrk#user-content-view--edit-details "View & edit details")
 
+**AIS data, realtime vessel positions**
+:  [AIS vessel positions](DocRealtime#user-content-ais-vessel-positions "AIS vessel positions")
+
 **AppImage, for QMS**
 :  [From AppImage](DocGetQMapShack#user-content-from-appimage "From AppImage")
 
@@ -1265,6 +1268,9 @@ _The symbol_ " ⊞ " _is used as a separator in the case that several links belo
 **Rating, add to data**
 :  [Tagging data](DocDataSearch#user-content-tagging-data "Tagging data")
 
+**Realtime data, data sources**
+:  [General description](DocRealtime#user-content-general-description "General description")
+
 **Realtime data, Garmin devices**
 :  [Using Garmin devices with Windows 10](DocRealtime#user-content-using-garmin-devices-with-windows-10 "Using Garmin devices with Windows 10")
 
@@ -1279,6 +1285,9 @@ _The symbol_ " ⊞ " _is used as a separator in the case that several links belo
 
 **Realtime data, use in QMS**
 :  [Realtime data](DocRealtime "Realtime data")
+
+**Realtime data, vessel positions**
+:  [AIS vessel positions](DocRealtime#user-content-ais-vessel-positions "AIS vessel positions")
 
 **Realtime data, Windows 10**
 :  [Using Garmin devices with Windows 10](DocRealtime#user-content-using-garmin-devices-with-windows-10 "Using Garmin devices with Windows 10")
@@ -1832,6 +1841,12 @@ _The symbol_ " ⊞ " _is used as a separator in the case that several links belo
 
 ## V
 
+
+**Vessel positions, AIS data**
+:  [AIS vessel positions](DocRealtime#user-content-ais-vessel-positions "AIS vessel positions")
+
+**Vessel positions, realtime data**
+:  [AIS vessel positions](DocRealtime#user-content-ais-vessel-positions "AIS vessel positions")
 
 **Visibility range, of maps**
 :  [Use of map visibility range](AdvMapDetails#user-content-use-of-map-visibility-range "Use of map visibility range")

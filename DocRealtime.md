@@ -3,38 +3,40 @@
 
 ***Table of contents***
 
-* [Realtime applications](#realtime-applications)
-    * [General description](#general-description)
-    * [OpenSky flight data](#opensky-flight-data)
-    * [GPS location data](#gps-location-data)
-        * [General remarks](#general-remarks)
-        * [GPS Tether on Android smartphones](#gps-tether-on-android-smartphones)
-        * [Using serial interface and Ncat (Windows OS)](#using-serial-interface-and-ncat-windows-os)
-        * [Python server for Linux-like OS](#python-server-for-linux-like-os)
-        * [Track replay](#track-replay)
-        * [Using Garmin devices with Windows 10](#using-garmin-devices-with-windows-10)
-        * [Using Garmin etrex VISTA HCx with Ubuntu 20.04](#using-garmin-etrex-vista-hcx-with-ubuntu-2004)
-        * [QMS as TCP client](#qms-as-tcp-client)
-        * [NMEA and other restrictions](#nmea-and-other-restrictions)
+* [Realtime applications](#user-content-realtime-applications)
+    * [General description](#user-content-general-description)
+    * [OpenSky flight data](#user-content-opensky-flight-data)
+    * [AIS vessel positions](#user-content-ais-vessel-positions)
+    * [GPS location data](#user-content-gps-location-data)
+        * [General remarks](#user-content-general-remarks)
+        * [GPS Tether on Android smartphones](#user-content-gps-tether-on-android-smartphones)
+        * [Using serial interface and Ncat (Windows OS)](#user-content-using-serial-interface-and-ncat-windows-os)
+        * [Python server for Linux-like OS](#user-content-python-server-for-linux-like-os)
+        * [Track replay](#user-content-track-replay)
+        * [Using Garmin devices with Windows 10](#user-content-using-garmin-devices-with-windows-10)
+        * [Using Garmin etrex VISTA HCx with Ubuntu 20.04](#user-content-using-garmin-etrex-vista-hcx-with-ubuntu-2004)
+        * [QMS as TCP client](#user-content-qms-as-tcp-client)
+        * [NMEA and other restrictions](#user-content-nmea-and-other-restrictions)
 
 * * * * * * * * * *
  
 # Realtime applications
 
-_Valid from patch version 0830561c1244 (20.02.2019)._
+_Valid from patch version 3933a3a (Mon Mar 6 14:32:38 2023 +0100)._
 
 ## General description
 
 QMapShack offers limited support for handling realtime positional data. Currently, the following data sources can be used in QMS:
 
 * OpenSky flight data
+* AIS vessel positions
 * GPS location data (GPS Tether)
 
-To use these realtime data click first the `Window - Realtime` entry in the main menu to open the realtime window. This window is empty after opening it the first time. To activate a realtime application right-click in the window and select `Add source`. A new window pops-up where you can select an available application. Click the `Ok` button to activate the selected application. Repeat this step to activate more applications.
+To use these realtime data click first the `Window - Realtime` entry in the main menu to open the realtime window. This window is empty after opening it the first time. To activate a realtime application right-click in the window and select `Add source`. A new window pops up where you can select an available application. Click the `Ok` button to activate the selected application. Repeat this step to activate more applications.
 
 ![Realtime source selection](images/DocAdv/RealtimeSource.jpg "Realtime source selection")
 
-The active sources are now displayed in the realtime window. They need further general and application-specific configuration to get the data from its source.
+The active sources are now displayed in the realtime window. They need further general and application-specific configuration to get the data from their source.
 
 ![Realtime sources](images/DocAdv/RealtimeActiveSources.jpg "Active realtime sources")
 
@@ -44,22 +46,24 @@ Each of the applications has a toolbar of the form
 
 ![Realtime application toolbar](images/DocAdv/RealtimeToolbar.png "Realtime application toolbar")
 
-To prepare (configure) the application the following general initial procedure is recommended:
+To prepare (configure) the application the following general initial toolbar procedure is recommended for each data source:
 
 * Be sure the second icon with tooltip `Pause recording` is pressed.
-* Click the right most icon with initial tooltip `Select record file`. This opens a file selection window. Define a filename and a path for a file where the realtime data can be saved (default extension: `.rec`). After selecting a record file, the tooltip of this icon changes to the name of the selected file.
+* Click the rightmost icon with initial tooltip `Select record file`. This opens a file selection window. Define a filename and a path for a file where the realtime data can be saved (default extension: `.rec`). After selecting a record file, the tooltip of this icon changes to the name of the selected file.
 * Click the fourth icon with tooltip `Reset record` and confirm, if required, the reset of the content of the record file.
 * Now, the first icon with tooltip `Start recording` should be active (red). 
-* Continue with the application-specific configuration.
+* Insert, if required, a server address and port in the respective fields.
+* Click the connect icon (![Connect icon](images/DocAdv/Disconnected.png "Connect")). The connection between QMS and the data source will be established and the icon changes to show that the connection is established (![Connect icon](images/DocAdv/Connected.png "Connected")). If the `auto.conn.` checkbox is selected, then the connection is established automatically.
+* If necessary, continue with application-specific configuration.
 
-As soon as the connection is established between the data source and QMS and realtime data is reaching QMS an animated line of the received locations is displayed in the QMS map window (without activated recording only a moving object (aircraft or circle) and no animated line is shown).    
+As soon as the connection is established between the data source and QMS and realtime data is reaching QMS an animated line joining the received locations of selected objects (aircraft or vessels) is displayed in the QMS map window (without activated recording only a moving object and no animated line is shown).    
 
 
 ## OpenSky flight data
 
 Activate the OpenSky data source as described in the [previous section](#user-content-general-description).
 
-The [OpenSky Network](https://opensky-network.org) provides realtime flight data (aircraft information). The given application uses this data and displays graphically information about a selected aircraft moving within the map area.
+The [OpenSky Network](https://opensky-network.org) provides realtime flight data (aircraft information). The given application uses this data and displays graphically information about a selected aircraft moving within the map area. **Remark:** There exists an access restriction for the service: anonymous users have a limit of 8 min, registered users of 80 min per day.
 
 As soon as the computer is connected to the Internet, the QMS map window shows small blue moving aircraft. Moving the mouse on an aircraft the available flight data is displayed in a pop-up window.
 
@@ -79,6 +83,26 @@ The flight track of the aircraft is then shown in the map window as animated lin
 
 Use the pause button ![Pause button](images/DocAdv/Pause.png "Pause button") to pause or stop recording. The record can be converted into a proper QMS track contained in a workspace project by clicking the track button ![Track button](images/icons/Track.png "Track button").
 
+## AIS vessel positions
+
+AIS (Automatic Identification System) is a widely used method of transmitting information such as identification, position, course, and speed from vessels equipped with suitable transponders to maritime authorities. A server transmitting AIS data for vessels off the coast of Norway is [ https://www.kystverket.no/en/navigation-and-monitoring/ais/access-to-ais-data][kystverket].
+
+To show vessels locations off the coast of Norway in QMS proceed as follows:
+
+* Right-click in the realtime window and add the AIS data source.
+* Insert `153.44.253.27` in the server address field and `5631` in the port field.
+* Press the connect icon (![Connect icon](images/DocAdv/Disconnected.png "Connect"))
+
+Vessels moving near Stavanger (Norway) or Svalbard are now displayed.
+
+If the `Show names` checkbox is selected and if the AIS data obtained provide the vessel name, then the vessel name is shown next to the vessel. Otherwise, its `mmsi`
+(Maritime Mobile Service Identity code) is shown.
+
+Moving the mouse pointer on a vessel pops up information about the vessel. The volume of information depends on the data transmitted by the vessel via AIS:
+
+![AIS vessel info][vesselinfo]
+ 
+(*Remark: IMO: ship identification number)*
 
 
 ## GPS location data
@@ -93,7 +117,7 @@ Using this data source QMS can display the location transmitted by a GPS receive
 This model is based on 2 assumptions:
 
 * GPS location data should be in NMEA form. Most GPS receivers and loggers support this data format after appropriate configuration.
-* QMS can handle the GPS data only, if it can be obtained via TCP.
+* QMS can handle the GPS data only if it can be obtained via TCP.
 
 Tested **GPS receivers** are
 
@@ -102,13 +126,13 @@ Tested **GPS receivers** are
 * NL 8002 U Multi GNSS Receivers.
 * NMEA data saved in file form and streamed to an appropriate TCP server (virtual GPS receiver, GPS replay).
 
-The hardware of a GPS receiver connected to a PC can appear in various forms. Older devices are connected using a serial interface. Other devices have their own proprietary device type (e.g. Garmin GPSMap 64s). Different operating systems handle the hardware attached to the PC differently. Various **NMEA data transmitters** (TCP servers) can be used with GPS receivers. As a consequence, there is no unique approach for using different GPS receivers. This page describes in the following sections a few typical and tested use cases.
+The hardware of a GPS receiver connected to a PC can appear in various forms. Older devices are connected using a serial interface. Other devices have their proprietary device type (e.g. Garmin GPSMap 64s). Different operating systems handle the hardware attached to the PC differently. Various **NMEA data transmitters** (TCP servers) can be used with GPS receivers. As a consequence, there is no unique approach for using different GPS receivers. This page describes in the following sections a few typical and tested use cases.
 
 ### GPS Tether on Android smartphones
  
 In this use case, it is assumed that the smartphone has a GPS receiver. The NMEA data transmitter is located on the smartphone itself.
  
-This TCP server together with QMS as TCP client needs a few installation and configuration steps on the smartphone and on the PC:
+This TCP server together with QMS as TCP client needs a few installation and configuration steps on the smartphone and the PC:
 
 * _Download and install [GPS Tether](https://apkpure.com/gps-tether/com.ryanandbrenda.gpstether/download?from=details) on the Android smartphone._
 
@@ -205,7 +229,7 @@ _Remark:_ The Python script imports the `serial` module. This module should be i
                           
 ### Track replay
 
-Tracks recorded by a GPS device are typically saved as GPX or similar files and not as NMEA files. The well-known [GPSBabel](https://www.gpsbabel.org) tool converts tracks and other GPS data between different formats. For example, GPSBabel can convert a GPX file with recorded GPS data into a NMEA file. Therefore, GPSBabel can be used as a virtual GPS receiver and replay the recorded data via a TCP server into QMS. An advantage of GPSBabel is the control over the frequency of the data output. The only restrictions are the (quite reasonable) [requirements imposed on NMEA data by QMS](#user-content-nmea-and-other-restrictions). On output of NMEA `GGA` sentences GPSBabel sets the `Fix quality` to 0 and adds microseconds to timestamps. These 2 data items can be easily corrected with a small script reading the GPSBabel NMEA output, changing the 2 items properly and forwarding the corrected output to the TCP server.
+Tracks recorded by a GPS device are typically saved as GPX or similar files and not as NMEA files. The well-known [GPSBabel](https://www.gpsbabel.org) tool converts tracks and other GPS data between different formats. For example, GPSBabel can convert a GPX file with recorded GPS data into an NMEA file. Therefore, GPSBabel can be used as a virtual GPS receiver and replay the recorded data via a TCP server into QMS. An advantage of GPSBabel is the control over the frequency of the data output. The only restrictions are the (quite reasonable) [requirements imposed on NMEA data by QMS](#user-content-nmea-and-other-restrictions). On output of NMEA `GGA` sentences GPSBabel sets the `Fix quality` to 0 and adds microseconds to timestamps. These 2 data items can be easily corrected with a small script reading the GPSBabel NMEA output, changing the 2 items properly and forwarding the corrected output to the TCP server.
 
 Start the TCP server on a commandline with a sequence of commands as follows:
 
@@ -254,7 +278,7 @@ _Remarks:_
 
 ### Using Garmin etrex VISTA HCx with Ubuntu 20.04
 
-Some experience of using Garmin etrex Vista HCx with Ubuntu 20.04 can be found [here](https://sourceforge.net/p/qlandkartegt/mailman/message/37129094/). 
+Some experience using Garmin etrex Vista HCx with Ubuntu 20.04 can be found [here](https://sourceforge.net/p/qlandkartegt/mailman/message/37129094/). 
                                                                                                                                            
 ### QMS as TCP client
     
@@ -282,7 +306,9 @@ NMEA data in QMS is valid (is used in QMS) if it fulfills the following reasonab
 
 Further on, QMS updates its data only with a 1-second frequency. If data arrives at a higher frequency, then some data might be skipped.
 
-
+[kystverket]:  https://www.kystverket.no/en/navigation-and-monitoring/ais/access-to-ais-data  "Norwegian AIS service"
+[vesselinfo]:  images/DocAdv/RealtimeVesselInfo.jpg "AIS vexssel info"    
+    
     
 - - -
 [Prev](DocGisItemsArea) (Areas) | [Home](Home) | [Manual](DocMain) | [Index](AxAdvIndex) | [Top](#) | (Database) [Next](DocGisDatabase)

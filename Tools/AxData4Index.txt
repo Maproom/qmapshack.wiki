@@ -911,10 +911,17 @@ ___Basic usage___
         1. Realtime data|use in QMS
         
         * [General description](DocRealtime#user-content-general-description)
+            1. Realtime data|data sources
 
         * [OpenSky flight data](DocRealtime#user-content-opensky-flight-data)
             1. OpenSky|realtime data
             1. Realtime data|OpenSky
+            
+        * [AIS vessel positions](DocRealtime#user-content-ais-vessel-positions)    
+            1. Realtime data|vessel positions
+            1. Vessel positions|realtime data
+            1. Vessel positions|AIS data
+            1. AIS data|realtime vessel positions
             
         * [GPS location data](DocRealtime#user-content-gps-location-data)    
         
@@ -1683,6 +1690,10 @@ Toolbar
         * [Qt comes without SSL support](TroubleShooting#user-content-qt-comes-without-ssl-support)
         * [GDAL comes without curl support](TroubleShooting#user-content-gdal-comes-without-curl-support)
         * [GDAL comes without support for exotic formats](TroubleShooting#user-content-gdal-comes-without-support-for-exotic-formats)
+    * [Limitations of QMapShack for MacOS](TroubleShooting#user-content-limitations-of-qmapshack-for-macos)
+        * [Launching the app will display a pop-up window saying the app is damaged](TroubleShooting#user-content-launching-the-app-will-display-a-pop-up-window-saying-the-app-is-damaged)
+        * [curl SSL certificate problem](TroubleShooting#user-content-curl-ssl-certificate-problem)
+        
 
 * [Reporting a bug](ReportBugs)
 

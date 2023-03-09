@@ -384,6 +384,7 @@ ___Do not edit - automatically created from DocMain!___
         * [Realtime data](DocRealtime)   
             * [General description](DocRealtime#user-content-general-description)
             * [OpenSky flight data](DocRealtime#user-content-opensky-flight-data)
+            * [AIS vessel positions](DocRealtime#user-content-ais-vessel-positions)
             * [GPS location data](DocRealtime#user-content-gps-location-data)
                 * [General remarks](DocRealtime#user-content-general-remarks)
                 * [GPS Tether on Android smartphones](DocRealtime#user-content-gps-tether-on-android-smartphones)
