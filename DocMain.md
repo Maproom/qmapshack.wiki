@@ -29,6 +29,7 @@ Users can find short quickstart help here:
             * [Windows with VisualStudio 2017](BuildWindowsVisualStudio)
             * [Windows with VisualStudio 2017 & PROJ version 8](BuildWindowsVisualStudio_QMSv116) 
             * [GDAL support for additional map formats](BuildWindowsGdalWithAdditionalFormats)
+            * [Build QMapShack for Windows using GISInternals](BuildWindowsGisinternals)
         * Linux with QMapShack versions < 1.16.0
             * [Ubuntu-14.04](Ubuntu-14.04-HowTo)
             * [Ubuntu-18, Ubuntu-20](Ubuntu-HowTo)

@@ -131,6 +131,14 @@ ___Basic usage___
         * [sqlite](BuildWindowsGdalWithAdditionalFormats#user-content-sqlite)
         * [Additional binaries needed to compile PROJ.4 version 6](BuildWindowsGdalWithAdditionalFormats#user-content-additional-binaries-needed-to-compile-proj4-version-6)  
          
+    * [Build QMapShack for Windows using GISInternals](BuildWindowsGisinternals)
+        * [Introduction](BuildWindowsGisinternals#user-content-introduction)
+        * [Get required packages](BuildWindowsGisinternals#user-content-get-required-packages)
+        * [Build QMS](BuildWindowsGisinternals#user-content-build-qms)
+        * [Configuration examples](BuildWindowsGisinternals#user-content-configuration-examples)
+            * [CMake configuration file](BuildWindowsGisinternals#user-content-cmake-configuration-file)
+            * [Adapted file `copyfiles.bat`](BuildWindowsGisinternals#user-content-adapted-file-copyfilesbat)
+         
     * [Ubuntu-14.04](Ubuntu-14.04-HowTo)
         * [Build](Ubuntu-14.04-HowTo#user-content-build)
             * [cmake 3](Ubuntu-14.04-HowTo#user-content-cmake-3)

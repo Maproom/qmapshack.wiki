@@ -1,4 +1,4 @@
-[Prev](BuildWindowsVisualStudio_QMSv116) (Windows with VisualStudio 2017 & PROJ version 8) | [Home](Home) | [Manual](DocMain) | [Index](AxAdvIndex) | (Ubuntu-14.04) [Next](Ubuntu-14.04-HowTo)
+[Prev](BuildWindowsVisualStudio_QMSv116) (Windows with VisualStudio 2017 & PROJ version 8) | [Home](Home) | [Manual](DocMain) | [Index](AxAdvIndex) | (Build QMapShack for Windows using GISInternals) [Next](BuildWindowsGisinternals)
 - - -
 
 ***Table of contents***
@@ -75,4 +75,4 @@ the sqlite executables. See [PROJ.4 Installation instructions](https://proj.org/
 
 
 - - -
-[Prev](BuildWindowsVisualStudio_QMSv116) (Windows with VisualStudio 2017 & PROJ version 8) | [Home](Home) | [Manual](DocMain) | [Index](AxAdvIndex) | [Top](#) | (Ubuntu-14.04) [Next](Ubuntu-14.04-HowTo)
+[Prev](BuildWindowsVisualStudio_QMSv116) (Windows with VisualStudio 2017 & PROJ version 8) | [Home](Home) | [Manual](DocMain) | [Index](AxAdvIndex) | [Top](#) | (Build QMapShack for Windows using GISInternals) [Next](BuildWindowsGisinternals)
