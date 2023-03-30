@@ -19,16 +19,16 @@
 
 ## Introduction
 
-A build procedure for QMapShack and QMapTool (QMS) on Windows is described [here][build1] and [here][build2]. Using this procedure, all packages on which QMS depends (GDAL, proj, zlib, ...) must be built individually from the sources (assuming that a suitable precompiled package is not available). If additional GDAL plugins (e.g. for ECW) are to be used in QMS, separate build steps are required for these plugins. The user must ensure that all required packages (including Qt5 and optional GDAL plugins) are built with compatible compiler versions. Depending on the GDAL version and the GDAL build configuration, building the plugins using this procedure may fail for various reasons.
+A build procedure for QMapShack and QMapTool (QMS) on Windows is described [here][build1] and [here][build2]. Using this procedure, all packages on which QMS depends (GDAL, proj, zlib, ...) must be built individually from their sources (assuming that a suitable precompiled package is not available). If additional GDAL plugins (e.g. for the ECW format) are to be used in QMS, separate build steps are required for these plugins. The user must ensure that all required packages (including Qt5 and optional GDAL plugins) are built with compatible compiler versions. Depending on the GDAL version and the GDAL build configuration, building the plugins using this procedure may fail for various reasons.
 
 This page describes a QMS build procedure for Windows based on a complete and precompiled GDAL build environment package provided by [GISInternals][gisinternals]. This procedure has several advantages over the one just described:
 
 * GISInternals packages are provided for different versions of Microsoft VisualStudio (MSVC).
 * GISInternals packages are provided for different GDAL versions.
-* GISINternals packages support many GDAL plugins, including those for the widely used ECW, MrSID, PDF, KMZ, OZIExplorer, and other raster map plugins (main reason for using GISInternals).
+* GISInternals packages support many GDAL plugins, including those for the widely used ECW, MrSID, PDF, KMZ, OZIExplorer, and other raster map plugins (main reason for using GISInternals).
 * GISInternals packages provide precompiled library and header files for all GDAL dependencies and plugins. This implies that there is no need to download [Hexagon ERDAS ECW/JP2 SDK][hexagon] or other sources.
 * GISInternals packages provide all necessary DLL files. Build/compile steps for GISInternals packages are not required. **Remark:** Building one of the GISInternals packages would require the preliminary download of the sources of some of the dependency packages and/or adjusted settings in the GISInternals makefile and is not recommended.
-* All QMS dependencies except for Qt5, Routino, and QuaZip are also dependencies of GDAL and are therefore available in precompiled form. **Remark:** Use the [Dependency Walker][depwalker] to identify dependencies.
+* All QMS dependencies except for Qt5, Routino, and QuaZip are also dependencies of GDAL and are therefore available in precompiled form. **Remark:** Use the [Dependency Walker][depwalker] to identify these dependencies.
 * Only the Routino and QuaZip dependencies of QMS for which no precompiled build environments are available have to be built separately. This greatly reduces the number of build/compiler runs required before building QMS. 
 
     Routino doesn't depend on any of the GDAL dependencies.
@@ -49,15 +49,21 @@ A disadvantage of this approach is that the user is bound to the software versio
     1. Register
     1. Follow the next steps
     1. Select user-defined installation
-    1. Select at least the prebuilt components `Qt - Qt 5.15.2 for MSVC 2019 64-bit` and `Qt Web Engine`
+    1. Select at least the prebuilt components `Qt - Qt 5.15.2 for MSVC 2019 64-bit` and `Qt Web Engine` for download
     1. Follow next steps to download the selected components (this includes necessary library and header files)
 1. Download the [QuaZip sources][quazipsrc].
-1. Goto the GISInternals [Development Kits page][gisdev] and select an MSVC version for the `x64` architecture (***Remark:*** In this link, the latest available GDAL version is used. Specific GDAL versions can be found when starting from [GISInternals stable][stable] or other branches).
+1. Goto the GISInternals [Development Kits page][gisdev] and select an MSVC version for the `x64` architecture.
+
     1. Click the corresponding development release package (example: `release-1930-x64-dev`) and download its ZIP file.
     1. Unpack the downloaded ZIP file. To avoid DLL version conflicts delete the files 
         * `.\release-1930-x64\bin\proj_4_9.dll`, 
-        * `.\release-1930-x64\bin\proj_7_2.dll`, 
-        * `.\release-1930-x64\lib\proj_4_9.lib`.
+        * `.\release-1930-x64\bin\proj_7_2.dll`.
+
+    ***Remarks:*** 
+    * In this GISInternals link, the latest available GDAL version is used. Its version number can be found in the file `.\release-1930-x64\doc\gdal_version.txt`.
+    * Other GDAL versions can be found when starting from [GISInternals stable][stable] or other branches. 
+    * The versions of included additional dependency packages and their download locations can be found near the end of the file `config.opt` in the root directory.
+    * A list of supported GDAL formats can be found in the file `.\release-1930-x64\doc\gdal_formats.txt`.
 1. Download the [QMS sources][QMSsource].
     
     To ensure GDAL plugin support comment out the line `qunsetenv("GDAL_DRIVER_PATH");` in the QMS source files
@@ -67,9 +73,9 @@ A disadvantage of this approach is that the user is bound to the software versio
 ## Build QMS
 
 1. [Configure and build the Routino library][routino] using the mingw64 toolchain.
-1. Use the `Visual Studio 17 2022` generator for the `x64` architecture to compile QuaZip and QMS with the CMake build system. The following description is based on the use of the CMake command-line tool. All CMake configuration settings are saved in a configuration file `CfgGisinternals.cfg` the content of which is discussed later on this page. The information given here can easily be applied when working with the CMake-gui. 
-1. Configure and build the [QuaZip library][quazip] (without BZip2). ***QuaZip depends on zlib which should be taken from the GISInternals package using their DLL filename convention.***
-    1. Adjust the settings for QuaZip, Qt5, and zlib in the CMake configuration file for QuaZip.
+1. Use the `Visual Studio 17 2022` generator for the `x64` architecture to compile QuaZip and QMS with the CMake build system. The following description is based on the use of the CMake command-line tool. All CMake configuration settings are saved in a configuration file `CfgGisinternals.cfg` the content of which is discussed [later on this page][cfgfile]. The information given in this configuration file can easily be applied when working with the CMake-gui. 
+1. Configure and build the [QuaZip library][quazip] (without BZip2). ***QuaZip depends on zlib which should be taken from the GISInternals package using its DLL filename convention.***
+    1. Adjust the settings for QuaZip, Qt5, and zlib in the CMake [configuration file][cfgfile] for QuaZip.
     1. Open the MSVC x64 Native Tools Command Prompt.
     1. Goto the QuaZip root directory
     1. Run `md build`
@@ -79,8 +85,8 @@ A disadvantage of this approach is that the user is bound to the software versio
     1. Run `cmake --build . --config Release -j8`
     1. Run `cmake --build . --config Release -j8 --target install`
 1. Configure and build QMS. 
-    1. Adjust the settings for Routino, QuaZip, and Qt5 in the CMake configuration file for QMS.
-    1. Adjust the settings for GDAL and its dependencies (proj, zlib, ...) in the CMake configuration file for QMS to the appropriate subdirectories of the unpacked GISInternal package (`release-1930-x64`).
+    1. Adjust the settings for Routino, QuaZip, and Qt5 in the CMake [configuration file][cfgfile] for QMS.
+    1. Adjust the settings for GDAL and its dependencies (proj, zlib, ...) in the CMake [configuration file][cfgfile] for QMS to the appropriate subdirectories of the unpacked GISInternal package (`release-1930-x64`).
     1. Open the MSVC x64 Native Tools Command Prompt.
     1. Goto the QMS root directory
     1. Run `md build`
@@ -88,16 +94,16 @@ A disadvantage of this approach is that the user is bound to the software versio
     1. Run `cmake  -G "Visual Studio 17 2022" -A x64 -S .. -B . -LA -DPKG=QMS -C <your_path_to_cfg>\CfgGisinternals.cfg`
     1. Check that the configuration and generation of the build system has been correct (look for output lines `-- Configuring done` and `-- Generating done` and check variable values)
     1. Run `cmake --build . --config Release -j8`
-1. Copy all required files to the `.\msvc_64\Files` directory before starting QMS for the first time.
+1. Copy all required files to the `...\QMS\msvc_64\Files` directory before starting QMS for the first time.
 
-    The `.\msvc_64\copyfiles.bat` file in the QMS distribution can serve as a basis for this copy step, but it needs to be adapted as it depends on version numbers and some unsuitable filenames. An example of a modified `copyfiles.bat` is given at the [end of this page][copyfiles].
+    The `...\QMS\msvc_64\copyfiles.bat` file in the QMS distribution can serve as a basis for this copy step, but it needs to be adapted as it depends on version numbers and some unsuitable filenames. An example of a modified `copyfiles.bat` is given at the [end of this page][copyfiles].
 1. Set the `GDAL_DRIVER_PATH` environment variable to `...\QMS\msvc_64\Files\gdalplugins`
 1. Set the `PROJ_LIB` environment variable to `...\QMS\QMapShack\msvc_64\Files\share\proj`
 
 **Remarks:** 
 
-* If a projection error occurs when starting QMS, the contents of the `Files\share\proj` directory is incomplete. Restarting QMS after such a projection error with an updated `share\proj` directory may fail due to a corrupted INI file. In the `Views` section of the INI file the projections may be missing or incomplete. In this case, delete the `Views` section of the INI file and restart QMS.
-* Version numbers of the dependencies used in GISINternals can be found in the files `...\release-1930-x64\doc\gdal_deps.txt` and `...\release-1930-x64\doc\gdal_version.txt`.
+* If a projection error occurs when starting QMS, the contents of the `Files\share\proj` directory is incomplete. Restarting QMS after such a projection error with an updated `share\proj` directory may fail due to a corrupted QMS INI file. In the `Views` section of the INI file the projections may be missing or incomplete. In this case, delete the `Views` section of the INI file and restart QMS.
+* Version numbers of the dependencies used in GISInternals can be found in the files `...\release-1930-x64\doc\gdal_deps.txt` and `...\release-1930-x64\doc\gdal_version.txt`.
 * Call `gdalinfo --formats` to see all map formats (plugins) supported by GDAL. Among others, ECW, MrSID, and MBTILES are available.
 * With the described use of GISInternals MySQL databases can be accessed in QMS.
 
@@ -112,10 +118,10 @@ The following file is an example CMake configuration file for building the QuaZi
 # CMake example settings for QMS and QuaZip compilation 
 
 # Quazip: Run from build dir: 
-#    cmake  -G "Visual Studio 17 2022" -A x64 -S .. -B . -LA -DPKG=QUAZIP -C d:\Scripts\CfgGisinternals.cfg
+#    cmake  -G "Visual Studio 17 2022" -A x64 -S .. -B . -LA -DPKG=QUAZIP -C d:\<your_cfg_path>\CfgGisinternals.cfg
 
 # QMS:    Run from build dir: 
-#    cmake  -G "Visual Studio 17 2022" -A x64 -S .. -B . -LA -DPKG=QMS    -C d:\Scripts\CfgGisinternals.cfg
+#    cmake  -G "Visual Studio 17 2022" -A x64 -S .. -B . -LA -DPKG=QMS    -C d:\<>your_cfg_path\CfgGisinternals.cfg
 
 # general settings: ---------------------------------------------------------------
 set(QT5_VER              "5.15.2"   CACHE STRING "used Qt5 version"          FORCE)
@@ -182,7 +188,7 @@ endif()
 
 ### Adapted file `copyfiles.bat`
 
-Example of a possible modification of the QMS file `msvc_64\copyfiles.bat` for files taken from the GISInternals package:
+Example of a possible modification of the QMS file `...\QMS\msvc_64\copyfiles.bat` for files taken from the GISInternals package:
 
 ~~~
 rem Batch file to copy necessary files for QMS
@@ -339,6 +345,8 @@ xcopy %QMSI_GIS_PATH%\bin\proj9\share share\proj /s /i
 [QMSsource]:     BuildWindowsVisualStudio_QMSv116#user-content-c7-get-the-qmapshack-source-from-the-repository-eg   "Build QMS"
 
 [copyfiles]:     #user-content-adapted-file-copyfilesbat "Example of copyfiles.bat"
+[cfgfile]:       #user-content-cmake-configuration-file
+
 
 - - -
 [Prev](BuildWindowsGdalWithAdditionalFormats) (GDAL support for additional map formats) | [Home](Home) | [Manual](DocMain) | [Index](AxAdvIndex) | [Top](#) | (Ubuntu-14.04) [Next](Ubuntu-14.04-HowTo)
