@@ -13,11 +13,11 @@
 
 This is what you get on the first start-up. 
 
-![Alt text](images/DocGettingStarted/QMSStartGui0.png)
+![Alt text](images/DocGettingStarted/QMSStartGUI0.png)
 
 All windows around the map workspace are docking windows. In other words you can move and re-group them as you like.
 
-![Alt text](images/DocGettingStarted/QMSStartGui1.png)
+![Alt text](images/DocGettingStarted/QMSStartGUI1.png)
 
 On first start-up you will see an empty workspace and empty lists for maps and elevation data.
 
