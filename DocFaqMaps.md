@@ -1101,7 +1101,7 @@ Here is the complete TMS file for the discussed example:
         )]]></Script>
         </Layer>
         <Layer idx="2">
-        <Title>WMS-Toporama/combined limits&roads</Title>
+        <Title>WMS-Toporama/combined limits &amp; roads</Title>
         <Script><![CDATA[(
         function convert(z1,x1,y1)
         { function M(n){return 256*n*(156543.03392804062/(1<<z1))-20037508.342789244}
