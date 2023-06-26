@@ -92,6 +92,7 @@ _Remarks:_
 |:-------------|:--------|:------|:---------|:--------------|
 | New Zealand | [TMS file for New Zealand](Downloads/NZ.tms) | online, raster created from vector data| save the TMS file shown in the link and activate it. New Zealand topo map. | [here](DocMapsTipsOnline#user-content-tms-configuration-for-new-zealand-topo-maps) |
 | New Zealand | [TMS file for New Zealand](Downloads/NewZealand_Ortho_Topo50.tms) | online, raster| save the TMS file shown in the link and activate it. New Zealand orthographic and topographic map (2 layers). |  |
+| Canada | [TMS file for Canada GEOGratis service](Downloads/canada_geogratis.tms) | online, raster| Save the TMS file shown in the link and activate it. |  |
 
 ## Short summary of map and DEM use
 
