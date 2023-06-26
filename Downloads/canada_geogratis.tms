@@ -1,0 +1,36 @@
+<TMS>
+    <Layer idx="0">
+        <Title>WMS-Toporama/limits</Title>
+        <Script><![CDATA[(
+  function convert(z1,x1,y1)
+  { function M(n){return 256*n*(156543.03392804062/(1<<z1))-20037508.342789244}
+    y=(1<<z1)-1-y1;
+    bbox=M(x1)+','+M(y)+','+M(x1+1)+','+M(y+1);
+    return "http://maps.geogratis.gc.ca/wms/toporama_en?SERVICE=WMS&REQUEST=GetMap&VERSION=1.1.1&LAYERS=limits&FORMAT=image/jpeg&SRS=EPSG:3857&STYLES=default&WIDTH=256&HEIGHT=256&BBOX=" + bbox;
+  }
+  )]]></Script>
+    </Layer>
+    <Layer idx="1">
+        <Title>WMS-Toporama/road network</Title>
+        <Script><![CDATA[(
+  function convert(z1,x1,y1)
+  { function M(n){return 256*n*(156543.03392804062/(1<<z1))-20037508.342789244}
+    y=(1<<z1)-1-y1;
+    bbox=M(x1)+','+M(y)+','+M(x1+1)+','+M(y+1);
+    return "http://maps.geogratis.gc.ca/wms/toporama_en?SERVICE=WMS&REQUEST=GetMap&VERSION=1.1.1&LAYERS=road_network&FORMAT=image/jpeg&SRS=EPSG:3857&STYLES=default&WIDTH=256&HEIGHT=256&BBOX=" + bbox;
+  }
+  )]]></Script>
+    </Layer>
+    <Layer idx="2">
+        <Title>WMS-Toporama/combined limits &amp; roads</Title>
+        <Script><![CDATA[(
+  function convert(z1,x1,y1)
+  { function M(n){return 256*n*(156543.03392804062/(1<<z1))-20037508.342789244}
+    y=(1<<z1)-1-y1;
+    bbox=M(x1)+','+M(y)+','+M(x1+1)+','+M(y+1);
+    return "http://maps.geogratis.gc.ca/wms/toporama_en?SERVICE=WMS&REQUEST=GetMap&VERSION=1.1.1&LAYERS=limits,road_network&FORMAT=image/jpeg&SRS=EPSG:3857&STYLES=default,default&WIDTH=256&HEIGHT=256&BBOX=" + bbox;
+  }
+  )]]></Script>
+    </Layer>
+    <Copyright>Open Government Licence - Canada</Copyright>
+</TMS>
