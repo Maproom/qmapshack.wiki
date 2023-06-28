@@ -61,6 +61,7 @@ A disadvantage of this approach is that the user is bound to the software versio
         * `.\release-1930-x64\bin\proj_7_2.dll`.
 
     ***Remarks:*** 
+    
     * In this GISInternals link, the latest available GDAL version is used. Its version number can be found in the file `.\release-1930-x64\doc\gdal_version.txt`.
     * Other GDAL versions can be found when starting from [GISInternals stable][stable] or other branches. 
     * The versions of included additional dependency packages and their download locations can be found near the end of the file `config.opt` in the root directory.
@@ -68,6 +69,7 @@ A disadvantage of this approach is that the user is bound to the software versio
 1. Download the [QMS sources][QMSsource].
     
     To ensure GDAL plugin support comment out the line `qunsetenv("GDAL_DRIVER_PATH");` in the QMS source files
+    
     * `.\src\qmapshack\setup\CAppSetupWin.cpp` and
     * `.\src\qmaptool\setup\CAppSetupWin.cpp`.
 
