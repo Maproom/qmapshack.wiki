@@ -34,6 +34,7 @@ This page describes a QMS build procedure for Windows based on a complete and pr
     Routino doesn't depend on any of the GDAL dependencies.
     
     QuaZip depends on zlib which is also a GDAL dependency.
+    
 * All individual packages within a GISInternals package are built with the same compiler version. Runtime libraries compiled with MSVC 2015 and later versions of the compiler are binary-compatible. This gives some freedom in choosing the MSVC version as well as the Qt5, the GISInternals, and other package versions. To meet the [compiler compatibility requirements][compatibility] QMS should be compiled with the latest MSVC version and the [latest redistributable version][redistr] possible.
 
 A disadvantage of this approach is that the user is bound to the software versions chosen by GISInternals. 
