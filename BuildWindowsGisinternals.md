@@ -66,6 +66,7 @@ A disadvantage of this approach is that the user is bound to the software versio
     * Other GDAL versions can be found when starting from [GISInternals stable][stable] or other branches. 
     * The versions of included additional dependency packages and their download locations can be found near the end of the file `config.opt` in the root directory.
     * A list of supported GDAL formats can be found in the file `.\release-1930-x64\doc\gdal_formats.txt`.
+    
 1. Download the [QMS sources][QMSsource].
     
     To ensure GDAL plugin support comment out the line `qunsetenv("GDAL_DRIVER_PATH");` in the QMS source files
@@ -100,6 +101,7 @@ A disadvantage of this approach is that the user is bound to the software versio
 1. Copy all required files to the `...\QMS\msvc_64\Files` directory before starting QMS for the first time.
 
     The `...\QMS\msvc_64\copyfiles.bat` file in the QMS distribution can serve as a basis for this copy step, but it needs to be adapted as it depends on version numbers and some unsuitable filenames. An example of a modified `copyfiles.bat` is given at the [end of this page][copyfiles].
+    
 1. Set the `GDAL_DRIVER_PATH` environment variable to `...\QMS\msvc_64\Files\gdalplugins`
 1. Set the `PROJ_LIB` environment variable to `...\QMS\QMapShack\msvc_64\Files\share\proj`
 
