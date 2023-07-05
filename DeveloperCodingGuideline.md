@@ -97,5 +97,7 @@ With introduction of c++11 it's also fine to use `enum stuct|class`. In that cas
 
 * Use Clang-Tidy and Clazy. All pull requests will be tested with these tools. They won't be merged on warnings unless it's definitely a  false positive. QtCreator has support for these tools. Use `Analyze - Clang-Tidy and Clazy` to check all files you changes. Don't start a full scan as it takes hours.
 
+* Use Clang-Format to auto-format files you are editing. There is a `.clang-format` definition in the project root.
+
 - - -
 [Prev](Donations) (Making a donation) | [Home](Home) | [Manual](DocMain) | [Index](AxAdvIndex) | [Top](#) | (Contribute Code) [Next](DeveloperCommitCode)
