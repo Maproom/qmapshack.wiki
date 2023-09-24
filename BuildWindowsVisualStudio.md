@@ -161,6 +161,11 @@ CMAKE configuration:
     - SQLITE3_INCLUDE_DIR must be the path to the sqlite files folder
     - SQLITE3_LIBRARY must be the full file path to sqlite3.lib
 
+~~~~
+Example:
+cmake -DEXE_SQLITE3="M:\lib2017\sqlite" -DSQLITE3_INCLUDE_DIR="M:\lib2017\sqlite" -DSQLITE3_LIBRARY="M:\lib2017\sqlite" -G "Visual Studio 15 2017" ..
+~~~~
+
 - Configure
 - Generate
 - Open Project
