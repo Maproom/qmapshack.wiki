@@ -56,9 +56,8 @@ A disadvantage of this approach is that the user is bound to the software versio
 1. Goto the GISInternals [Development Kits page][gisdev] and select an MSVC version for the `x64` architecture.
 
     1. Click the corresponding development release package (example: `release-1930-x64-dev`) and download its ZIP file.
-    1. Unpack the downloaded ZIP file. To avoid DLL version conflicts delete the files 
-        * `.\release-1930-x64\bin\proj_4_9.dll`, 
-        * `.\release-1930-x64\bin\proj_7_2.dll`.
+    1. Unpack the downloaded ZIP file. To avoid DLL version conflicts delete the files `.\release-1930-x64\bin\proj_?_?.dll` with the exception of the newest/latest one.
+
 
     ***Remarks:*** 
     
