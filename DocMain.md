@@ -40,6 +40,7 @@ Users can find short quickstart help here:
             * [Linux Mint 20.1](BuildLinuxMintPROJ8)
             * [Fedora 33](BuildFedoraPROJ8)
         * [OSX](BuildOSX)
+    * [QMapShack AppImages for some Linux versions](DocQMSAppImage)    
     * [Create Offline Documentation](OfflineDocumentation)
 
 * Using QMapShack

@@ -25,6 +25,9 @@ ___Do not edit - automatically created from DocMain!___
         * Linux with QMapShack versions < 1.16.0
         * Linux with QMapShack versions >= 1.16.0
         * [OSX](BuildOSX)
+    * [QMapShack AppImages for some Linux versions](DocQMSAppImage)    
+        * [Install QMapShack ](DocQMSAppImage#user-content-install-qmapshack)
+        * [Build AppImage for QMapShack](DocQMSAppImage#user-content-build-appimage-for-qmapshack)
     * [Create Offline Documentation](OfflineDocumentation)
         * [Introduction](OfflineDocumentation#user-content-introduction)
         * [Installing and using QMS help browser](OfflineDocumentation#user-content-installing-and-using-qms-help-browser)

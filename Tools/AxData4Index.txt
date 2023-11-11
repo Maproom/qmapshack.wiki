@@ -22,12 +22,7 @@ ___Basic usage___
                 * [Prerequisites](DocGetQMapShack#user-content-prerequisites)
                 * [Obtaining the Source](DocGetQMapShack#user-content-obtaining-the-source)
                 * [Compiling and Installing](DocGetQMapShack#user-content-compiling-and-installing)
-                    1. Compilation|Linux
-            * [From AppImage](DocGetQMapShack#user-content-from-appimage)
-                1. AppImage|for QMS            
-                1. Installation|using AppImage
-                1. Linux|QMS AppImage                
-                    
+                    1. Compilation|Linux                         
                     
     * [Windows with VisualStudio 2013](BuildWindowsVisualStudio2013)
         * [Foreword](BuildWindowsVisualStudio2013#user-content-foreword)
@@ -236,6 +231,18 @@ ___Basic usage___
     * [OSX](BuildOSX)  
          1. Compilation|OSX
          1. Mac OSX|compilation    
+    
+    * [QMapShack AppImages for some Linux versions](DocQMSAppImage)
+        1. Linux|QMS AppImage              
+        1. AppImage|for QMS               
+        
+        * [Install QMapShack ](DocQMSAppImage#user-content-install-qmapshack)
+            1. Installation|using AppImage
+        
+        * [Build AppImage for QMapShack](DocQMSAppImage#user-content-build-appimage-for-qmapshack)    
+            1. AppImage|build for Linux
+     
+            
     
     * [Create Offline Documentation](OfflineDocumentation)
          1. Documentation|use offline version

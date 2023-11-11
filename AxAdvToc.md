@@ -25,7 +25,6 @@ ___Do not edit - automatically created from DocMain!___
                 * [Prerequisites](DocGetQMapShack#user-content-prerequisites)
                 * [Obtaining the Source](DocGetQMapShack#user-content-obtaining-the-source)
                 * [Compiling and Installing](DocGetQMapShack#user-content-compiling-and-installing)
-            * [From AppImage](DocGetQMapShack#user-content-from-appimage)
     * Compile instructions
         * Windows
             * [Windows with VisualStudio 2013](BuildWindowsVisualStudio2013)
@@ -192,6 +191,9 @@ ___Do not edit - automatically created from DocMain!___
                 * [Install QMapShack](BuildFedoraPROJ8#user-content-install-qmapshack)
                 * [Run QMapShack](BuildFedoraPROJ8#user-content-run-qmapshack)
         * [OSX](BuildOSX)
+    * [QMapShack AppImages for some Linux versions](DocQMSAppImage)    
+        * [Install QMapShack ](DocQMSAppImage#user-content-install-qmapshack)
+        * [Build AppImage for QMapShack](DocQMSAppImage#user-content-build-appimage-for-qmapshack)
     * [Create Offline Documentation](OfflineDocumentation)
         * [Introduction](OfflineDocumentation#user-content-introduction)
         * [Installing and using QMS help browser](OfflineDocumentation#user-content-installing-and-using-qms-help-browser)

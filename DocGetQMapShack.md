@@ -12,7 +12,6 @@
             * [Prerequisites](#user-content-prerequisites)
             * [Obtaining the Source](#user-content-obtaining-the-source)
             * [Compiling and Installing](#user-content-compiling-and-installing)
-        * [From AppImage](#user-content-from-appimage)    
 
 * * * * * * * * * *
  
@@ -52,6 +51,7 @@ Additional instructions about how to install can be found [here](BuildOSX)
 
 **Check out your distribution's package system. Probably there is a binary package already.**
 
+QMapShack AppImages are provided for several Linux versions (Fedora, openSUSE, Ubuntu, ...). Detailed information about the supported versions including download links can be found [here](DocQMSAppImage).
 
 ### From distribution's package system
 
@@ -133,9 +133,7 @@ And install the application with:
 
     sudo make install
 
-### From AppImage
 
-QMapShack AppImages are provided for several Linux versions (Fedora, openSUSE, Ubuntu, ...). Detailed information about the supported versions including download links can be found [here][appimagewiki] and [here][appimageinfo]. Some of the AppImages can be downloaded from the "Assets" sections of the [QMapShack release page][QMSReleases] and from [apprepo.de][apprepo], too. 
 
 [appimageinfo]: https://github.com/kkarsten62/QMapShack.AppImage      "QMS AppImage info"
 [appimagewiki]: https://github.com/kkarsten62/QMapShack.AppImage/wiki "QMS AppImage wiki"

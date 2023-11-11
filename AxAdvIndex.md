@@ -49,8 +49,11 @@ _The symbol_ " ⊞ " _is used as a separator in the case that several links belo
 **AIS data, realtime vessel positions**
 :  [AIS vessel positions](DocRealtime#user-content-ais-vessel-positions "AIS vessel positions")
 
+**AppImage, build for Linux**
+:  [Build AppImage for QMapShack](DocQMSAppImage#user-content-build-appimage-for-qmapshack "Build AppImage for QMapShack")
+
 **AppImage, for QMS**
-:  [From AppImage](DocGetQMapShack#user-content-from-appimage "From AppImage")
+:  [QMapShack AppImages for some Linux versions](DocQMSAppImage "QMapShack AppImages for some Linux versions")
 
 **ArcGIS, accessed with TMS**
 :  [Use ArcGIS server as TMS server](DocMapsTipsOnline#user-content-use-arcgis-server-as-tms-server "Use ArcGIS server as TMS server")
@@ -718,7 +721,7 @@ _The symbol_ " ⊞ " _is used as a separator in the case that several links belo
 :  [Installing Raster Maps or DEM Data](DocInstallMapDem#user-content-installing-raster-maps-or-dem-data "Installing Raster Maps or DEM Data")
 
 **Installation, using AppImage**
-:  [From AppImage](DocGetQMapShack#user-content-from-appimage "From AppImage")
+:  [Install QMapShack](DocQMSAppImage#user-content-install-qmapshack "Install QMapShack")
 
 **Installation, Windows**
 :  [Windows with VisualStudio 2017](BuildWindowsVisualStudio "Windows with VisualStudio 2017") ⊞ [Windows](DocGetQMapShack#user-content-windows "Windows")
@@ -753,7 +756,7 @@ _The symbol_ " ⊞ " _is used as a separator in the case that several links belo
 :  [Linux Mint 20.1](BuildLinuxMintPROJ8 "Linux Mint 20.1")
 
 **Linux, QMS AppImage**
-:  [From AppImage](DocGetQMapShack#user-content-from-appimage "From AppImage")
+:  [QMapShack AppImages for some Linux versions](DocQMSAppImage "QMapShack AppImages for some Linux versions")
 
 **Logfile, enable debug output**
 :  [Commandline parameters](DocCmdOptions "Commandline parameters")
