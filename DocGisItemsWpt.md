@@ -118,7 +118,9 @@ If you want to use your own icons, then there are 2 ways to do this:
     * In the pop-up windows click the `Open` icon and define your directory path where QMapShack can find the additional user-defined waypoint icons.
     * _Remark:_ As soon as a path is defined in this way, the default directory mentioned in the previous point isn't used anymore for loading icons.
     
-Icon files must be in PNG or BMP format with size 22x22. 
+Icon files must be in PNG or BMP format. When creating a waypoint from icon, icon's longer side is scaled to a size of 22 pixels while maintaining the aspect ratio.
+
+By default, the center of the icon is mapped to the waypoint. With QMapShack versions _after_ version 1.17.1, icons in PNG format can be mapped with a user defined offset. This is especially useful for pin or needle style icons. To use this feature, the offset must be defined as PNG file's _Image Offset (oFFs)_ extension. GUI tool [_TweakPNG_](https://entropymine.com/jason/tweakpng) allows adding or editing _oFFs_ extension with arbitrary offset values, python script [_pngoffset_](https://github.com/dmahurin/pngoffset) allows setting or modifying an offset from command line. Offset is measured from icon's upper left corner. To preserve compatibility, an icon's offset value (0,0) is ignored.
 
 When adding an icon `Photo.png`, the icon will be listed as `Photo` in QMapShack.
 
