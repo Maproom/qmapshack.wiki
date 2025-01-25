@@ -226,89 +226,95 @@ Instead of a `<ServerUrl>`: the layer has a `<Script>`: tag with JavaScript code
 
 ## Mapsforge Maps
 
-Whilst QMapShack doesn't support Mapsforge maps (i.e. from [openandromaps.org](https://www.openandromaps.org/)), you can use a local tile server and a TMS file to display the maps nevertheless.
+Although QMapShack does not natively Mapsforge maps (i.e. from [openandromaps.org](https://www.openandromaps.org/)) stored as offline files, you can use a local tile server and a TMS file to display the maps nevertheless.
 
-To set up the tile server, you have to download (or clone) appropriate branch of [mapsforgesrv repository](https://github.com/telemaxx/mapsforgesrv), either _master_ for Java11 and newer or _Java8_ for Java8 and newer. Copy the contents of the `jars_ready2use` folder to an easily accessible path. You can delete the rest.
+To set up the tile server, open [mapsforgesrv](https://github.com/telemaxx/mapsforgesrv) repository at GitHub and download JAR file `mapsforgesrv-fatjar.jar` from latest release.
 
-Now download some map of interest into any folder that suits you. To conveniently start the tile server create a .cmd file where you copied the contents of `jars_ready2use` and add this as contents:
+Now download some map(s) of interest into a folder of your choice. Then create tile server's configuration folder containing server configuration file `server.properties` and a subfolder `tasks`. Create task configuration file(s) `<task>.properties` within subfolder `tasks`. 
 
-```bat
-java -jar \path\to\jarfile.jar -m \path\to\mapfile.map -sft 1.2 -sfs 0.8
-pause
+Simple server configuration file `server.properties` example:
+```
+port=8080
 ```
 
-Double-click the .cmd file to start tileserver, you should get something like this as output:
-
+Simple `Map` task configuration file `Map.properties` example:
 ```
-2022-04-27 09:14:03.974 MapsforgeSrv - a mapsforge tile server. version: 0.17.5
-2022-04-27 09:14:03.985 ################## CONFIG INIT ##################
-2022-04-27 09:14:03.989 Listening TCP port        : default [8080]
-2022-04-27 09:14:03.989 Server interface          : default [localhost]
-2022-04-27 09:14:04.048 Map file(s)               : defined [{Alps_oam.osm.map}]
-2022-04-27 09:14:04.048 Theme                     : default [OSMARENDER]
-2022-04-27 09:14:04.049 Theme style               : default [null]
-2022-04-27 09:14:04.049 Theme overlay(s)          : default [undefined]
-2022-04-27 09:14:04.049 Preferred map language    : default [null]
-2022-04-27 09:14:04.049 Contrast stretch          : default [0]
-2022-04-27 09:14:04.052 Gamma correction          : default [1.0]
-2022-04-27 09:14:04.052 Hillshading magnitude     : default [1.0]
-2022-04-27 09:14:04.053 DEM                       : default [undefined]
-2022-04-27 09:14:04.053 Renderer algorithm        : default [database]
-2022-04-27 09:14:04.053 Device scale factor       : default [1.0]
-2022-04-27 09:14:04.053 User scale factor         : default [1.0]
-2022-04-27 09:14:04.053 Text scale factor         : default [1.2]
-2022-04-27 09:14:04.054 Symbol scale factor       : default [0.8]
-2022-04-27 09:14:04.054 Browser cache ttl         : default [0]
-2022-04-27 09:14:04.054 Out of range TMS url      : default [null]
-2022-04-27 09:14:04.054 Append built-in world map : default [false]
-2022-04-27 09:14:04.055 Server max queue size     : default [256]
-2022-04-27 09:14:04.055 Server max thread(s)      : default [8]
-2022-04-27 09:14:04.055 Server min thread(s)      : default [0]
-2022-04-27 09:14:04.055 Connection idle timeout   : default [0]
-2022-04-27 09:14:04.055 Server connector(s)       : default [{http11}]
-2022-04-27 09:14:04.076 Logging initialized @309ms to org.eclipse.jetty.util.log.Slf4jLog
-2022-04-27 09:14:04.354 ################### MAPS INFO ###################
-2022-04-27 09:14:04.370 'Alps_oam.osm.map' supported languages: {de,en,fr,it,sl}
-2022-04-27 09:14:04.461 ################ STARTING SERVER ################
-2022-04-27 09:14:04.465 jetty-9.4.46.v20220331; built: 2022-03-31T16:38:08.030Z; git: bc17a0369a11ecf40bb92c839b9ef0a8ac50ea18; jvm 1.8.0_331-b09
-2022-04-27 09:14:04.507 Started ServerConnector@737996a0{HTTP/1.1, (http/1.1, [proxy])}{127.0.0.1:8080}
-2022-04-27 09:14:04.507 Started @741ms
-2022-04-27 09:14:04.508 server connector configured with accept queue size '128', idle timeout '0'
-2022-04-27 09:14:04.508 job executor configured with threads min '0', max '8', idle timeout '0'
-2022-04-27 09:14:04.508 job queue configured with max size '256'
-2022-04-27 09:14:04.508 server is up and listening on 'localhost:8080'
+mapfiles=Map_folder/Alps_oam.osm.map
 ```
 
-If this is successful, you can add a TMS file to your QMS map folder with following contents:
+Using Java 11 or higher, start tile server from command line ... 
+
+```
+java -jar JAR_Folder/mapsforgesrv-fatjar.jar -c Configuration_Folder
+```
+
+... and get an output like this:
+
+```
+2025-01-25 11:28:37.386 MapsforgeSrv - a mapsforge tile server. version: 0.23.0.2
+2025-01-25 11:28:37.394 Java runtime version: 11.0.25+9-adhoc..jdk11u
+2025-01-25 11:28:37.682 ################## SERVER PROPERTIES ##################
+2025-01-25 11:28:37.697 Browser cache ttl         : default [0]
+2025-01-25 11:28:37.697 Out of range TMS url      : default [null]
+2025-01-25 11:28:37.698 Accept terminate request  : default [false]
+2025-01-25 11:28:37.698 Request log format        : default [From %{client}a Get %U%q Status %s Size %O bytes Time %{ms}T ms]
+2025-01-25 11:28:37.703 ################ TASK 'Map' PROPERTIES ################
+2025-01-25 11:28:37.705 Map file(s)               : defined [{Alps_oam.osm.map}]
+2025-01-25 11:28:37.706 Append built-in world map : default [false]
+2025-01-25 11:28:37.706 Preferred map language    : default [null]
+2025-01-25 11:28:37.707 Theme file                : default [OSMARENDER]
+2025-01-25 11:28:37.707 Theme style               : default [null]
+2025-01-25 11:28:37.707 Theme overlay(s)          : default [undefined]
+2025-01-25 11:28:37.707 DEM folder                : default [undefined]
+2025-01-25 11:28:37.708 Hillshading algorithm     : default [undefined]
+2025-01-25 11:28:37.709 Hillshading magnitude     : default [1.0]
+2025-01-25 11:28:37.709 Hillshading minimum zoom  : default [undefined]
+2025-01-25 11:28:37.710 Hillshading maximum zoom  : default [undefined]
+2025-01-25 11:28:37.710 Contrast stretch          : default [0]
+2025-01-25 11:28:37.710 Gamma correction          : default [1.0]
+2025-01-25 11:28:37.710 Device scale factor       : default [1.0]
+2025-01-25 11:28:37.710 User scale factor         : default [1.0]
+2025-01-25 11:28:37.710 Text scale factor         : default [1.0]
+2025-01-25 11:28:37.710 Symbol scale factor       : default [1.0]
+2025-01-25 11:28:37.710 Line scale factor         : default [1.0]
+2025-01-25 11:28:37.711 ################ STARTING SERVER ################
+2025-01-25 11:28:38.372 Virtual threads are disabled
+2025-01-25 11:28:38.382 ################ STARTING TASK 'Map' ################
+2025-01-25 11:28:38.383 ------------------- MAPS INFO --------------------
+2025-01-25 11:28:38.401 'Alps_oam.osm.map' supported languages: {de,en,fr,it,sl}
+2025-01-25 11:28:38.522 --------------------------------------------------
+2025-01-25 11:28:38.552 jetty-11.0.24; built: 2024-08-26T18:11:22.448Z; git: 5dfc59a691b748796f922208956bd1f2794bcd16; jvm 11.0.25+9-adhoc..jdk11u
+2025-01-25 11:28:38.642 Started ServerConnector@766653e6{HTTP/1.1, (http/1.1, h2c)}{0.0.0.0:8080}
+2025-01-25 11:28:38.666 Started Server@3d3e5463{STARTING}[11.0.24,sto=0] @1682ms
+2025-01-25 11:28:38.666 Started QueuedThreadPool[qtp980697799]@3a7442c7{STARTED,8<=8<=200,i=5,r=-1,t=59946ms,q=0}[ReservedThreadExecutor@1852a3ff{reserved=0/4,pending=0}]
+```
+
+If this is successful, you can add a TMS file, e.g. `Mapsforge Map.tms` to your QMS maps folder with following contents:
 
 ```xml
 <TMS>
 <Layer idx="0">
-<Title>Mapname</Title>
+<Title>Mapsforge Map</Title>
 <MinZoomLevel>1</MinZoomLevel>
 <MaxZoomLevel>17</MaxZoomLevel>
-<ServerUrl>http://127.0.0.1:8080/%1/%2/%3.png</ServerUrl>
+<ServerUrl>http://127.0.0.1:8080/%1/%2/%3.png?task=Map</ServerUrl>
 </Layer>
 </TMS>
 ```
 
-Further options are explained on the [git site of the tile server](https://github.com/telemaxx/mapsforgesrv).
 
-If you want to use a different theme for the map, you can download any theme that does or does not use style menus. This is because recent tile server supports style menus too. From openandromaps.org you can download the `Elevate 5` theme aka OpenAndroMaps style. Again, save theme files to some convenient folder and edit the contents for your .cmd file to:
+If you want to use a different theme and style for the map, you can download any Mapsforge theme that does or does not use style menus. From [openandromaps.org](https://www.openandromaps.org/en/legend/elevate-mountain-hike-theme) you can download the `Elevate 5` theme aka OpenAndroMaps style. This is the extended `Maps.properties` example:
 
-```bat
-java -jar \path\to\jarfile.jar -m \path\to\mapfile.map -t \path\to\themefile.xml
-pause
+
+```
+mapfiles=Map_folder/Alps_oam.osm.map
+themefile=Theme_folder/Elevate.xml
+style=elv-city
 ```
 
-or to choose a different style than the theme's default style:
+For detailed tile server configuration requirements and options see tile server's [README](https://github.com/telemaxx/mapsforgesrv).
 
-```bat
-java -jar \path\to\jarfile.jar -m \path\to\mapfile.map -t \path\to\themefile.xml -s \style\of\theme
-pause
-```
-
-Alternatively, a wrapper script with graphical user interface based on above information makes Mapsforge maps available in QMapShack, amongst others OpenAndroMaps maps. Wrapper script lets the user interactively and comfortably select from locally stored Mapsforge maps and themes as well as pass further options to tile server. It allows for easily switching map(s) and theme while QMapShack keeps running. In addition, option settings automatically get saved and restored. Tile server and QMapShack get started/restarted by script using these settings. Script _Mapsforge-for-QMapShack.tcl_ is written in Tcl/Tk command language and is executable on Microsoft Windows and Linux operating system. For more information, downloads, installation, usage and example see [Mapsforge-for-QMapShack](https://github.com/JFritzle/Mapsforge-for-QMapShack) git repository. 
+Alternatively, a wrapper script with graphical user interface based on above information makes Mapsforge maps available in QMapShack, amongst others OpenAndroMaps maps. Wrapper script lets the user interactively and conveniently select from locally stored Mapsforge maps and themes as well as pass further options to tile server. It allows for easily switching map(s) and theme while QMapShack keeps running. In addition, option settings automatically get saved and restored. Tile server and QMapShack get started/restarted by script using these settings. Script _Mapsforge-for-QMapShack.tcl_ is written in Tcl/Tk command language and is executable on Microsoft Windows and Linux operating system. For more information, downloads, installation, usage and example see [Mapsforge-for-QMapShack](https://github.com/JFritzle/Mapsforge-for-QMapShack) git repository.
 
 
 - - -
