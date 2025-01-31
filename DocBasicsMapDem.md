@@ -241,6 +241,16 @@ Simple `Map` task configuration file `Map.properties` example:
 ```
 mapfiles=Map_folder/Alps_oam.osm.map
 ```
+Note:  
+URL to request tiles from tile server is `scheme://address:port/zoom/x/y.format?task=name`, where
+* _scheme_ is protocol either _http_ or _https_
+* _address_ is tile server's IP address
+* _port_ is tcp port to request tiles
+* _zoom_ is zoom level of requested tile
+* _x_ is tile number in x direction (longitude)
+* _y_ is tile number in y direction (latitude)
+* _format_ is tile image format _png_, _jpg_, _tif_, _bmp_, ...
+* _name_ is task configuration's file name with extension _.properties_ cut off
 
 Using Java 11 or higher, start tile server from command line ... 
 
