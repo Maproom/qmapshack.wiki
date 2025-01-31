@@ -252,6 +252,11 @@ URL to request tiles from tile server is `scheme://address:port/zoom/x/y.format?
 * _format_ is tile image format _png_, _jpg_, _tif_, _bmp_, ...
 * _name_ is task configuration's file name with extension _.properties_ cut off
 
+URL example corresponding to example configuration above:
+```
+http://127.0.0.1:8080/14/8584/5595.png?task=Map
+```
+
 Using Java 11 or higher, start tile server from command line ... 
 
 ```
