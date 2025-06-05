@@ -168,23 +168,23 @@ QHP = """<?xml version="1.0" encoding="UTF-8"?>
 
 # ## Regular expressions
 
-r1 = re.compile("^#+\s")
+r1 = re.compile(r"^#+\s")
 # matches:      ## Advanced usage
 
 r2 = re.compile(r"^(\s*)\*\s+\[*([^\]]+)\]*(\(([^\)]+)\))*")
 # matches:      * [Widgets Overview](DocGisTemplates#widgets-overview)
 #               * Installing QMapShack
 
-r3 = re.compile("^((\s*)\*)")
+r3 = re.compile(r"^((\s*)\*)")
 # matches "    *" at start of line
 
-r4 = re.compile("\* !.+\[__([^_]+)__\]\(([^ ]+)")
+r4 = re.compile(r"\* !.+\[__([^_]+)__\]\(([^ ]+)")
 # matches * ![UK flag](images/DocGettingStarted/FlagUk.jpg)  [__Quick start__](DocQuickStartEnglish "English quickstart description")
 
-r5 = re.compile("\*\*([^\*]+)\*\*")
+r5 = re.compile(r"\*\*([^\*]+)\*\*")
 # matches    **Active project, create new data**
 
-r6 = re.compile("(:|⊞)\s+\[[^\]]+\]\(([^ ]+)")
+r6 = re.compile(r"(:|⊞)\s+\[[^\]]+\]\(([^ ]+)")
 # matches:
 #  :  [Active projects](AdvProjActions#active-projects "Active projects")
 #  :  [Edit items with multiple points](DocGisItemsEditMultiple "Edit items with multiple points") ⊞ \

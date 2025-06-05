@@ -150,16 +150,16 @@ class AddHtmlExt(Preprocessor):
                                              # Github finds pages in subdirectories without
                                              # explicit addressing the subdirectory, HTML version needs it.
 
-        ReDownloads = re.compile('((\]\(Downloads/[^\.]+)\.[^\)]+)\)')
+        ReDownloads = re.compile(r'((\]\(Downloads/[^\.]+)\.[^\)]+)\)')
                                              # matches link to Downloads folder
 
-        ReRefLnk = re.compile('''^(\[[^\]]+\]:)\s+(images/)''')   # matches start of link reference for image
-        ReRefLnkQMT = re.compile('''^(\[[^\]]+\]:)\s+(QMapTool/images/)''')   # QMT: matches start of link reference for image
+        ReRefLnk = re.compile(r'''^(\[[^\]]+\]:)\s+(images/)''')   # matches start of link reference for image
+        ReRefLnkQMT = re.compile(r'''^(\[[^\]]+\]:)\s+(QMapTool/images/)''')   # QMT: matches start of link reference for image
 
-        ReWholeImg = re.compile('(!\\[[^\\]]+\\]\\(([^ \)]+)[^\\)]*\\))')
+        ReWholeImg = re.compile(r'(!\\[[^\\]]+\\]\\(([^ \)]+)[^\\)]*\\))')
         # matches img link in: 'aaa ![Grid tool](QMapTool/images/ETH_GridTool.jpg "Grid tool EPSG") ccc'
 
-        ReTOC = re.compile('\*\*\*Table of contents\*\*\*.*\* \* \* \* \* \* \* \* \* \*', re.DOTALL)
+        ReTOC = re.compile(r'\*\*\*Table of contents\*\*\*.*\* \* \* \* \* \* \* \* \* \*', re.DOTALL)
                                              # matches whole script-generated TOC in markdown file
 
                                              # replace markdown TOC with [TOC] marker for further processing
@@ -217,7 +217,7 @@ class HeaderFooterPostprocessor(Postprocessor):
     def run(self, text):                                             # text = HTML conversion result
         text = text.replace('<table>', '<table border="1">')         # add table borders
 
-        rpng_jpg = re.compile('\.(jpg|png)\.html')                   # remove extra .html extension after .jpg/.png extension
+        rpng_jpg = re.compile(r'\.(jpg|png)\.html')                   # remove extra .html extension after .jpg/.png extension
                                                                      # source of this extra extension unknown
         text = rpng_jpg.sub(".\\1", text)
                                                                      # add HTML header and footer to page
@@ -229,7 +229,7 @@ class HeaderFooterPostprocessor(Postprocessor):
 
 class FixHtml(Extension):
 
-    def extendMarkdown(self, md, md_globals):
+    def extendMarkdown(self, md):
 
         # Insert "AddHtmlExt" preprocessor and "HeaderFooterPostprocessor" postprocessor
         # as markdown extensions
@@ -256,7 +256,7 @@ class FixHtml(Extension):
 ReDel = r'(~~)(.*?)~~'   # Regular expression matching "strike through".
 
 class StrikeThrough(Extension):
-    def extendMarkdown(self, md, md_globals):
+    def extendMarkdown(self, md):
         md.inlinePatterns.register(
             SimpleTagPattern(ReDel, 'del'),
             'del',
