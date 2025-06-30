@@ -6,6 +6,7 @@
 * [Working with GPS Devices](#working-with-gps-devices)
     * [General description](#general-description)
     * [Remark about Garmin GPSmap 60CSx and similar devices](#remark-about-garmin-gpsmap-60csx-and-similar-devices)
+    * [Newer devices with MTP mode only](#newer-devices-with-mtp-mode-only)
 
 * * * * * * * * * *
  
