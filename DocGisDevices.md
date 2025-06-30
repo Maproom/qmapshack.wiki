@@ -88,7 +88,9 @@ xsi:schemaLocation="http://www.garmin.com/xmlschemas/GarminDevice/v2 http://www.
   </MassStorageMode>
 </Device>
 ```
+## Newer devices with MTP mode only
 
+With versions **larger** than 1.17.1 QMapShack supports Garmin MTP devices.
 
 
 - - -
