@@ -115,9 +115,9 @@ _Definition of the JSON file_ `QmsMtpDevice.json`
   , "icon": "../Pixel6a.png"
 }
 ```
-_Directory structure on the mobile phone_
+_Directory structure of the mobile phone_
 
-![Directory structure on the mobile phone](images/DocGisDevices/mobilePhoneDirectories.png "Directory structure on the mobile phone")
+![Directory structure of the mobile phone](images/DocGisDevices/mobilePhoneDirectories.png "Directory structure of the mobile phone")
 
 _Workspace tree in QMapShack_
 
