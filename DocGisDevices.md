@@ -12,9 +12,8 @@
     * [USB MTP specific](#usb-mtp-specific)
         * [Garmin devices based on MTP](#garmin-devices-based-on-mtp)
         * [Generic devices based on MTP](#generic-devices-based-on-mtp)
-            * [JSON file QmsMtpDevice.json](#json-file-qmsmtpdevice.json)
-            * [Explanation for a mobile phone Google Pixel 6a](#explanation-for-a-mobile-phone-google-pixel-6a)
-            * [Connect a Wahoo Elemnt ACE GPS device](#connect-a-wahoo-elemnt-ace-gps-device)
+            * [Example I: Connect a mobile phone Google Pixel 6a](#example-I-connect-a-mobile-phone-google-pixel-6a)
+            * [Example II: Connect a GPS device Wahoo Elemnt ACE](#example-II-connect-a-gps-device-wahoo-elemnt-ace)
     * [Handling in QMapShack](#handling-in-qmapshack)
 
 * * * * * * * * * *
@@ -36,7 +35,7 @@ Before using your GPS device in QMapShack check the workspace setup for device s
 
 ## Garmin additional memory card
 
-If you want to connect see the SD memory card of a Garmin device you have to copy the file _GarminDevice.xml_ from the internal _Garmin_ folder to the _Garmin_ folder on your SD memory card.
+If you want to connect see the SD memory card of a Garmin device you have to copy the file `GarminDevice.xml` from the internal _Garmin_ folder to the _Garmin_ folder on your SD memory card.
 
 ## USB mass storage specific
 
@@ -55,7 +54,7 @@ QMapShack supports data exchange with several GPS outdoor devices based on mass 
 
 ### Specific to Garmin GPSmap 60CSx and similar devices
 
-If the following _GarminDevice.xml_ file is copied to the _Garmin_ folder of the SD memory card then the QMapShacks projects can be stored to the memory card of the device.
+If the following `GarminDevice.xml` file is copied to the _Garmin_ folder of the SD memory card then the QMapShacks projects can be stored to the memory card of the device.
 
 ```
 <?xml version="1.0" encoding="UTF-8"?>
@@ -87,21 +86,25 @@ xsi:schemaLocation="http://www.garmin.com/xmlschemas/GarminDevice/v2 http://www.
 ## USB MTP specific
 With versions **larger** than 1.17.1 QMapShack supports MTP devices for Linux GNOME (gvfs) and Linux KDE (kio).
 
-### 1.5.1. Garmin devices based on MTP
+### Garmin devices based on MTP
 
-Garmins built-in specification file _GarminDevice.xml_ will be read when the devices is connected by USB MTP and the device will by shown as an item in the QMapshack workspace tree.
+Garmins built-in specification file `GarminDevice.xml` will be read when the devices is connected by USB MTP and the device will by shown as an item in the QMapshack workspace tree.
 
 ### Generic devices based on MTP
 
-For non-Garmin devices such as the Wahoo or Hammerhead, or even mobile phones, a device definition file has to be provided required to list the device in QMapShack.
+For non-Garmin devices such as the Wahoo or Hammerhead, or even mobile phones, a JSON file named `QmsMtpDevice.json` has to be provided required to list the device in QMapShack. The JSON file has to be stored in the top level storage path of the device and it defines information about the internal path structure.
+QMapShack will read the JSON file after connecting the device via USB MTP and list it in the workspace.
 
-#### JSON file QmsMtpDevice.json
+_Definition of the JSON file_ `QmsMtpDevice.json`
+* `Description`: The label of the device in the QMapshack workspace tree
+* `rootPath`: The common root path of all import and export paths
+* `exportsPaths`: One or more paths to define the directories where QMapShack will store projects as GPX files **to** the device. The paths must be defined as JSON array of comma separated strings `[... , ...]`. All paths must be relative to the `rootPath`
+* `importPaths`: One or more paths to define the directories where QMapShack will read the files **from** the device. The paths must be defined as JSON array of comma separated strings `[... , ...]`. All paths must be relative to the `rootPath`
+* `icon`: The path and filename to an optional icon. The icon is displayed next to the label in the QMapShack workspace. The path must be relative to the `rootPath`
 
-A text file named `QmsMtpDevice.json` has to be created in the top level storage path of the device. The JSON file defines the needed information about the internal path structure. QMapShack will read the JSON file after connecting the device via USB MTP and list it in the workspace.
+#### Example I: Connect a mobile phone Google Pixel 6a
 
-#### Explanation for a mobile phone Google Pixel 6a
-
-**JSON File `QmsMtpDevice.json`**
+`QmsMtpDevice.json`
 ```
 {
   "description": "Pixel 6a"
@@ -112,24 +115,22 @@ A text file named `QmsMtpDevice.json` has to be created in the top level storage
   , "icon": "../Pixel6a.png"
 }
 ```
-* `Description`: The label of the device in the QMapshack workspace tree
-* `rootPath`: The common root path of all import and export paths
-* `exportsPaths`: One or more paths to define the directories where QMapShack will store projects as GPX files **to** the device. The paths must be defined as JSON array of comma separated strings `[... , ...]`. All paths must be relative to the `rootPath`
-* `importPaths`: One or more paths to define the directories where QMapShack will read the files **from** the device. The paths must be defined as JSON array of comma separated strings `[... , ...]`. All paths must be relative to the `rootPath`
-* `icon`: The path and filename to an optional icon. The icon is displayed next to the label in the QMapShack workspace. The path must be relative to the `rootPath`
+_Directory structure on the mobile phone_
 
 ![Directory structure on the mobile phone](images/DocGisDevices/mobilePhoneDirectories.png "Directory structure on the mobile phone")
 
+_Workspace tree in QMapShack_
+
 ![Workspace tree in QMapShack](images/DocGisDevices/mobilePhoneWorkspace.png "Workspace tree in QMapShack")
 
-#### Connect a Wahoo Elemnt ACE GPS device
+#### Example II: Connect a GPS device Wahoo Elemnt ACE
 
 The **Wahoo Elemnt ACE** has the following setup of the directory structure:
 
 * In the toplevel directory **`routes`** the planned activities has be stored in GPX file format
 * In the toplevel directory **`exports`** the Wahoo Elemnt ACE stores the realized activities files in FIT file format
 
-**JSON File `QmsMtpDevice.json`**
+`QmsMtpDevice.json`
 
 ```
 {
