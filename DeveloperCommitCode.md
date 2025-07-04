@@ -316,7 +316,7 @@ $ git log
 >     Rewrite the complete section to fit GitHub/Git
 >
 > commit a38496e7ed826329a1bf075d149e26a318a62aca (origin/master, origin/HEAD, master)
-> Author: Anne Miller <anne@myCompany>
+> Author: Anne Miller <anne@myCompany.com>
 > Date:   Wed Sep 18 10:06:34 2019 +0200
 >
 >     update download link
