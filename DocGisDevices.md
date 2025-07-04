@@ -30,7 +30,7 @@ QMapsShack supports GPS devices connected via USB:
 
 Before using your GPS device in QMapShack check the workspace setup for device support: 
 
-* select the main menu entry `Workspace - Setup workspace`,
+* select the main menu entry `Workspace - Setup workspace`
 * select the `Enable device support` option.
 
 ## Garmin additional memory card
@@ -94,7 +94,8 @@ Garmin's built-in specification file `GarminDevice.xml` will be read when the de
 
 For non-Garmin devices such as the Wahoo or Hammerhead, or even mobile phones, a JSON file named `QmsMtpDevice.json` has to be placed in the file system of the device to be listed in QMapShack. The JSON file has to be stored in the top level storage path of the device and it defines information about the internal path structure. QMapShack will read the JSON file and list it in the workspace.
 
-_Definition of the JSON file_ `QmsMtpDevice.json`
+_Definition of the JSON file_ `QmsMtpDevice.json`:
+
 * `Description`: The label of the device in the QMapshack workspace tree
 * `rootPath`: The common root path of all import and export paths
 * `exportsPaths`: One or more paths to define the directories where QMapShack will store projects as GPX files **to** the device. The paths must be defined as JSON array of comma separated strings `[... , ...]`. All paths must be relative to the `rootPath`
