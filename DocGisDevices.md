@@ -35,11 +35,11 @@ Before using your GPS device in QMapShack check the workspace setup for device s
 
 ## Garmin additional memory card
 
-If you want to connect see the SD memory card of a Garmin device you have to copy the file `GarminDevice.xml` from the internal _Garmin_ folder to the _Garmin_ folder on your SD memory card.
+If you want to see the SD memory card of a Garmin device you have to copy the file `GarminDevice.xml` from the internal _Garmin_ folder to the _Garmin_ folder on your SD memory card.
 
 ## USB mass storage specific
 
-QMapShack supports data exchange with several GPS outdoor devices based on mass storage mode. All "classic" Garmin devices will do. And all devices based on the CompeGPS software TwoNav, that are accessible by mass storage. Newer devices are supported mainly by the USB MTP protocol.
+QMapShack supports data exchange with several GPS outdoor devices based on mass storage mode. All "classic" Garmin devices will do. And all devices based on the CompeGPS software TwoNav, that are accessible by mass storage. Newer Garmin devices are supported by the USB MTP protocol.
 
 **Linux:** Make sure you have installed the UDisks2 package.
 
@@ -54,7 +54,7 @@ QMapShack supports data exchange with several GPS outdoor devices based on mass 
 
 ### Specific to Garmin GPSmap 60CSx and similar devices
 
-If the following `GarminDevice.xml` file is copied to the _Garmin_ folder of the SD memory card then the QMapShacks projects can be stored to the memory card of the device.
+If the following `GarminDevice.xml` file is copied to the _Garmin_ folder of the SD memory card  QMapShack store projects on the memory card of the device.
 
 ```
 <?xml version="1.0" encoding="UTF-8"?>
@@ -88,12 +88,11 @@ With versions **larger** than 1.17.1 QMapShack supports MTP devices for Linux GN
 
 ### Garmin devices based on MTP
 
-Garmins built-in specification file `GarminDevice.xml` will be read when the devices is connected by USB MTP and the device will by shown as an item in the QMapshack workspace tree.
+Garmin's built-in specification file `GarminDevice.xml` will be read when the devices is connected via USB MTP and the device will by listed in the QMapshack workspace tree.
 
 ### Generic devices based on MTP
 
-For non-Garmin devices such as the Wahoo or Hammerhead, or even mobile phones, a JSON file named `QmsMtpDevice.json` has to be provided required to list the device in QMapShack. The JSON file has to be stored in the top level storage path of the device and it defines information about the internal path structure.
-QMapShack will read the JSON file after connecting the device via USB MTP and list it in the workspace.
+For non-Garmin devices such as the Wahoo or Hammerhead, or even mobile phones, a JSON file named `QmsMtpDevice.json` has to be placed in the file system of the device to be listed in QMapShack. The JSON file has to be stored in the top level storage path of the device and it defines information about the internal path structure. QMapShack will read the JSON file and list it in the workspace.
 
 _Definition of the JSON file_ `QmsMtpDevice.json`
 * `Description`: The label of the device in the QMapshack workspace tree
