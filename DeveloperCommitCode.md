@@ -182,7 +182,7 @@ You might fork a project in order to propose changes to the upstream, or origina
         > Switched to branch 'dev'
 
 
-5. Merge the changes from `upstream/dev` into your local `dev` branch. This brings your fork's `dev` branch into sync with the upstream repository, without losing your local changes.
+5. Merge the changes from the upstream repository branch `upstream/dev` into your local `dev` branch. This brings your fork's `dev` branch into sync with the upstream `dev` branch. Within the development process for QMapShack it is forbidden to commit changes to to your local `dev` and `master` branch. So you should have no changes in your local `dev` branch compared to your previous merge. With the default settings of git this lead to a `Fast-forward` merge.
 
         $ git merge upstream/dev
         > Updating a422352..5fdff0f
@@ -193,13 +193,22 @@ You might fork a project in order to propose changes to the upstream, or origina
         >  delete mode 100644 README
         >  create mode 100644 README.md
 
-6. If your local branch didn't have any unique commits, Git will instead perform a "fast-forward":
+6. Check your commit history before open a new branch to commit code for bug fixing or providing new features. **Note:** It is important that the branches `dev`, `upstream/dev`, `origin/dev` and the references `HEAD`, `upstream/HEAD`, `origin/HEAD` refer to to same last commit!
 
-        $ git merge upstream/dev
-        > Updating 34e91da..16c56ad
-        > Fast-forward
-        >  README.md                 |    5 +++--
-        >  1 file changed, 3 insertions(+), 2 deletions(-)
+        $ git checkout dev
+        $ git log
+        > commit 6013ef22a06074edb2a2173fe286916650f97899 (HEAD -> dev, upstream/dev, upstream/HEAD, origin/dev, origin/HEAD)
+        > Author: Ben Smith <ben@myCompany.com>
+        > Date:   Wed Sep 18 10:15:45 2019 +0200
+
+        >     [QMS-68] Fix device icon shown in workspace tree
+
+7. Troubleshooting in case something went wrong with the commit history of your `dev` and/or your remote `origin/dev` branch. This will synchronize your local `dev` and `origin/dev` branch with the upstream repository branch `upstream/dev`. It is assumed that there is no collaboration with other teammates on your fork repository! So that the git command `git push --force-with-lease` can be performed without danger.
+
+        $ git checkout dev
+        $ git fetch upstream
+        $ git reset --hard upstream/dev
+        $ git push --force-with-lease
 
 ### Open a new branch
 
@@ -293,13 +302,13 @@ A much more sophisticated method is to use interactive `rebase`. Simply commit y
 ```sh
 $ git log
 > commit 8291d32ed5b37a6c1ededef876e7496f5ad85d06 (HEAD -> dev_guide)
-> Author: Oliver Eichler <oliver.eichler@dspsolutions.de>
+> Author: Ben Smith <ben@myCompany.com>
 > Date:   Wed Sep 18 17:30:30 2019 +0200
 >
 >     -
 >
 > commit a2d7bd6419b1e72c0825a3ddb3704b6a1a338a33
-> Author: Oliver Eichler <oliver.eichler@dspsolutions.de>
+> Author: Ben Smith <ben@myCompany.com>
 > Date:   Wed Sep 18 17:30:19 2019 +0200
 >
 >     Update developer guide for code commits
@@ -307,7 +316,7 @@ $ git log
 >     Rewrite the complete section to fit GitHub/Git
 >
 > commit a38496e7ed826329a1bf075d149e26a318a62aca (origin/master, origin/HEAD, master)
-> Author: wthaem <k-w.thaemelt@vodafone.de>
+> Author: Anne Miller <anne@myCompany>
 > Date:   Wed Sep 18 10:06:34 2019 +0200
 >
 >     update download link
