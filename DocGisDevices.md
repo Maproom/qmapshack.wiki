@@ -88,7 +88,7 @@ With versions **larger** than 1.17.1 QMapShack supports MTP devices for Linux GN
 
 ### Garmin devices based on MTP
 
-Garmin's built-in specification file `GarminDevice.xml` will be read when the devices is connected via USB MTP and the device will by listed in the QMapshack workspace tree.
+Garmin's built-in specification file `GarminDevice.xml` will be read when the device is connected via USB MTP and the device will by listed in the QMapshack workspace tree.
 
 ### Generic devices based on MTP
 
