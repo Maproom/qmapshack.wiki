@@ -489,8 +489,8 @@ _The symbol_ " ⊞ " _is used as a separator in the case that several links belo
 ## F
 
 
-**Fedora, install QMS with PROJ 8**
-:  [Fedora 33](BuildFedoraPROJ8 "Fedora 33")
+**Fedora, build and install QMS on Fedora**
+:  [Fedora](BuildFedoraPROJ8 "Fedora")
 
 **Filter, change speed**
 :  [Change speed](DocGisItemsTrkFilters#user-content-change-speed "Change speed")
@@ -697,7 +697,7 @@ _The symbol_ " ⊞ " _is used as a separator in the case that several links belo
 :  [WMTS configuration for French IGN maps](DocMapsTipsOnline#user-content-wmts-configuration-for-french-ign-maps "WMTS configuration for French IGN maps")
 
 **Install, on Fedora**
-:  [Fedora 33](BuildFedoraPROJ8 "Fedora 33")
+:  [Fedora](BuildFedoraPROJ8 "Fedora")
 
 **Install, on Linux Mint**
 :  [Linux Mint 20.1](BuildLinuxMintPROJ8 "Linux Mint 20.1")
