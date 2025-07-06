@@ -614,10 +614,10 @@ _The symbol_ " ⊞ " _is used as a separator in the case that several links belo
 :  [GPS devices](DocGisItems#user-content-gps-devices "GPS devices")
 
 **GPS device, automatic synchronization**
-:  [General description](DocGisDevices#handling-in-qmapshack "Handling in QMapShack")
+:  [Handling in QMapShack](DocGisDevices#handling-in-qmapshack "Handling in QMapShack")
 
 **GPS device, copy from/to**
-:  [General description](DocGisDevices#handling-in-qmapshack "Handling in QMapShack")
+:  [Handling in QMapShack](DocGisDevices#handling-in-qmapshack "Handling in QMapShack")
 
 **GPS device, setup**
 :  [Workspace setup](AdvSetup#user-content-workspace-setup "Workspace setup")
@@ -626,7 +626,7 @@ _The symbol_ " ⊞ " _is used as a separator in the case that several links belo
 :  [How to access data from legacy Garmin devices?](DocFaqHandling#user-content-how-to-access-data-from-legacy-garmin-devices "How to access data from legacy Garmin devices?") ⊞ [Remark about Garmin GPSmap 60CSx and similar devices](DocGisDevices#specific-to-garmin-gpsmap-60csx-and-similar-devices "Specific to Garmin GPSmap 60CSx and similar devices")
 
 **GPS device, use of**
-:  [General description](DocGisDevices#handling-in-qmapshack "Handling in QMapShack")
+:  [Handling in QMapShack](DocGisDevices#handling-in-qmapshack "Handling in QMapShack")
 
 **GPS tether, realtime data**
 :  [GPS Tether on Android smartphones](DocRealtime#user-content-gps-tether-on-android-smartphones "GPS Tether on Android smartphones")
@@ -2024,7 +2024,7 @@ _The symbol_ " ⊞ " _is used as a separator in the case that several links belo
 :  [Database](DocGisDatabase "Database")
 
 **Workspace, automatic synchronization with device**
-:  [General description](DocGisDevices#handling-in-qmapshack "Handling in QMapShack")
+:  [Handling in QMapShack](DocGisDevices#handling-in-qmapshack "Handling in QMapShack")
 
 **Workspace, data view**
 :  [Data view](DocHandleGpxFiles#user-content-data-view "Data view")
