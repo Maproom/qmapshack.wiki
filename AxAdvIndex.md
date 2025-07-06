@@ -130,7 +130,9 @@ _The symbol_ " ⊞ " _is used as a separator in the case that several links belo
 :  [Windows with VisualStudio 2017](BuildWindowsVisualStudio "Windows with VisualStudio 2017")
 
 **Connect GPS Device, By USB Mass Storage**
-:  [USB Mass Storage](DocGisDevices#usb-mass-storage-specific "USB Mass Storage") ⊞ [Garmin](DocGisDevices#DocGisDevices#usb-mass-storage-specific "Garmin") ⊞ [TwoNav](DocGisDevices#DocGisDevices#usb-mass-storage-specific "TwoNav")
+:  [USB Mass Storage](DocGisDevices#usb-mass-storage-specific "USB Mass Storage") ⊞ [Garmin](#DocGisDevices#usb-mass-storage-specific "Garmin") ⊞ [TwoNav](DocGisDevices#usb-mass-storage-specific "TwoNav")
+
+https://github.com/Maproom/qmapshack/wiki/DocGisDevices#usb-mass-storage-specific
 
 **Connect GPS Device, By USB Media Transfer Protocol (MTP)**
 :  [USB MTP](DocGisDevices#usb-mtp-specific "USB MTP") ⊞ [Example Mobile Phone](DocGisDevices#example-i-connect-a-mobile-phone-google-pixel-6a "Mobile Phone")  ⊞ [Example Wahoo Element ACE](DocGisDevices#example-ii-connect-a-gps-device-wahoo-elemnt-ace "Example Wahoo Element ACE") 
