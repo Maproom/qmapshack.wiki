@@ -15,7 +15,7 @@
 **Status of `2025-07-06`**
 
 QMapShack version `1.18.0` is available. QMapShack.AppImages are still referring to QMapShack version `1.17.1`.
-New QMapShack.AppImage will be build as soon there is progress in the development of version `1.18.0`.
+New QMapShack.AppImages will be build as soon there is progress in the development based on version `1.18.0`.
 
 ## Install QMapShack.AppImage 
 
