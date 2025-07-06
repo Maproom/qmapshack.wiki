@@ -75,18 +75,18 @@ Refer to your distribution's manual on how to install packages using the package
 
 To compile QMapShack, you need to have installed:
 
-* [Qt5](https://www.qt.io/) (at least 5.8)
-* [GDAL](https://gdal.org/)
-* [Proj4](https://proj.org/) (at least 8.2.0)
+* [Qt6](https://www.qt.io/) (>= 6.8)
+* [GDAL](https://gdal.org/) (>= 3.0)
+* [Proj4](https://proj.org/) (>= 9.0.0)
 * [Routino](http://www.routino.org/) (at least 3.1)
-* [QuaZip](http://quazip.sourceforge.net/index.html)
+* [QuaZip](https://github.com/stachenov/quazip) (for Qt6)
 * CMake/Make
 * a C++ compiler (supporting C++11)
 
 Prefer installing those dependencies via the distribution's package system.
 You also need to **install the development packages** to build QMapShack
 
-Additional instructions about how to install can be foundf
+Additional instructions about how to install can be found:
 
 * for QMapShack versions < 1.16.0:
     * [here](Ubuntu-14.04-HowTo) for Ubuntu-14-04,
