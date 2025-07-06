@@ -49,11 +49,8 @@ _The symbol_ " ⊞ " _is used as a separator in the case that several links belo
 **AIS data, realtime vessel positions**
 :  [AIS vessel positions](DocRealtime#user-content-ais-vessel-positions "AIS vessel positions")
 
-**AppImage, build for Linux**
-:  [Build AppImage for QMapShack](DocQMSAppImage#user-content-build-appimage-for-qmapshack "Build AppImage for QMapShack")
-
-**AppImage, for QMS**
-:  [QMapShack AppImages for some Linux versions](DocQMSAppImage "QMapShack AppImages for some Linux versions")
+**AppImages, for Linux**
+:  [AppImages for QMapShack](DocQMSAppImage#qmapshackappimage "AppImages for QMapShack")
 
 **ArcGIS, accessed with TMS**
 :  [Use ArcGIS server as TMS server](DocMapsTipsOnline#user-content-use-arcgis-server-as-tms-server "Use ArcGIS server as TMS server")
