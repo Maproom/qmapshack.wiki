@@ -129,6 +129,12 @@ _The symbol_ " ⊞ " _is used as a separator in the case that several links belo
 **Compilation, Windows VS 2017**
 :  [Windows with VisualStudio 2017](BuildWindowsVisualStudio "Windows with VisualStudio 2017")
 
+**Connect GPS Device, By USB Mass Storage**
+:  [USB Mass Storage](DocGisDevices#usb-mass-storage-specific "USB Mass Storage")
+
+**Connect GPS Device, By USB Media Transfer Protocol (MTP)**
+:  [USB MTP](DocGisDevices#usb-mtp-specific "USB MTP") ⊞ [Example Mobile Phone](DocGisDevices#example-i-connect-a-mobile-phone-google-pixel-6a "Mobile Phone")  ⊞ [Example Wahoo Element ACE](DocGisDevices#example-ii-connect-a-gps-device-wahoo-elemnt-ace "Example Wahoo Element ACE") 
+
 **Configuration, BRouter**
 :  [BRouter](DocGisItemsRouting#user-content-brouter "BRouter")
 
@@ -608,19 +614,19 @@ _The symbol_ " ⊞ " _is used as a separator in the case that several links belo
 :  [GPS devices](DocGisItems#user-content-gps-devices "GPS devices")
 
 **GPS device, automatic synchronization**
-:  [General description](DocGisDevices#user-content-general-description "General description")
+:  [General description](DocGisDevices#handling-in-qmapshack "Handling in QMapShack")
 
 **GPS device, copy from/to**
-:  [General description](DocGisDevices#user-content-general-description "General description")
+:  [General description](DocGisDevices#handling-in-qmapshack "Handling in QMapShack")
 
 **GPS device, setup**
 :  [Workspace setup](AdvSetup#user-content-workspace-setup "Workspace setup")
 
 **GPS device, use of legacy Garmin device**
-:  [How to access data from legacy Garmin devices?](DocFaqHandling#user-content-how-to-access-data-from-legacy-garmin-devices "How to access data from legacy Garmin devices?") ⊞ [Remark about Garmin GPSmap 60CSx and similar devices](DocGisDevices#user-content-remark-about-garmin-gpsmap-60csx-and-similar-devices "Remark about Garmin GPSmap 60CSx and similar devices")
+:  [How to access data from legacy Garmin devices?](DocFaqHandling#user-content-how-to-access-data-from-legacy-garmin-devices "How to access data from legacy Garmin devices?") ⊞ [Remark about Garmin GPSmap 60CSx and similar devices](DocGisDevices#specific-to-garmin-gpsmap-60csx-and-similar-devices "Specific to Garmin GPSmap 60CSx and similar devices")
 
 **GPS device, use of**
-:  [General description](DocGisDevices#user-content-general-description "General description")
+:  [General description](DocGisDevices#handling-in-qmapshack "Handling in QMapShack")
 
 **GPS tether, realtime data**
 :  [GPS Tether on Android smartphones](DocRealtime#user-content-gps-tether-on-android-smartphones "GPS Tether on Android smartphones")
@@ -1001,6 +1007,9 @@ _The symbol_ " ⊞ " _is used as a separator in the case that several links belo
 
 **Menu, Workspace**
 :  [Working with Projects](DocWorkingWithProjects "Working with Projects")
+
+**Mobile Phone, Google Pixel 6a**
+:  [Example to connect a Google Pixel 6a](DocGisDevices#example-i-connect-a-mobile-phone-google-pixel-6a "Example to connect a Google Pixel 6a")
 
 **Mouse, flip mouse wheel**
 :  [Workspace](DocControlMapDem#user-content-workspace "Workspace")
@@ -1885,6 +1894,9 @@ _The symbol_ " ⊞ " _is used as a separator in the case that several links belo
 ## W
 
 
+**Wahoo, Elemnt ACE**
+:  [Example to connect a Wahoo Element ACE](DocGisDevices#example-ii-connect-a-gps-device-wahoo-elemnt-ace "Example to connect a Wahoo Element ACE") 
+
 **Waypoint, and POI**
 :  [Points of interest (POI)](DocGisItemsPOI "-")
 
@@ -2012,7 +2024,7 @@ _The symbol_ " ⊞ " _is used as a separator in the case that several links belo
 :  [Database](DocGisDatabase "Database")
 
 **Workspace, automatic synchronization with device**
-:  [General description](DocGisDevices#user-content-general-description "General description")
+:  [General description](DocGisDevices#handling-in-qmapshack "Handling in QMapShack")
 
 **Workspace, data view**
 :  [Data view](DocHandleGpxFiles#user-content-data-view "Data view")
