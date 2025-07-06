@@ -80,8 +80,8 @@ Planning:
 
 GPS Devices:
 
-* Support for newer Garmin devices
-* Support for TwoNav devices
+* Support for Garmin and TwoNav devices based on USB mass storage
+* Support for Garmin and Generic devices based on USB Media Transfer Protocol
 * Project oriented data organization on devices
 * Synchronize your project with a group of devices attached 
 
