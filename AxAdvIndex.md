@@ -130,7 +130,7 @@ _The symbol_ " ⊞ " _is used as a separator in the case that several links belo
 :  [Windows with VisualStudio 2017](BuildWindowsVisualStudio "Windows with VisualStudio 2017")
 
 **Connect GPS Device, By USB Mass Storage**
-:  [USB Mass Storage](DocGisDevices#usb-mass-storage-specific "USB Mass Storage")
+:  [USB Mass Storage](DocGisDevices#usb-mass-storage-specific "USB Mass Storage") ⊞ [Garmin](DocGisDevices#DocGisDevices#usb-mass-storage-specific "Garmin") ⊞ [TwoNav](DocGisDevices#DocGisDevices#usb-mass-storage-specific "TwoNav")
 
 **Connect GPS Device, By USB Media Transfer Protocol (MTP)**
 :  [USB MTP](DocGisDevices#usb-mtp-specific "USB MTP") ⊞ [Example Mobile Phone](DocGisDevices#example-i-connect-a-mobile-phone-google-pixel-6a "Mobile Phone")  ⊞ [Example Wahoo Element ACE](DocGisDevices#example-ii-connect-a-gps-device-wahoo-elemnt-ace "Example Wahoo Element ACE") 
@@ -623,7 +623,7 @@ _The symbol_ " ⊞ " _is used as a separator in the case that several links belo
 :  [Workspace setup](AdvSetup#user-content-workspace-setup "Workspace setup")
 
 **GPS device, use of legacy Garmin device**
-:  [How to access data from legacy Garmin devices?](DocFaqHandling#user-content-how-to-access-data-from-legacy-garmin-devices "How to access data from legacy Garmin devices?") ⊞ [Remark about Garmin GPSmap 60CSx and similar devices](DocGisDevices#specific-to-garmin-gpsmap-60csx-and-similar-devices "Specific to Garmin GPSmap 60CSx and similar devices")
+:  [How to access data from legacy Garmin devices?](DocFaqHandling#user-content-how-to-access-data-from-legacy-garmin-devices "How to access data from legacy Garmin devices?") ⊞ [Specific to Garmin GPSmap 60CSx and similar devices](DocGisDevices#specific-to-garmin-gpsmap-60csx-and-similar-devices "Specific to Garmin GPSmap 60CSx and similar devices")
 
 **GPS device, use of**
 :  [Handling in QMapShack](DocGisDevices#handling-in-qmapshack "Handling in QMapShack")
