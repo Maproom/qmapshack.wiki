@@ -3,153 +3,184 @@
 
 ***Table of contents***
 
-* [Compile and build QMapShack with PROJ 8 for Fedora 33](#user-content-compile-and-build-qmapshack-with-proj-8-for-fedora-33)
-    * [Install needed packages](#user-content-install-needed-packages)
-    * [Install PROJ version 8](#user-content-install-proj-version-8)
-    * [Install GDAL](#user-content-install-gdal)
-    * [Install QUAZIP](#user-content-install-quazip)
-    * [Install Routino](#user-content-install-routino)
-    * [Install QMapShack](#user-content-install-qmapshack)
-    * [Run QMapShack](#user-content-run-qmapshack)
-    
+* [QMapShack installation for Fedora 42](#qmapshack-installation-for-fedora-42)
+    * [Status](#status)
+    * [Installation from official Fedora repository](#installation-from-official-fedora-repository)
+    * [Self compiling](#self-compiling)
+        * [Installation of needed packages](#installation-of-needed-packages)
+        * [Compilation of Routino Version 3.4.3](#compilation-of-routino-version-343)
+        * [Initial compilation](#initial-compilation)
+           * [Clone the repository](#clone-the-repository)
+           * [Optional checkout](#optional-checkout)
+            * [Build and install](#build-and-install)
+        * [Update compilation](#update-compilation)
+    * [Setup a development environment using Qt Creator](#setup-a-development-environment-using-qt-creator)
+        * [Install Qt Creator](#install-qt-creator)
+        * [Create a project for QMapShack](#create-a-project-for-qmapshack)
+        * [Setup for each build environment](#setup-for-each-build-environment)
+        * [Install in system environment](#install-in-system-environment)
+
 * * * * * * * * * * 
 
+# QMapShack installation for Fedora 42
+
+## Status
+* Last update from `2025-07-06`
+* Based on [QMapShack Version V_1.18.0](https://github.com/Maproom/qmapshack/releases/tag/V_1.18.0)
+* Tested with [Fedora Linux 42, GNOME 48, Wayland](https://fedoraproject.org/workstation)
+* Tested with [Fedora Linux 42, KDE Plasma Desktop 6.4.2, Wayland](https://fedoraproject.org/kde)
+
+## Installation from official Fedora repository
+An official Fedora QMapshack package is available in the Fedora repository.
+
+**This is the preferred method for all users who only intend to use the latest official version of QMapShack.**
+
+```
+sudo dnf install qmapshack
+```
+
+**Note:** As status of `2025-07-06` the official release is still `V_1.17.1`. Please give the package maintainer the time they need to update it to `V_1.18.0`.
+
+## Self compiling
+Use it when:
+* There is something wrong with the official QMapShack Fedora package
+* Or you would like to test or use the latest developments of QMapShack
+
+### Installation of needed packages
+```
+sudo dnf upgrade
+sudo reboot
+
+sudo dnf group install c-development development-tools
+sudo dnf install cmake qt6-qtbase-devel qt6-qttools-devel qt6-qtwebengine-devel gdal-devel proj-devel bzip2-devel quazip-qt6-devel
+sudo reboot
+```
+
+### Compilation of Routino Version 3.4.3
+```
+mkdir ~/GPS
+cd ~/GPS
+svn co http://routino.org/svn/trunk routino
+cd routino
+make -j$(nproc)
+sudo make libdir=/usr/local/lib64 install
+cd
+```
+
+### Initial compilation
+Based on the latest development commits, see [QMapShack dev commits](https://github.com/Maproom/qmapshack/commits/dev/).
+
+#### Clone the repository
+```
+cd ~/GPS
+git clone https://github.com/Maproom/qmapshack.git
+```
+
+#### Optional checkout
+To build based on a dedicated commit or tag.
+```
+cd qmapshack
+git log
+git checkout <tag or commit>
+cd ..
+```
+
+**Examples for the git checkout**
+
+_Compile based on tag_
+```
+git checkout V_1.18.0
+```
+_Compile based on dedicated commit, first 7 digits of hash are sufficient_
+```
+git checkout 3bb32a7
+```
+_Compile based on latest commit from development branch `dev`_
+```
+git checkout dev
+```
+
+#### Build and install
+```
+mkdir build
+cd build
+cmake ../qmapshack
+make -j$(nproc)
+sudo make install
+cd
+```
+
+### Update compilation
+Use it when there are new development commits available, see [QMapShack dev commits](https://github.com/Maproom/qmapshack/commits/dev/).
+
+```
+cd ~/GPS/qmapshack
+git pull
+```
+_To checkout based on a dedicated commit or tag, see above_.
+```
+cd ../build
+make -j$(nproc)
+sudo make install
+cd
+cd ~/GPS/qmapshack
+```
+
+## Setup a development environment using Qt Creator
+Use it when:
+* You would like to extend QMapsShack by coding your own individual features
+* Or you would like to contribute code (bug fixing or new features) to QMapshack, [see DeveloperCommitCode wiki page](https://github.com/Maproom/qmapshack/wiki/DeveloperCommitCode)
 
 
-# Compile and build QMapShack with PROJ 8 for Fedora 33 
+### Install Qt Creator
 
-***QMapShack versions beyond version 1.15.2 will use PROJ version 8. This requires some changes in the QMS build procedure. This page is an early release of the description of these changes. It can be used to build current QMS development versions.***
+```
+sudo dnf install qt-creator
+```
 
-**Preliminary remark:** The described installation procedure is based on an X11 display server. Switching from a Wayland display server (the default on Fedora 33) can be done during the login process (lower right gear on the login screen).
+Start Qt Creator by using the GUI or from terminal: `qtcreator`
 
+### Create a project for QMapShack
+The installation process for a QMapShack compilation should already have been carried out as described above.
 
-**Warnings and hints:** 
+**`Welcome > Open Project...`**
+* Open the file: `~/GPS/qmapshack/CMakeLists.txt`
 
-* GDAL version 3.x now depends on PROJ. Therefore, don't change the described installation sequence of packages.
-* If there are older versions of the used libraries on your system, remove them completely first.
-* Don't change the advised directory settings.
+**`Configure Project > Set up two build environments`**
+* Debug
+   * Change Path to: `~/GPS/build_Desktop-Debug`
+* Release with Debug Information
+   * Change Path to: `~GPS/build_Desktop-RelWithDebInfo`
+* Uncheck the build environments that are not required
+* `Configure`
 
-## Install needed packages
+### Setup for each build environment
 
-1. Run
+**`Projects > Build & Run > Desktop > Build`**
 
-        sudo dnf upgrade
-        
-        sudo dnf groupinstall "Development Tools" "Development Libraries"
-        
-        sudo dnf install qt5-linguist qt5-qttools-static qt5-qtwebengine-devel libjpeg-turbo-devel alglib-devel gdal-devel libtiff-devel libsq3-devel qt-creator
-        
-        mkdir ~/GPS
-            
-## Install PROJ version 8
+* Section **CMake**
+  * QML debugging and profiling: `Disable`
+  * Filter `Translation`
+    * Set UPDATE_TRANSLATION `OFF`
+* Section **Build Steps**
+  * CMake arguments: `j$(nproc)` (or jn, for a specific number "n" of processor to use for compilation, ex. j4) 
 
-1. Assume, that the [current PROJ release][PROJDownl] is 8.0.0 (otherwise change the version number in the following lines!)
-1. Download 
+**`Build & Run > Desktop > Run`**
 
-        cd ~/GPS
-        wget https://download.osgeo.org/proj/proj-8.0.0.tar.gz
-        tar xzvf proj-8.0.0.tar.gz
+* Section **Run**
+  * Command line arguments: `-d`
+* Section **Debugger settings**
+  * QML debugger: `Disable`
 
-        cd proj-8.0.0
-        mkdir build
-        cd build
-        
-1. Build and install        
+**Now you can code, build, test and debug...**
 
-        ccmake .. -DCMAKE_INSTALL_PREFIX=/usr
-
-    If the `ccmake` run stops, press `c` (maybe, several times) and then `g`.
-
-        cmake --build . -j2
-        sudo cmake --build . --target install
-        
-*Note:* The parameter `j2` defines the number of simultaneously running jobs when building the code. You can increase this parameter to the value of the optimal compilation speed depending on your CPU (`-j3, -j4`, ...).        
-
-## Install GDAL
-
-*Note:* Please be patient. The building process will take some time. Depending on your hardware settings it may take 1-2 hours.
-
-1. Download
-
-        cd ~/GPS
-        wget https://github.com/OSGeo/gdal/releases/download/v3.2.2/gdal-3.2.2.tar.gz
-        tar xvzf gdal-3.2.2.tar.gz
-        cd gdal-3.2.2
-        
-1. Build and install
-
-        ./configure --prefix=/usr
-        make -j2
-        sudo make install
-
-## Install QUAZIP
-
-1. Assume, that the [current QUAZIP release][QuazipDownl] is 1.1  (otherwise change the version number in the following lines!)
-1. Download
-
-        cd ~/GPS
-        wget https://github.com/stachenov/quazip/archive/refs/tags/v1.1.tar.gz
-        tar xvzf v1.1.tar.gz
-
-        cd quazip-1.1
-        mkdir build
-        cd build
-
-1. Build and install
-
-        ccmake .. -DCMAKE_INSTALL_PREFIX=/usr
-
-    If the `ccmake` run stops, press `c` (maybe, several times) and then `g`.
-
-        cmake --build . -j2
-        sudo cmake --build . --target install
-
-## Install Routino
-
-1. Download
-
-        cd ~/GPS
-        svn co http://routino.org/svn/trunk routino
-        cd routino
-
-1. Edit `Makefile.conf`:
-    1. Line 48: set to `prefix=/usr`
-    1. Line 51: set to `libdir=$(prefix)/lib64
-
-1. Build and install
-
-        make -j2
-        sudo make install
-
-## Install QMapShack
-
-1. Download
-
-        cd ~/GPS
-        git clone https://github.com/Maproom/qmapshack.git QMapShack
-        mkdir build_QMapShack
-        cd build_QMapShack
-        
-1. Build and install        
-        
-        ccmake ../QMapShack -DCMAKE_INSTALL_PREFIX=/usr
-
-    If the `ccmake` run stops, press `c` (maybe, several times) and then `g`
-    
-1. Run
-    
-        make -j2
-        sudo make install
-
-## Run QMapShack
-
-1. Run
-
-        qmapshack
-
-
-[PROJDownl]:   https://proj.org/download.html       "PROJ download page"
-[QuazipDownl]: https://github.com/stachenov/quazip  "Quazip download"
+### Install in system environment
+To install a release build into your system environment.
+```
+cd ~/GPS/build_Desktop-RelWithDebInfo
+make -j$(nproc)
+sudo make install
+```
 
 - - -
 [Prev](BuildLinuxMintPROJ8) (Linux Mint 20.1) | [Home](Home) | [Manual](DocMain) | [Index](AxAdvIndex) | [Top](#) | (OSX) [Next](BuildOSX)
