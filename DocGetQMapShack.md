@@ -95,9 +95,9 @@ Additional instructions about how to install can be foundf
 * QMapShack version >= 1.16.0:
     * [here](BuildUbuntuPROJ8) for Ubuntu version < 22.04,
     * [here](BuildUbuntu22-04) for Ubuntu version 22.04,
-    * [here](BuildLinuxMintPROJ8) for Linux Mint 20.1.
-    * [here](BuildFedoraPROJ8) for Fedora 33.
-
+    * [here](BuildLinuxMintPROJ8) for Linux Mint 20.1,
+* QMapShack version >= 1.18.0:
+    * [here](BuildFedoraPROJ8) for Fedora.
 
 #### Obtaining the Source
 
