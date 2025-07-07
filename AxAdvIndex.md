@@ -1,9 +1,10 @@
-[Prev](AxGlossary) (Glossary) | [Home](Home) | [Manual](DocMain) | [Index](AxAdvIndex) | () Next
-- - -
 
 # Index
 
  
+    
+___Attention: this page is automatically created! Don't edit!___    
+    
 _Each entry of this page consists of the name of the index entry in a separate line in the form_
 
 "__**IndexName, subindexname**__"
@@ -49,8 +50,8 @@ _The symbol_ " ⊞ " _is used as a separator in the case that several links belo
 **AIS data, realtime vessel positions**
 :  [AIS vessel positions](DocRealtime#user-content-ais-vessel-positions "AIS vessel positions")
 
-**AppImages, for Linux**
-:  [AppImages for QMapShack](DocQMSAppImage#qmapshackappimage "AppImages for QMapShack")
+**AppImage, for Linux**
+:  [Build QMapShack.AppImage](DocQMSAppImage#user-content-build-qmapshackappimage "Build QMapShack.AppImage")
 
 **ArcGIS, accessed with TMS**
 :  [Use ArcGIS server as TMS server](DocMapsTipsOnline#user-content-use-arcgis-server-as-tms-server "Use ArcGIS server as TMS server")
@@ -126,12 +127,6 @@ _The symbol_ " ⊞ " _is used as a separator in the case that several links belo
 **Compilation, Windows VS 2017**
 :  [Windows with VisualStudio 2017](BuildWindowsVisualStudio "Windows with VisualStudio 2017")
 
-**Connect GPS Device, By USB Mass Storage**
-:  [USB Mass Storage](DocGisDevices#usb-mass-storage-specific "USB Mass Storage") ⊞ [Garmin](#DocGisDevices#usb-mass-storage-specific "Garmin") ⊞ [TwoNav](DocGisDevices#usb-mass-storage-specific "TwoNav")
-
-**Connect GPS Device, By USB Media Transfer Protocol (MTP)**
-:  [USB MTP](DocGisDevices#usb-mtp-specific "USB MTP") ⊞ [Garmin](DocGisDevices#garmin-devices-based-on-mtp "Garmin") ⊞ [Example Mobile Phone](DocGisDevices#example-i-connect-a-mobile-phone-google-pixel-6a "Mobile Phone")  ⊞ [Example Wahoo Element ACE](DocGisDevices#example-ii-connect-a-gps-device-wahoo-elemnt-ace "Example Wahoo Element ACE") 
-
 **Configuration, BRouter**
 :  [BRouter](DocGisItemsRouting#user-content-brouter "BRouter")
 
@@ -149,6 +144,27 @@ _The symbol_ " ⊞ " _is used as a separator in the case that several links belo
 
 **Configuration, used files for**
 :  [Where does QMS save setup, configuration, and other information?](DocFaqConfig#user-content-where-does-qms-save-setup-configuration-and-other-information "Where does QMS save setup, configuration, and other information?")
+
+**Connect GPS Device, by USB mass storage**
+:  [USB mass storage specific](DocGisDevices#user-content-usb-mass-storage-specific "USB mass storage specific")
+
+**Connect GPS Device, by USB Media Transfer Protocol (MTP)**
+:  [USB MTP specific](DocGisDevices#user-content-usb-mtp-specific "USB MTP specific")
+
+**Connect GPS Device, Garmin mass storage device**
+:  [USB mass storage specific](DocGisDevices#user-content-usb-mass-storage-specific "USB mass storage specific")
+
+**Connect GPS Device, Garmin MTP device**
+:  [Garmin devices based on MTP](DocGisDevices#user-content-garmin-devices-based-on-mtp "Garmin devices based on MTP")
+
+**Connect GPS Device, mobile phone Google Pixel 6a**
+:  [Example I: Connect a mobile phone Google Pixel 6a](DocGisDevices#user-content-example-i-connect-a-mobile-phone-google-pixel-6a "Example I: Connect a mobile phone Google Pixel 6a")
+
+**Connect GPS Device, TwoNav mass storage device**
+:  [USB mass storage specific](DocGisDevices#user-content-usb-mass-storage-specific "USB mass storage specific")
+
+**Connect GPS Device, Wahoo Element ACE**
+:  [Example II: Connect a GPS device Wahoo Element ACE](DocGisDevices#user-content-example-ii-connect-a-gps-device-wahoo-element-ace "Example II: Connect a GPS device Wahoo Element ACE")
 
 **Contour lines, from Garmin IMG**
 :  [Contour line vector map in Garmin IMG format](DocMapsTipsRasterDEM#user-content-contour-line-vector-map-in-garmin-img-format "Contour line vector map in Garmin IMG format")
@@ -611,19 +627,19 @@ _The symbol_ " ⊞ " _is used as a separator in the case that several links belo
 :  [GPS devices](DocGisItems#user-content-gps-devices "GPS devices")
 
 **GPS device, automatic synchronization**
-:  [Handling in QMapShack](DocGisDevices#handling-in-qmapshack "Handling in QMapShack")
+:  [Handling in QMapShack](DocGisDevices#user-content-handling-in-qmapshack "Handling in QMapShack")
 
 **GPS device, copy from/to**
-:  [Handling in QMapShack](DocGisDevices#handling-in-qmapshack "Handling in QMapShack")
+:  [Handling in QMapShack](DocGisDevices#user-content-handling-in-qmapshack "Handling in QMapShack")
 
 **GPS device, setup**
 :  [Workspace setup](AdvSetup#user-content-workspace-setup "Workspace setup")
 
 **GPS device, use of legacy Garmin device**
-:  [How to access data from legacy Garmin devices?](DocFaqHandling#user-content-how-to-access-data-from-legacy-garmin-devices "How to access data from legacy Garmin devices?") ⊞ [Specific to Garmin GPSmap 60CSx and similar devices](DocGisDevices#specific-to-garmin-gpsmap-60csx-and-similar-devices "Specific to Garmin GPSmap 60CSx and similar devices")
+:  [Handling in QMapShack](DocGisDevices#user-content-handling-in-qmapshack "Handling in QMapShack") ⊞ [How to access data from legacy Garmin devices?](DocFaqHandling#user-content-how-to-access-data-from-legacy-garmin-devices "How to access data from legacy Garmin devices?") ⊞ [Specific to Garmin GPSmap 60CSx and similar devices](DocGisDevices#user-content-specific-to-garmin-gpsmap-60csx-and-similar-devices "Specific to Garmin GPSmap 60CSx and similar devices")
 
 **GPS device, use of**
-:  [Handling in QMapShack](DocGisDevices#handling-in-qmapshack "Handling in QMapShack")
+:  [Handling in QMapShack](DocGisDevices#user-content-handling-in-qmapshack "Handling in QMapShack")
 
 **GPS tether, realtime data**
 :  [GPS Tether on Android smartphones](DocRealtime#user-content-gps-tether-on-android-smartphones "GPS Tether on Android smartphones")
@@ -724,7 +740,7 @@ _The symbol_ " ⊞ " _is used as a separator in the case that several links belo
 :  [Installing Raster Maps or DEM Data](DocInstallMapDem#user-content-installing-raster-maps-or-dem-data "Installing Raster Maps or DEM Data")
 
 **Installation, using AppImage**
-:  [Install QMapShack](DocQMSAppImage#user-content-install-qmapshack "Install QMapShack")
+:  [Install QMapShack.AppImage](DocQMSAppImage#user-content-install-qmapshackappimage "Install QMapShack.AppImage")
 
 **Installation, Windows**
 :  [Windows with VisualStudio 2017](BuildWindowsVisualStudio "Windows with VisualStudio 2017") ⊞ [Windows](DocGetQMapShack#user-content-windows "Windows")
@@ -1006,7 +1022,7 @@ _The symbol_ " ⊞ " _is used as a separator in the case that several links belo
 :  [Working with Projects](DocWorkingWithProjects "Working with Projects")
 
 **Mobile Phone, Google Pixel 6a**
-:  [Example to connect a Google Pixel 6a](DocGisDevices#example-i-connect-a-mobile-phone-google-pixel-6a "Example to connect a Google Pixel 6a")
+:  [Example I: Connect a mobile phone Google Pixel 6a](DocGisDevices#user-content-example-i-connect-a-mobile-phone-google-pixel-6a "Example I: Connect a mobile phone Google Pixel 6a")
 
 **Mouse, flip mouse wheel**
 :  [Workspace](DocControlMapDem#user-content-workspace "Workspace")
@@ -1891,8 +1907,8 @@ _The symbol_ " ⊞ " _is used as a separator in the case that several links belo
 ## W
 
 
-**Wahoo, Elemnt ACE**
-:  [Example to connect a Wahoo Element ACE](DocGisDevices#example-ii-connect-a-gps-device-wahoo-elemnt-ace "Example to connect a Wahoo Element ACE") 
+**Wahoo, Element ACE**
+:  [Example II: Connect a GPS device Wahoo Element ACE](DocGisDevices#user-content-example-ii-connect-a-gps-device-wahoo-element-ace "Example II: Connect a GPS device Wahoo Element ACE")
 
 **Waypoint, and POI**
 :  [Points of interest (POI)](DocGisItemsPOI "-")
@@ -2021,7 +2037,7 @@ _The symbol_ " ⊞ " _is used as a separator in the case that several links belo
 :  [Database](DocGisDatabase "Database")
 
 **Workspace, automatic synchronization with device**
-:  [Handling in QMapShack](DocGisDevices#handling-in-qmapshack "Handling in QMapShack")
+:  [Handling in QMapShack](DocGisDevices#user-content-handling-in-qmapshack "Handling in QMapShack")
 
 **Workspace, data view**
 :  [Data view](DocHandleGpxFiles#user-content-data-view "Data view")
@@ -2043,6 +2059,3 @@ _The symbol_ " ⊞ " _is used as a separator in the case that several links belo
 
 **Workspace, setup**
 :  [Workspace setup](AdvSetup#user-content-workspace-setup "Workspace setup")
-
-- - -
-[Prev](AxGlossary) (Glossary) | [Home](Home) | [Manual](DocMain) | [Index](AxAdvIndex) | [Top](#) | () Next

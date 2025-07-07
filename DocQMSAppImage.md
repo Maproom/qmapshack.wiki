@@ -17,7 +17,7 @@
 QMapShack version `1.18.0` is available. QMapShack.AppImages are still referring to QMapShack version `1.17.1`.
 New QMapShack.AppImages will be build as soon there is progress in the development based on version `1.18.0`.
 
-## Install QMapShack.AppImage 
+## Install QMapShack.AppImage
 
 QMapShack.AppImages are provided for several Linux versions (Fedora, openSUSE, Ubuntu, ...). Detailed information about the supported versions can be found [here][appimagewiki] and [here][appimageinfo]. Download it from [QMapShack.AppImages][Releases]. 
 

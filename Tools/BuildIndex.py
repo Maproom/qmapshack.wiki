@@ -150,6 +150,9 @@ for pkg in cfg.keys():
     # write header to output
     outpf.write("\n# Index\n\n")
     outpf.write(''' 
+    
+___Attention: this page is automatically created! Don't edit!___    
+    
 _Each entry of this page consists of the name of the index entry in a separate line in the form_
 
 "__**IndexName, subindexname**__"
