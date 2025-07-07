@@ -1,4 +1,4 @@
-[Prev](BuildUbuntu22-04) (Ubuntu version 22.04) | [Home](Home) | [Manual](DocMain) | [Index](AxAdvIndex) | (Fedora) [Next](BuildFedoraPROJ8)
+[Prev](BuildUbuntu22-04) (Ubuntu version 22.04) | [Home](Home) | [Manual](DocMain) | [Index](AxAdvIndex) | (Fedora) [Next](BuildFedora)
 - - -
 
 ***Table of contents***
@@ -88,4 +88,4 @@ Basic information about the compilation of QMapShack for Linux Mint can be found
 [InstallGerman]: https://altersachse.de/20-linux/qms-kompilieren.php "German installation description"
 
 - - -
-[Prev](BuildUbuntu22-04) (Ubuntu version 22.04) | [Home](Home) | [Manual](DocMain) | [Index](AxAdvIndex) | [Top](#) | (Fedora) [Next](BuildFedoraPROJ8)
+[Prev](BuildUbuntu22-04) (Ubuntu version 22.04) | [Home](Home) | [Manual](DocMain) | [Index](AxAdvIndex) | [Top](#) | (Fedora) [Next](BuildFedora)

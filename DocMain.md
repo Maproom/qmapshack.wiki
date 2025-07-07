@@ -39,7 +39,7 @@ Users can find short quickstart help here:
             * [Ubuntu version 22.04](BuildUbuntu22-04)
             * [Linux Mint 20.1](BuildLinuxMintPROJ8)
         * Linux with QMapShack versions >= 1.18.0
-            * [Fedora](BuildFedoraPROJ8)
+            * [Fedora](BuildFedora)
         * [OSX](BuildOSX)
     * [QMapShack AppImages for some Linux versions](DocQMSAppImage)    
     * [Create Offline Documentation](OfflineDocumentation)

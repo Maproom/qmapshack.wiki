@@ -1,6 +1,3 @@
-Prev () | [Home](Home) | [Manual](DocMain) | [Index](AxAdvIndex) | () Next
-- - -
-
 # Table of contents (abbreviated)
 
 ___Do not edit - automatically created from DocMain!___
@@ -24,10 +21,11 @@ ___Do not edit - automatically created from DocMain!___
         * Windows
         * Linux with QMapShack versions < 1.16.0
         * Linux with QMapShack versions >= 1.16.0
+        * Linux with QMapShack versions >= 1.18.0
         * [OSX](BuildOSX)
     * [QMapShack AppImages for some Linux versions](DocQMSAppImage)    
-        * [Install QMapShack ](DocQMSAppImage#user-content-install-qmapshack)
-        * [Build AppImage for QMapShack](DocQMSAppImage#user-content-build-appimage-for-qmapshack)
+        * [Install QMapShack.AppImage](DocQMSAppImage#user-content-install-qmapshackappimage)
+        * [Build QMapShack.AppImage](DocQMSAppImage#user-content-build-qmapshackappimage)
     * [Create Offline Documentation](OfflineDocumentation)
         * [Introduction](OfflineDocumentation#user-content-introduction)
         * [Installing and using QMS help browser](OfflineDocumentation#user-content-installing-and-using-qms-help-browser)
@@ -67,8 +65,12 @@ ___Do not edit - automatically created from DocMain!___
         * [Folders and Items](DocGisDatabaseFoldersItems)
         * ['Lost & Found' Folder](DocGisDatabaseLostFound)
     * [GPS Devices](DocGisDevices)
-        * [General description](DocGisDevices#user-content-general-description)
-        * [Remark about Garmin GPSmap 60CSx and similar devices](DocGisDevices#user-content-remark-about-garmin-gpsmap-60csx-and-similar-devices)
+        * [Supported USB protocols](DocGisDevices#user-content-supported-usb-protocols)
+        * [Setup in QMapShack](DocGisDevices#user-content-setup-in-qmapshack)
+        * [Garmin additional memory card](DocGisDevices#user-content-garmin-additional-memory-card)
+        * [USB mass storage specific](DocGisDevices#user-content-usb-mass-storage-specific)
+        * [USB MTP specific](DocGisDevices#user-content-usb-mtp-specific)
+        * [Handling in QMapShack](DocGisDevices#user-content-handling-in-qmapshack)
     * [Text Editor Templates](DocGisTemplates)
         * [Use a Template](DocGisTemplates#user-content-use-a-template)
         * [Create a Template](DocGisTemplates#user-content-create-a-template)
@@ -321,6 +323,3 @@ ___Do not edit - automatically created from DocMain!___
     * [Appendix](AxAdvToc#user-content-appendix)
 * [Glossary](AxGlossary)
 * [Index](AxAdvIndex)
-
-- - -
-Prev () | [Home](Home) | [Manual](DocMain) | [Index](AxAdvIndex) | [Top](#) | () Next
