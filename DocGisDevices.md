@@ -13,7 +13,7 @@
         * [Garmin devices based on MTP](#garmin-devices-based-on-mtp)
         * [Generic devices based on MTP](#generic-devices-based-on-mtp)
             * [Example I: Connect a mobile phone Google Pixel 6a](#example-I-connect-a-mobile-phone-google-pixel-6a)
-            * [Example II: Connect a GPS device Wahoo Elemnt ACE](#example-II-connect-a-gps-device-wahoo-elemnt-ace)
+            * [Example II: Connect a GPS device Wahoo Element ACE](#example-II-connect-a-gps-device-wahoo-element-ace)
     * [Handling in QMapShack](#handling-in-qmapshack)
 
 * * * * * * * * * *
@@ -123,7 +123,7 @@ _Workspace tree in QMapShack_
 
 ![Workspace tree in QMapShack](images/DocGisDevices/mobilePhoneWorkspace.png "Workspace tree in QMapShack")
 
-#### Example II: Connect a GPS device Wahoo Elemnt ACE
+#### Example II: Connect a GPS device Wahoo Element ACE
 
 The **Wahoo Elemnt ACE** has the following setup of the directory structure:
 
