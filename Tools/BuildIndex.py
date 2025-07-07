@@ -66,18 +66,18 @@ def sortentries(key):              # key used for sorting entries list (lowercas
   return key[0].lower() 
 
 # match TOC line of form "* [General topics](AdvTrkGeneral#xxxx)"
-r1 = re.compile("\*\s+\[([^]]*)\]\(([^]]*)\)") # find link target from TOC
+r1 = re.compile(r"\*\s+\[([^]]*)\]\(([^]]*)\)") # find link target from TOC
 
 # match line of form "1. Waypoint|attached to track"
-r2 = re.compile("1\.\s*([^|]*)\|?(.*)")         # find index entry
+r2 = re.compile(r"1\.\s*([^|]*)\|?(.*)")         # find index entry
 
 r3 = re.compile('["(]')                         # used for removing link caption from some strange header lines
 
 # match link text line of form "+ Linktext"
-r4 = re.compile("^\s*\+\s+(.*)")
+r4 = re.compile(r"^\s*\+\s+(.*)")
 
 # match link caption line of form "++ Linkcaption"
-r5 = re.compile("^\s*\+\+\s+(.*)")
+r5 = re.compile(r"^\s*\+\+\s+(.*)")
 
 for pkg in cfg.keys():
     indexfile = cfg[pkg]["indexfile"]

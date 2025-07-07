@@ -22,13 +22,13 @@ cfg["QMT"] = {
 "idxfile": r"QMTAxData4Index.txt",            # raw index file
 }
 
-r2 = re.compile("^[-+]*\s*$")  # result lines of diff with "+" or "-" in first position and empty in the rest
+r2 = re.compile(r"^[-+]*\s*$")  # result lines of diff with "+" or "-" in first position and empty in the rest
 
-r3 = re.compile("^\s*\*\s+\[")  # TOC line in AxAdvToc & AxData4Index (line starts with "*")
+r3 = re.compile(r"^\s*\*\s+\[")  # TOC line in AxAdvToc & AxData4Index (line starts with "*")
 
 r4 =  re.compile(               # find page name in link: " * [TMS Maps](DocBasicsMapDem#markdown-header-tms-maps)" ==> DocBasicsMapDem 
 
-               """[^\]]+        # several characters not equal to ]
+               r"""[^\]]+        # several characters not equal to ]
                   \]\(          # followed by ](
                   ([^#]+)"""    # followed by several characters not equal to #, referenced as group
                  , re.VERBOSE)  
@@ -39,10 +39,15 @@ ExceptionList = ("AxAdvIndex",         # pages in this list have subsections not
 
 def gen_toclines(inpfile):      # find TOC lines in input files - generator used as a filter
 
-    for lne in inpfile:     
-      if r3.search(lne) and r4.search(lne).group(1) not in ExceptionList: # skip non-TOC lines and those belonging to a file in exception list
-        yield lne.strip()
-
+    for lne in inpfile: 
+      try:        
+          if r3.search(lne) and r4.search(lne).group(1) not in ExceptionList: # skip non-TOC lines and those belonging to a file in exception list
+              yield lne.strip()
+      except:
+          print("***************")
+          print(lne)
+          xxx
+          
 for pkg in cfg.keys():
     tocfile = cfg[pkg]["tocfile"]
     idxfile = cfg[pkg]["idxfile"]

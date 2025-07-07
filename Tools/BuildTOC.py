@@ -55,31 +55,31 @@ cfg["QMT"] = {
 
 # find [..](..) link expression in DocMain TOC line
 # matches:   * [Create Offline Documentation](OfflineDocumentation)          
-r1 = re.compile("(\s*)\*\s+\[([^]]*)\]\(([^)]*)\)")         
+r1 = re.compile(r"(\s*)\*\s+\[([^]]*)\]\(([^)]*)\)")         
   
 # find line in DocMain TOC without link
 # matches:   * Using QMapShack 
-r2 = re.compile("(\s*)\*\s+(.+)$")
+r2 = re.compile(r"(\s*)\*\s+(.+)$")
   
 # find ## subsections in DocMain and in MD files
 # matches:   ## __Advanced usage__          
-r3 = re.compile("^\s*##\s+.*$")
+r3 = re.compile(r"^\s*##\s+.*$")
   
 # delete image links in section headers
 # matches:   ## ![EditDetails](images/DocGisItemsWpt/EditDetails.png) View / Edit Details
-r4 = re.compile("\!\[[^]]*\]\([^)]*\)\s+")   # include spaces at the end of the link
+r4 = re.compile(r"\!\[[^]]*\]\([^)]*\)\s+")   # include spaces at the end of the link
   
 # delete ## at end of line
 # matches:   ## Track Details Dialog ## 
-r5 = re.compile("#+\s+$")
+r5 = re.compile(r"#+\s+$")
 
 
 # build MD reference from given string using separator as word separator (taken from HtmlMake.py)
 def slugify0(value, separator):
     value = unicodedata.normalize('NFKD', value).encode('ascii', 'ignore') # result is string
-    value = re.sub('[^a-zA-Z0-9\s-]', '', value.decode('ascii')).lower().rstrip() # remove some unnecessary characters including "_"
+    value = re.sub(r'[^a-zA-Z0-9\s-]', '', value.decode('ascii')).lower().rstrip() # remove some unnecessary characters including "_"
 
-    return re.sub('\s', separator, value).strip() # replace space with separator ("-")
+    return re.sub(r'\s', separator, value).strip() # replace space with separator ("-")
 
      
 # read TOC from open DocMain.md    
