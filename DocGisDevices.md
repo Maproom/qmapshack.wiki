@@ -128,7 +128,7 @@ _Workspace tree in QMapShack_
 The **Wahoo Element ACE** has the following setup of the directory structure:
 
 * In the toplevel directory **`routes`** the planned activities has be stored in GPX file format
-* In the toplevel directory **`exports`** the Wahoo Elemnt ACE stores the realized activities files in FIT file format
+* In the toplevel directory **`exports`** the Wahoo Element ACE stores the realized activities files in FIT file format
 
 `QmsMtpDevice.json`
 
