@@ -125,7 +125,7 @@ _Workspace tree in QMapShack_
 
 #### Example II: Connect a GPS device Wahoo Element ACE
 
-The **Wahoo Elemnt ACE** has the following setup of the directory structure:
+The **Wahoo Element ACE** has the following setup of the directory structure:
 
 * In the toplevel directory **`routes`** the planned activities has be stored in GPX file format
 * In the toplevel directory **`exports`** the Wahoo Elemnt ACE stores the realized activities files in FIT file format
@@ -134,7 +134,7 @@ The **Wahoo Elemnt ACE** has the following setup of the directory structure:
 
 ```
 {
-  "description": "Wahoo Elemnt ACE"
+  "description": "Wahoo Element ACE"
   , "rootPath": ""
   , "exportPaths": ["routes"]
   , "importPaths": ["exports"]
