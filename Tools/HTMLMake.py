@@ -43,6 +43,8 @@ from markdown.inlinepatterns import SimpleTagPattern
 from markdown.preprocessors import Preprocessor
 from markdown.postprocessors import Postprocessor
 
+from markdown.extensions.toc import TocExtension
+
 # ## Configuration
 
 MAXWIDTH = 1300                  # if image width > MAXWIDTH, then image is resized to MAXWIDTH when rendered
@@ -116,6 +118,7 @@ def is_ascii(s):
 
 class AddHtmlExt(Preprocessor):
     def run(self, InLines):               # content of whole MD file - list of lines!
+        
         OutLines = []                     # To receive the output lines.
 
         #
@@ -156,7 +159,8 @@ class AddHtmlExt(Preprocessor):
         ReRefLnk = re.compile(r'''^(\[[^\]]+\]:)\s+(images/)''')   # matches start of link reference for image
         ReRefLnkQMT = re.compile(r'''^(\[[^\]]+\]:)\s+(QMapTool/images/)''')   # QMT: matches start of link reference for image
 
-        ReWholeImg = re.compile(r'(!\\[[^\\]]+\\]\\(([^ \)]+)[^\\)]*\\))')
+        ReWholeImg =  re.compile(r'!\[[^]]+\]\(([^ )]+)[^)]*\)')
+        
         # matches img link in: 'aaa ![Grid tool](QMapTool/images/ETH_GridTool.jpg "Grid tool EPSG") ccc'
 
         ReTOC = re.compile(r'\*\*\*Table of contents\*\*\*.*\* \* \* \* \* \* \* \* \* \*', re.DOTALL)
@@ -170,7 +174,7 @@ class AddHtmlExt(Preprocessor):
 
             rr = ReWholeImg.search(line)     # add width attribute to image link if large image
             if rr:
-                img = "{}\\{}".format(DIRNAME, rr.group(2))
+                img = "{}\\{}".format(DIRNAME, rr.group(1))
 
                 if os.path.exists(img):      # there are some img links without a correct img name!
                     im = Image.open(img)     # this is no error in markdown file!
@@ -210,17 +214,22 @@ class AddHtmlExt(Preprocessor):
 # * Add borders to HTML tables
 # * Add header with page title and footer (closing tags) to HTML output
 
-class HeaderFooterPostprocessor(Postprocessor):
+class HeaderFooterPostprocessor(Postprocessor):                      # called for each TOC entry, too
     TITLE = "My title"                                               # dummies - overwritten in DoIt
     RELDIR = ""
 
     def run(self, text):                                             # text = HTML conversion result
+        if ">Prev</a>" not in text and not hasattr(self, 'TITLE0'):  # TOC entry - return
+            return text
+                                                                     
+                                                                     # complete page
         text = text.replace('<table>', '<table border="1">')         # add table borders
 
-        rpng_jpg = re.compile(r'\.(jpg|png)\.html')                   # remove extra .html extension after .jpg/.png extension
+        rpng_jpg = re.compile(r'\.(jpg|png)\.html')                  # remove extra .html extension after .jpg/.png extension
                                                                      # source of this extra extension unknown
         text = rpng_jpg.sub(".\\1", text)
                                                                      # add HTML header and footer to page
+                                                                     
         return "{}\n{}\n{}".format(header.format(reldir=self.RELDIR, title=self.TITLE), text, footer)
 
 # ### class FixHtml
@@ -350,23 +359,24 @@ def slugifyx(txt, separator):  # wrapper used in Markdown extension - extension 
 
 def DoIt():
 
-    md = markdown.Markdown(         # use one instance of this class for conversion of whole list of files
-        output_format="xhtml",      # closer to XML than "html5"
-        extensions=['markdown.extensions.abbr',
+    md = markdown.Markdown(
+        
+        output_format="xhtml", 
+        extensions=[
+                    'extra',
+                    'markdown.extensions.abbr',
                     'markdown.extensions.def_list',
                     'markdown.extensions.fenced_code',
                     'markdown.extensions.footnotes',
                     'markdown.extensions.sane_lists',
-                    'markdown.extensions.tables',
-                    'markdown.extensions.toc',
+                    'markdown.extensions.tables',            
                     'markdown.extensions.attr_list',
-                    FixHtml(),                   # extensions defined in this script
-                    StrikeThrough(),
-                    ],
-        extension_configs={'markdown.extensions.toc': {'slugify': slugifyx},  # !??
-                           },
+                    FixHtml(),                   # extension defined in this script
+                    TocExtension(slugify=slugifyx, 
+                        )
+        ]
     )
-
+    
     # convert all files to HTML
     for mdfile in FILES2CONVERT:
 
@@ -380,7 +390,8 @@ def DoIt():
         HeaderFooterPostprocessor.RELDIR = "css"        # adjust reference to .css file
         if "Downloads" in mdfile or "QMapTool" in mdfile:
             HeaderFooterPostprocessor.RELDIR = "../css"
-
+        
+        
         mdinpf = open(mdfile, "r", encoding="utf-8")    # read whole input file
         mdinput = mdinpf.read()
         mdinpf.close()
@@ -389,6 +400,7 @@ def DoIt():
             mdinput = "~~~\n{}\n~~~\n".format(mdinput)  # convert whole file content to reasonable markdown
 
         converted = md.convert(mdinput)                 # convert whole file content to HTML
+
         md.reset()
 
         output = "{}/{}.html".format(HTMLDIR, os.path.splitext(mdfile)[0])  # filename of HTML output

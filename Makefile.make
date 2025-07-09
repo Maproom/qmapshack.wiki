@@ -3,8 +3,10 @@
 
 # The extension ".make" is used for this file to avoid conflicts with already existing Makefile in same directory!
 
+# 08.07.25: Update Windows configuration to Python 3.13.5, Qt 6.9.1, msys2/bash 5.2.37(2)-release (x86_64-pc-cygwin), msys2/make 4.4.1
+
 # Run after setting config parameters inside this script (see below): 
-#   `make -f Makefile.make all` (on Windows start in msys shell!)
+#   `make -f Makefile.make all` (on Windows start in MSYS2 UCRT64 shell!)
 
 # To check if configuration is correct: 
 #   `make VERBOSE=YES -f Makefile.make check` 
@@ -23,7 +25,7 @@
 # - Python package "Markdown" version 7.0.0 or better (to install run: `pip install --upgrade Markdown`)
 # - qhelpgenerator (from Qt5 installation, use `qcollectiongenerator` if in older versions `qhelpgenerator` is not yet available)
 # - (Gnu)make 4.1
-# - msys for Windows
+# - msys2 for Windows
 # - git
 
 # Supported makefile targets:
@@ -44,12 +46,12 @@
 #   git 2.17.1
 
 # Software versions used with Windows10 for tests:
-#   make 4.1
-#   Qt5.14.0
-#   Python 3.7.6
-#   Qt Help generator version 1.0 (Qt 5.14.0) (`qhelpgenerator`, if not available, use deprecated `qcollectiongenerator`)
-#   git 2.26.2.windows.1
-#   GNU bash, version 3.1.17(1)-release (i686-pc-msys)
+#   make 4.4.1
+#   Qt6.9.1
+#   Python 3.13.5
+#   Qt Help generator version 1.0 (Qt 6.9.1) (`qhelpgenerator`, if not available, use deprecated `qcollectiongenerator`)
+#   git 2.49.0.windows.1
+#   GNU bash, version 5.2.37(2)-release (x86_64-pc-cygwin)
 
 # Used files:
 
@@ -93,9 +95,10 @@ VERBOSE ::=
 
 # Example of OS-specific setup:
 ifeq ($(OS),Windows_NT)
-    PYTHON        ::= c:/uti/python39/python.exe
-    HELPGENERATOR ::= d:/Qt/5.12.3/5.14.0/msvc2017_64/bin/qhelpgenerator.exe
-    ASSISTANT     ::= d:/Qt/5.12.3/5.14.0/msvc2017_64/bin/assistant.exe
+    PYTHON        ::= c:/uti/Python313/python.exe
+    HELPGENERATOR ::= d:/Qt/5.12.3/6.9.1/msvc2022_64/bin/qhelpgenerator.exe
+    ASSISTANT     ::= d:/Qt/5.12.3/6.9.1/msvc2022_64/bin/assistant.exe
+    GIT           ::= d:/uti/Git/cmd/git.exe
 else
     PYTHON        ::= python3
 
@@ -104,6 +107,7 @@ else
     
     HELPGENERATOR ::= qcollectiongenerator
     ASSISTANT     ::= assistant
+    GIT           ::= git
 endif
 
 ##################### End of configuration ###########################
@@ -138,7 +142,7 @@ ifdef VERBOSE
     $(info .      version:                     $(shell $(PYTHON) -V))
     $(info .      Markdown:                    $(shell $(PYTHON) -c 'import markdown;print(markdown.__version__)'))
     $(info .      PIL/Pillow:                  $(shell $(PYTHON) -c 'import PIL;print(PIL.__version__)'))
-    $(info .   Git:                            $(shell git --version))
+    $(info .   Git (GIT):                      $(shell $(GIT) --version))
     $(info )
 endif
  
@@ -158,11 +162,11 @@ IMGDIRS ::= ./QMapTool/images ./images
 HTMLDIR = doc/html/
 
 # list of all QMS/QMT image files known to Git
-IMGS ::= $(foreach imgdir, $(IMGDIRS), $(shell git ls-files $(imgdir)))
+IMGS ::= $(foreach imgdir, $(IMGDIRS), $(shell $(GIT) ls-files $(imgdir)))
 
 # lists of QMT and QMS .md files known to Git
-qmtsrc ::= $(shell git ls-files ./QMapTool/*.md)
-qmssrc ::= $(shell git ls-files ./*.md)
+qmtsrc ::= $(shell $(GIT) ls-files ./QMapTool/*.md)
+qmssrc ::= $(shell $(GIT) ls-files ./*.md)
 
 # remove _Sidebar.md from files list - it isn't part of help package, but part of Wiki
 qmssrcc ::= $(qmssrc:_Sidebar.md=)
@@ -182,7 +186,7 @@ srchtml ::= $(addprefix $(HTMLDIR), $(srchtml))
 # These files must be handled in a special way
 
 # list of all git-traced files in Downloads directory
-down ::= $(shell git ls-files ./Downloads)
+down ::= $(shell $(GIT) ls-files ./Downloads)
 
 # list of all .html files belonging to Wiki files in ./Downloads subdirectory
 downhtml ::= $(basename $(down))
