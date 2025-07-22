@@ -75,7 +75,7 @@ Planning:
 * Trackpoint extensions like heart rate, cadence,...
 * Fine tune track statistics by activities
 * Colorize track by extension or activity
-* Create routes and calculate them by Routino (offline), MapQuest (online) or BRouter(online/offline)
+* Create routes and calculate them by Routino (offline) or BRouter(online/offline)
 * Use offline router to draw tracks on-the-fly.
 
 GPS Devices:
@@ -92,5 +92,5 @@ System:
 * GUI has been translated to Czech, Dutch, French, German, Russian, Spanish and Catalan
 * Wiki documentation is English 
 * Quickstart guide in English, German and Russian
-* Needs Qt5.8 or later, GDAL, Proj4, Quazip5 and Routino installed
+* Needs Qt6.8 or later, GDAL, Proj9, Quazip6 and Routino installed
 * For device support on Linux DBus and UDisk2 must be installed
