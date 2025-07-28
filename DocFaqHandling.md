@@ -26,7 +26,7 @@
 If the mouse pointer is moved on a POI in a vector map, a small red square around this POI pops up. Right-click to open the context menu and select the menu entry
 `Add POI poi_name as waypoint` (*poi_name* is the POI name!). The POI name and its coordinates are used in the new waypoint.
 
-![Waypoint from POI](images/DocFaq/WPTfromPOI.png "Waypoint created from POI")
+![Waypoint from POI][WptFromPOI]
 
 ## Why are new waypoints always saved in a single workspace project?
 
@@ -330,7 +330,8 @@ Provided that QMS is installed in folder `C:\Program Files\QMapShack`, run comma
 [TrkRouting0]: DocGisItemsRouting#user-content-description-of-routing-methods-in-qmapshack
 
 
-[WptProject]: images/DocGisItemsWpt/WptProject.jpg  "Select project for waypoint" 
+[WptProject]: images/DocGisItemsWpt/WptProject.jpg  "Select project for waypoint"
+[WptFromPOI]: images/DocFaq/WPTFromPOI.png          "Waypoint created from POI" 
 [ProjActive]: images/DocFaq/ProjActive.png          "Marker for active project"
 
 [TrkExist]:   images/DocFaq/TracksExist.png         "3 existing tracks"
