@@ -15,7 +15,7 @@
     * [How to edit tracks without losing track data?](#user-content-how-to-edit-tracks-without-losing-track-data)
     * [How to compose a track from pieces of other tracks?](#user-content-how-to-compose-a-track-from-pieces-of-other-tracks)
     * [What is the difference between a clone and a copy of a QMS GIS object?](#user-content-what-is-the-difference-between-a-clone-and-a-copy-of-a-qms-gis-object)
-    * [How to convert a Mapsforge POI format version 3 file to POI format version 2?](#user-content-how-to-convert-a-mapsforge-poi-format-version-3-file-to-poi-format-version-2?)
+    * [How to convert a Mapsforge POI format version 3 file to POI format version 2?](#user-content-how-to-convert-a-mapsforge-poi-format-version-3-file-to-poi-format-version-2)
 
 * * * * * * * * * *
  
