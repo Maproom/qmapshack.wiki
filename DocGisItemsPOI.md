@@ -28,7 +28,15 @@ POI files can be found in different formats. QMS can handle POIs the following o
 * POIs contained in POI files with SQLite3 database format (discussed on this page)
 * POIs contained in GPX files (***Feature not yet implemented - everything on this page related to the use of GPX files not yet available in QMS!***)
 
-You can find various POI sources on the Internet. Some of the best known are offered by [Mapsforge][Mapsforge] and [GWDG][OpenAndroMaps], which are based on [OpenStreetMap][OSM] data. There, large POI files in [SQLite][SQLite] format are made available for many countries. POI files from other sources, like [PocketNavigation][POIPocketNav] or [GPS Data Team][POIGPSData], are not considered in this section.
+You can find various POI sources on the Internet. Some of the best known are offered by [Mapsforge][Mapsforge] and [GWDG][OpenAndroMaps], which are based on [OpenStreetMap][OSM] data. There, large POI files in [SQLite][SQLite] format are made available for many countries.  
+* For performance reasons, QMS only supports POI files in Mapsforge POI format version 2.
+* [Mapsforge][Mapsforge] offers POI files with Mapsforge POI format version 3 only, which is not supported by QMS.  
+* While subfolder _mapsforge_ at [GWDG][OpenAndroMaps] contains POI files in the newer POI format version 3,  
+ you currently still find POI format version 2 files in subfolder _mapsforge_old_.  
+* POI files with Mapsforge POI format version 3 can be backported to format version 2.   
+(for more information see section ["How to convert a Mapsforge POI format version 3 file to POI format version 2?"][POI_V3toV2])   
+
+POI files from other sources, like [PocketNavigation][POIPocketNav] or [GPS Data Team][POIGPSData], are not considered in this section.
 
 Some sources of POI files in GPX format are
 
@@ -69,7 +77,7 @@ Loading of POI files and the selection of POI categories is carried out in a spe
     * POI files can contain a tremendous amount of POIs. The POI categories displayed in the POI window can also contain a large number of points. For performance reasons, it is therefore recommended to choose the used map area as small as possible and also to limit the selected categories to as few as possible. If you select too many categories and thus too many POIs, the QMS performance can deteriorate considerably! 
     * POI files in the GPX format can be loaded as workspace projects or as POI collections. The advantage of loading them as POI files is the possibility to select a small part of POIs for a workspace project. Thus keeping workspace project small.
     * When organizing your data structure don't put GPX POI files and GPX files with tracks or routes used with GPS devices in one directory. If doing so, all GPX track files are shown in the POI collections window, too.
-    * The database structure of SQLite3 POI files is using an [r-tree][rtree] index for doing fast range queries. Performance of POI handling is low if the SQLite version linked to QMS doesn't support this feature.
+    * The SQLite3 database structure of Mapsforge POI format 2 files is using an [r-tree][rtree] index for doing fast range queries. Performance of POI handling is low if the SQLite version linked to QMS doesn't support this feature.
     * Often POIs are very close together or even on top of each other. Zooming into the map allows you to separate the POIs in such clusters.
     * Different POI files may use different category names and category structures.
     * Category names in POI files are taken from these files. Therefore, different languages for category names can appear. 
@@ -152,8 +160,9 @@ Waypoints and routes are not synonyms in QMS although they have some common feat
 [MapWndSetup]:    AdvSetup#user-content-map-and-dem-setup                                  "Setup of map and DEM"
 [SearchInMap]:    DocDataSearch#user-content-data-selection-and-handling-in-map-views      "Data selection in map window"
 [POI2WPTvec]:     DocFaqHandling#user-content-how-to-create-waypoint-from-poi-point-of-interest-in-map "Create WPT from POI (vector map)"
+[POI_V3toV2]:     DocFaqHandling#user-content-how-to-convert-a-mapsforge-poi-format-version-3-file-to-poi-format-version-2 "Convert POI version 3 to POI version 2"
 
-[Mapsforge]:      http://download.mapsforge.org/pois/europe/                               "Mapsforge POI collection"
+[Mapsforge]:      http://download.mapsforge.org/pois/                                      "Mapsforge POI collection"
 
 [POIService]:     https://www.poi-service.de                                               "German GPX POI files"
 [Tourenwelt]:     http://www.tourenwelt.info                                               "German GPX POI files"
@@ -169,7 +178,7 @@ Waypoints and routes are not synonyms in QMS although they have some common feat
 [POIGPSData]:     https://poi.gps-data-team.com/                                           "GPS Data Team POIs"
 [POIPocketNav]:   https://www.pocketnavigation.de/poidownload/pocketnavigation/de/?device-format-id=4&country=DE#selection-step2 "POI Pocketnavigation"
 
-[OpenAndroMaps]:  https://ftp.gwdg.de/pub/misc/openstreetmap/openandromaps/                "OSM OpenAndroMaps"
+[OpenAndroMaps]:  https://ftp.gwdg.de/pub/misc/openstreetmap/openandromaps/pois/           "OSM OpenAndroMaps"
 
 
 - - -
