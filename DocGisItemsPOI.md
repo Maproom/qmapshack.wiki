@@ -28,13 +28,14 @@ POI files can be found in different formats. QMS can handle POIs the following o
 * POIs contained in POI files with SQLite3 database format (discussed on this page)
 * POIs contained in GPX files (***Feature not yet implemented - everything on this page related to the use of GPX files not yet available in QMS!***)
 
-You can find various POI sources on the Internet. Some of the best known are offered by [Mapsforge][Mapsforge] and [GWDG][OpenAndroMaps], which are based on [OpenStreetMap][OSM] data. There, large POI files in [SQLite][SQLite] format are made available for many countries.  
+You can find various POI sources on the Internet. Some of the best known are offered by [Mapsforge][Mapsforge] and [GWDG][OpenAndroMaps], which are based on [OpenStreetMap][OSM] data. There, large POI files in [SQLite][SQLite] format are made available for many countries.
+  
 * For performance reasons, QMS only supports POI files in Mapsforge POI format version 2.
 * [Mapsforge][Mapsforge] offers POI files with Mapsforge POI format version 3 only, which is not supported by QMS.  
 * While subfolder _mapsforge_ at [GWDG][OpenAndroMaps] contains POI files in the newer POI format version 3,  
  you currently still find POI format version 2 files in subfolder _mapsforge_old_.  
 * POI files with Mapsforge POI format version 3 can be backported to format version 2.   
-(for more information see section ["How to convert a Mapsforge POI format version 3 file to POI format version 2?"][POI_V3toV2])   
+ (for more information see section ["How to convert a Mapsforge POI format version 3 file to POI format version 2?"][POI_V3toV2])   
 
 POI files from other sources, like [PocketNavigation][POIPocketNav] or [GPS Data Team][POIGPSData], are not considered in this section.
 
