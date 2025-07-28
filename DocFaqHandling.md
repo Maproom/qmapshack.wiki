@@ -15,6 +15,7 @@
     * [How to edit tracks without losing track data?](#user-content-how-to-edit-tracks-without-losing-track-data)
     * [How to compose a track from pieces of other tracks?](#user-content-how-to-compose-a-track-from-pieces-of-other-tracks)
     * [What is the difference between a clone and a copy of a QMS GIS object?](#user-content-what-is-the-difference-between-a-clone-and-a-copy-of-a-qms-gis-object)
+    * [How to convert a Mapsforge POI format version 3 file to POI format version 2?](#user-content-how-to-convert-a-mapsforge-poi-format-version-3-file-to-poi-format-version-2?)
 
 * * * * * * * * * *
  
@@ -279,9 +280,44 @@ Data objects in QMS are identified by an internal unique key. Cloned objects hav
 
 The situation is slightly different in a QMS database. A database consists of a table for all database folders, a table for all data objects, and a reference table in which each data object is assigned to one or several folders. There is no way to copy or clone a data object directly in the database. Such operations must be carried out by loading the involved database folders as projects into the workspace, copying or cloning objects here, and then saving the workspace projects back to the database. As a result, there are 2 entries for the same object in the reference table pointing to different folders.    
 
+## How to convert a Mapsforge POI format version 3 file to POI format version 2?
 
-[Issue394]:   https://github.com/Maproom/qmapshack/issues/394#issuecomment-846633072 "Issue 394: save waypoints"
-[Mendiak]:    https://www.mendiak.net/viewtopic.php?t=61085&p=760483#p760483         "Compose tracks from pieces"
+_(Inspired by the discussion of [QMS issue #659][Issue659])_
+
+Using an SQL script, a Mapsforge POI format version 3 file can be easily converted to POI format version 2.
+
+First create text file `POI_V3toV2.sql` with following contents: 
+
+```
+BEGIN TRANSACTION;
+ALTER TABLE poi_index RENAME TO poi_index_ori;
+CREATE VIRTUAL TABLE poi_index USING rtree(id, minLat, maxLat, minLon, maxLon);
+INSERT INTO poi_index select id, lat as minLat, lat as maxLat, lon as minLon, lon as maxLon from poi_index_ori where poi_index_ori.id is not null;
+DROP TABLE poi_index_ori;
+UPDATE metadata SET value = 2 where name = 'version';
+COMMIT;
+VACUUM;  
+```
+
+Then convert POI format version 3 file `Filename.poi`. After conversion, `Filename.poi` is POI format version 2. The conversion may take some time.  
+**Please keep in mind, conversion overwrites existing file!**
+
+On Linux, if not yet installed, install command `sqlite3` from repository.  
+Run command line for conversion:
+```
+sqlite3 Filename.poi < POI_V3toV2.sql
+```
+
+On Windows, QMS installation folder contains a suitable `sqlite3.exe`.  
+Provided that QMS is installed in folder `C:\Program Files\QMapShack`, run command line for conversion:
+```
+"C:\Program Files\QMapShack\sqlite3.exe" Filename.poi < POI_V3toV2.sql
+```
+
+
+[Issue394]:   https://github.com/Maproom/qmapshack/issues/394#issuecomment-846633072  "Issue 394: save waypoints"
+[Issue659]:   https://github.com/Maproom/qmapshack/issues/659#issuecomment-1871122155 "Issue 659: POI format v3 files"
+[Mendiak]:    https://www.mendiak.net/viewtopic.php?t=61085&p=760483#p760483          "Compose tracks from pieces"
 [naviboard]:  https://www.naviboard.de/thread/66043-kopieren-vs-klonen/?postID=530723#post530723 "Copy vs. clone"
 
 [SaveWPT]:    #user-content-where-are-new-waypoints-and-tracks-saved     "Target of saving"
