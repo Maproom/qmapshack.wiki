@@ -48,8 +48,8 @@ Maps listed in the following table cover the whole world.
 | Strava heatmap | file `Strava.tms` in [package online.zip](https://www.mtb-touring.net/wp-content/uploads/Onlinemaps.zip) | online, raster created from vector data| 2 overlay layers showing frequency of hiking and cycling track use |  |
 | **Elevation (DEM) data** |
 | ViewFinder | [ViewFinder](http://viewfinderpanoramas.org/dem3.html) | offline | select data precision and region | |
-| SRTM | [SRTM](https://dds.cr.usgs.gov/srtm/version2_1/SRTM3/)  | offline | select data precision and region |  |
-| Worldwide online DEM | [World-wide online DEM](Downloads/World_Online_SRTM900.wcs) | online | save the WCS file shown in the link and activate it. _Remark for Windows users:_ needs special supplementary [installation](DocMapsTipsRasterDEM#user-content-dem-data-from-wcs-web-coverage-service-servers). | |
+| SRTM | [SRTM](https://earthexplorer.usgs.gov/)  | offline | select data precision and region | Registration required! |
+| ~~Worldwide online DEM~~ | ~~[World-wide online DEM](Downloads/World_Online_SRTM900.wcs)~~ | ~~online~~ | save the WCS (Web Coverage Service) file shown in the link and activate it. <br>_Remark for Windows users:_ needs special supplementary [installation](DocMapsTipsRasterDEM#user-content-dem-data-from-wcs-web-coverage-service-servers). | Service no longer online! |
 
 Some more maps can be found in the [package online.zip](https://www.mtb-touring.net/wp-content/uploads/Onlinemaps.zip) maintained by Emi (www.mtb-touring.net).
 
@@ -64,6 +64,8 @@ Some more maps can be found in the [package online.zip](https://www.mtb-touring.
 | Austria | file `BasemapAT.wmts` in [package online.zip](https://www.mtb-touring.net/wp-content/uploads/Onlinemaps.zip) | online, raster | 5 different layers including street map and orthophotos |  |
 | Czech Republic | file `MTBMapCZ.tms` in [package online.zip](https://www.mtb-touring.net/wp-content/uploads/Onlinemaps.zip) | online, raster | mountain bike and cycle tracks for Czech Republic and large parts of __Europe__. | If map doesn't load, try to replace server URL with __http://tile.mtbmap.cz:81/mtbmap_tiles/%1/%2/%3.png__ |
 | France | [TMS file for France](Downloads/BRGM.tms) | online, raster | save the TMS file shown in the link and activate it. Street map from Bureau de Recherches Géologiques et Minières. Covers parts of neighboring countries. | [here](DocMapsTipsOnline#user-content-use-wms-server-as-tms-server)|
+| **Elevation (DEM) data** |
+| Sonny DTMs | [Sonny's Europe DTMs](https://sonny.4lima.de/) | offline | select data precision and region | |
 | **Germany** |
 | TopPlus-Web-Open Germany | [TopPlus-Web-Open Germany](https://sgx.geodatenzentrum.de/wmts_topplus_open/1.0.0/WMTSCapabilities.xml) | online, raster | download the file in the link and change extension of downloaded file to `wmts`. Map of Germany, __includes worldwide overview map__ (available scales/details vary from region to region, house numbers for Germany)! | |
 | TMS file for North Rhine-Westphalia | [TMS file for North Rhine-Westphalia](Downloads/NRW.tms) | online, raster | save the TMS file shown in the link and activate it. North Rhine-Westphalia street map. | [here](DocMapsTipsOnline#user-content-use-wms-server-as-tms-server) |
