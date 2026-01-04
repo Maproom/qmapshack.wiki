@@ -1,25 +1,22 @@
-[Prev](BuildUbuntuPROJ8) (Ubuntu version < 22.04) | [Home](Home) | [Manual](DocMain) | [Index](AxAdvIndex) | (Linux Mint 20.1) [Next](BuildLinuxMintPROJ8)
+[Prev](BuildFedora) (Fedora) | [Home](Home) | [Manual](DocMain) | [Index](AxAdvIndex) | (OSX) [Next](BuildOSX)
 - - -
 
 ***Table of contents***
 
-* [Compile and build QMapShack for Ubuntu 22.04](#user-content-compile-and-build-qmapshack-for-ubuntu-2204)
-    * [Installation of needed packages](#user-content-installation-of-needed-packages)
-    * [Install PROJ 9.0.0](#user-content-install-proj-900)
-    * [Install GDAL 3.5.0](#user-content-install-gdal-350)
-    * [Install QuaZIP 1.3](#user-content-install-quazip-13)
-    * [Install Routino](#user-content-install-routino)
-    * [Install QMapShack](#user-content-install-qmapshack)
-    * [Run QMapShack](#user-content-run-qmapshack)
-    * [Adjust user rights for online help (F1)](#user-content-adjust-user-rights-for-online-help-f1)
-    * [Install development environment](#user-content-install-development-environment)
+* [Compile and build QMapShack for Ubuntu 24.04.03](#user-content-compile-and-build-qmapshack-for-ubuntu-2204)
+    * [System preparation](#user-content-installation-of-needed-packages)
+    * [QT 9.10 installation](#user-content-install-proj-900)
+    * [Additional packages installation](#user-content-install-gdal-350)
+    * [Configure, Build then Install](#user-content-install-quazip-13)
+    * [Run](#user-content-install-development-environment)
 
 * * * * * * * * * * 
 
 
-# Compile and build QMapShack for Ubuntu 22.04
 
-*(contributed by Karl Karsten and Wout van Vucht)*
+# Compile and build QMapShack for Ubuntu 24.04.03
+
+*(contributed by Torsten Metzner, Karl Karsten and ChrisZero)*
 
 ## Installation of needed packages
 
