@@ -1,4 +1,4 @@
-[Prev](BuildLinuxMintPROJ8) (Linux Mint 20.1) | [Home](Home) | [Manual](DocMain) | [Index](AxAdvIndex) | (OSX) [Next](BuildOSX)
+[Prev](BuildLinuxMintPROJ8) (Linux Mint 20.1) | [Home](Home) | [Manual](DocMain) | [Index](AxAdvIndex) | (Ubuntu 24.04.3) [Next](Build-Ubuntu-24-04-3)
 - - -
 
 ***Table of contents***
