@@ -3,12 +3,14 @@
 
 ***Table of contents***
 
-* [Compile and build QMapShack for Ubuntu 24.04.03](#user-content-compile-and-build-qmapshack-for-ubuntu-2204)
-    * [System preparation](#user-content-installation-of-needed-packages)
-    * [QT 9.10 installation](#user-content-install-proj-900)
-    * [Additional packages installation](#user-content-install-gdal-350)
-    * [Configure, Build then Install](#user-content-install-quazip-13)
-    * [Run](#user-content-install-development-environment)
+* [Compile and build QMapShack for Ubuntu 24.04.03](#user-content-compile-and-build-qmapshack-for-ubuntu-240403)
+    * [System preparation](#user-content-system-preparation)
+    * [QT 9.10 installation](#user-content-QT-910-installation)
+    * [Additional packages installation](#user-content-additional-packages-installation)
+    * [Unpack source code and prepare build directory](#user-content-unpack-source-code-and-prepare-build-directory)
+    * [Configure, Build then Install](#user-content-configure-build-then-install)
+    * [Run](#user-content-run)
+    * [Remarks](#user-content-remarks)
 
 * * * * * * * * * * 
 
@@ -16,88 +18,79 @@
 
 # Compile and build QMapShack for Ubuntu 24.04.03
 
-*(contributed by Torsten Metzner, Karl Karsten and ChrisZero)*
+*(contributed by Torsten Metzner, Karl Karsten and ChrisZero, tested on a fresh Ubuntu v24.04.3 VM)*
 
-## Installation of needed packages
-
+## System preparation
     sudo apt update
     sudo apt upgrade
+    sudo apt install g++ make cmake cmake-curses-gui git
     sudo reboot
-    
-    sudo apt install build-essential subversion git cmake qtbase5-dev \
-        qtchooser qt5-qmake qtbase5-dev-tools qttools5-dev libqt5webkit5-dev \
-        qtscript5-dev qttools5-dev-tools libqt5sql5-mysql qtwebengine5-dev \
-        libqt5sql5-mysql default-libmysqlclient-dev sqlite3 libsqlite3-dev \
-        libcurl4-nss-dev libtiff-dev libghc-bzlib-dev
         
-## Install PROJ 9.0.0
+## QT 9.10 installation
+    Register for a Qt Account and download the Qt Maintenance Tool at https://doc.qt.io/qt-6/qt-online-installation.html
 
-    mkdir ~/GPS
-    cd ~/GPS
-    wget https://download.osgeo.org/proj/proj-9.0.0.tar.gz
-    tar xzvf proj-9.0.0.tar.gz
-    cd proj-9.0.0
-    mkdir build
-    cd build
-    cmake .. -DCMAKE_INSTALL_PREFIX=/usr
-    sudo cmake --build . -j$(nproc) --target install
+    Make the Qt Maintenance Tool executable: 
+     chmod u+x qt-online-installer-linux-x64-4.10.0.run
+
+    Install following packages required by the installer: 
+     sudo apt install libxcb-cursor0 libxcb-cursor-dev
+
+    Start the *Qt Maintenance Tool: 
+     ./qt-online-installer-linux-x64-4.10.0.run
+
+    Select QT install directory at /opt/QT
+
+    Select the Custom Installation, because in addition to the standard installation, following objects are needed:
+     Qt 5 Compatibility module
+     Qt WebChannel
+     Qt Positioning
+     Qt WebEngine Extension.
+
+
     
-## Install GDAL 3.5.0
-
-    cd ~/GPS
-    wget https://github.com/OSGeo/gdal/releases/download/v3.5.0/gdal-3.5.0.tar.gz
-    tar xvzf gdal-3.5.0.tar.gz
-    cd gdal-3.5.0
-    mkdir build
-    cd build
-    cmake .. -DCMAKE_INSTALL_PREFIX=/usr -DCMAKE_BUILD_TYPE=Release
-    sudo cmake --build . -j$(nproc) --target install
-    
-## Install QuaZIP 1.3
-
-    cd ~/GPS
-    wget https://github.com/stachenov/quazip/archive/refs/tags/v1.3.tar.gz
-    tar xvzf v1.3.tar.gz
-    cd quazip-1.3
-    mkdir build
-    cd build
-    cmake .. -DCMAKE_INSTALL_PREFIX=/usr -D QUAZIP_QT_MAJOR_VERSION=5
-    sudo cmake --build . -j$(nproc) --target install
-    
-## Install Routino
-
-    cd ~/GPS
-    svn co http://routino.org/svn/trunk routino
-    cd routino
-
-Edit `Makefile.conf`:
-Set line 48 to `prefix=/usr`
-
-    make -j$(nproc)
-    sudo make install
-    
-## Install QMapShack
-
-    cd ~/GPS
-    git clone https://github.com/Maproom/qmapshack.git QMapShack
+## Additional packages installation
+    sudo apt install default-libmysqlclient-dev sqlite3 libsqlite3-dev libtiff-dev libghc-bzlib-dev libgdal-dev libroutino-dev libalglib-dev libquazip1-qt6-dev libcups2-dev  
+ 
+## Unpack source code and prepare build directory
+    cd ~/QMS
+    unzip -x ~/qmapshack-dev.zip
     mkdir build_QMapShack
     cd build_QMapShack
-    cmake ../QMapShack -DCMAKE_INSTALL_PREFIX=/usr
-    make -j$(nproc)
+
+## Configure, build then install
+    cmake ../qmapshack-dev -DCMAKE_PREFIX_PATH=/opt/QT/6.10.1/gcc_64/ -DCMAKE_INSTALL_PREFIX=/usr make -j6   #here 6 processors are used
     sudo make install
     
-## Run QMapShack
-
-    qmapshack
     
-## Adjust user rights for online help (F1)
+## Run
+    bin/qmapshack
 
-    sudo chmod 777 /usr/share/doc/HTML
-    sudo chmod 777 /usr/share/doc/HTML/QM[S,T]Help.q[c,h][c,h]
+
+## Remarks
+    Because used QT version (6.10) is different than the one which which comes with Ubuntu 24.04.3 (6.4)
+    ./bin/qmapshack is using the correct QT libraries, e.g.:   
+     $ ldd ./bin/qmapshack | egrep 'Qt6Core.so|quazip'
+      libquazip1-qt6.so.1 => /lib/x86_64-linux-gnu/libquazip1-qt6.so.1 (0x00007ecca2b25000)
+      libQt6Core.so.6 => /opt/QT/6.10.1/gcc_64/lib/libQt6Core.so.6 (0x00007ecc91c00000)
+
+    But system libraries, e.g. libquazip are linked against the QT libraries from the system
+     $ ldd /usr/lib/x86_64-linux-gnu/libquazip1-qt6.so | grep libQt6Core.so
+      libQt6Core.so.6 => /lib/x86_64-linux-gnu/libQt6Core.so.6 (0x000073e611a00000)
+
+    It is possible to use the script below to indicate what libraries to use:
+     sudo tee /usr/local/bin/qmapshack-qt610 >/dev/null <<'EOF' 
+     #!/usr/bin/env bash
+     export LD_LIBRARY_PATH=/opt/QT/6.10.1/gcc_64/lib
+     export QT_PLUGIN_PATH=/opt/QT/6.10.1/gcc_64/plugins
+     export QML2_IMPORT_PATH=/opt/QT/6.10.1/gcc_64/qml 
+     exec /usr/bin/qmapshack "$@"
+     EOF
     
-## Install development environment
+     sudo chmod +x /usr/local/bin/qmapshack-qt610
 
-    sudo apt install qtcreator qt5-doc
+     Then run using
+      qmapshack-qt610
 
 - - -
-[Prev](BuildUbuntuPROJ8) (Ubuntu version < 22.04) | [Home](Home) | [Manual](DocMain) | [Index](AxAdvIndex) | [Top](#) | (Linux Mint 20.1) [Next](BuildLinuxMintPROJ8)
+
+[Prev](BuildFedora) (Fedora) | [Home](Home) | [Manual](DocMain) | [Index](AxAdvIndex) | [Top](#) |  (OSX) [Next](BuildOSX)
