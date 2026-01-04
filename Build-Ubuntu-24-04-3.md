@@ -58,7 +58,8 @@
     cd build_QMapShack
 
 ## Configure, build then install
-    cmake ../qmapshack-dev -DCMAKE_PREFIX_PATH=/opt/QT/6.10.1/gcc_64/ -DCMAKE_INSTALL_PREFIX=/usr make -j6   #here 6 processors are used
+    cmake ../qmapshack-dev -DCMAKE_PREFIX_PATH=/opt/QT/6.10.1/gcc_64/ -DCMAKE_INSTALL_PREFIX=/usr 
+    make -j6   #here 6 processors are used
     sudo make install
     
     
@@ -67,7 +68,7 @@
 
 
 ## Remarks
-    Because used QT version (6.10) is different than the one which which comes with Ubuntu 24.04.3 (6.4)
+    Because used QT version (6.10) is different than the one which comes with Ubuntu 24.04.3 (6.4)
     ./bin/qmapshack is using the correct QT libraries, e.g.:   
      $ ldd ./bin/qmapshack | egrep 'Qt6Core.so|quazip'
       libquazip1-qt6.so.1 => /lib/x86_64-linux-gnu/libquazip1-qt6.so.1 (0x00007ecca2b25000)
