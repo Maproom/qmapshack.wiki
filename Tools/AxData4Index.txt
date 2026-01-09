@@ -236,6 +236,20 @@ ___Basic usage___
                 * [Setup for each build environment](BuildFedora#user-content-setup-for-each-build-environment)
                 * [Install in system environment](BuildFedora#user-content-install-in-system-environment)
     
+    * [Ubuntu 24.04.3](Build-Ubuntu-24-04-3)
+         1. Install|on Ubuntu
+         1. Ubuntu-24.04|install QMS
+    
+        * [System preparation](Build-Ubuntu-24-04-3#user-content-system-preparation)
+        * [QT 6.10 installation](Build-Ubuntu-24-04-3#user-content-qt-610-installation)
+        * [Additional packages installation](Build-Ubuntu-24-04-3#user-content-additional-packages-installation)
+        * [Unpack source code and prepare build directory](Build-Ubuntu-24-04-3#user-content-unpack-source-code-and-prepare-build-directory)
+        * [Configure, build then install](Build-Ubuntu-24-04-3#user-content-configure-build-then-install)
+        * [Run](Build-Ubuntu-24-04-3#user-content-run)
+        * [Remarks](Build-Ubuntu-24-04-3#user-content-remarks)    
+    
+    
+    
     * [OSX](BuildOSX)  
          1. Compilation|OSX
          1. Mac OSX|compilation    
@@ -1509,6 +1523,9 @@ Toolbar
                 1. Data|copy vs. clone
                 1. Copy|data
                 1. Clone|data
+            
+            * [How to convert a Mapsforge POI format version 3 file to POI format version 2?](DocFaqHandling#user-content-how-to-convert-a-mapsforge-poi-format-version-3-file-to-poi-format-version-2)
+                1. Mapsforge|Convert Mapsforge format
             
             
             * [Routing](DocFaqRouting)

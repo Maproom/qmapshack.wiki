@@ -12,4 +12,4 @@
 ***For information about building QMapSack on OSX refer to the file `MacOSX/README.md` in the QMapShack sources.***
 
 - - -
-[Prev](BuildFedora) (Fedora) | [Home](Home) | [Manual](DocMain) | [Index](AxAdvIndex) | [Top](#) | (QMapShack AppImages for some Linux versions) [Next](DocQMSAppImage)
+[Prev](Build-Ubuntu-24-04-3) (Ubuntu 24.04.3) | [Home](Home) | [Manual](DocMain) | [Index](AxAdvIndex) | [Top](#) | (QMapShack AppImages for some Linux versions) [Next](DocQMSAppImage)

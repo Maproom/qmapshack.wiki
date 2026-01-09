@@ -1,3 +1,6 @@
+Prev () | [Home](Home) | [Manual](DocMain) | [Index](AxAdvIndex) | () Next
+- - -
+
 # Table of contents (abbreviated)
 
 ___Do not edit - automatically created from DocMain!___
@@ -171,6 +174,7 @@ ___Do not edit - automatically created from DocMain!___
         * [How to edit tracks without losing track data?](DocFaqHandling#user-content-how-to-edit-tracks-without-losing-track-data)
         * [How to compose a track from pieces of other tracks?](DocFaqHandling#user-content-how-to-compose-a-track-from-pieces-of-other-tracks)
         * [What is the difference between a clone and a copy of a QMS GIS object?](DocFaqHandling#user-content-what-is-the-difference-between-a-clone-and-a-copy-of-a-qms-gis-object)
+        * [How to convert a Mapsforge POI format version 3 file to POI format version 2?](DocFaqHandling#user-content-how-to-convert-a-mapsforge-poi-format-version-3-file-to-poi-format-version-2)
     * [Routing](DocFaqRouting)
         * [Why do route instructions use different languages?](DocFaqRouting#user-content-why-do-route-instructions-use-different-languages)
         * [Is there a possibility to choose the preferred road class when routing?](DocFaqRouting#user-content-is-there-a-possibility-to-choose-the-preferred-road-class-when-routing)
@@ -323,3 +327,6 @@ ___Do not edit - automatically created from DocMain!___
     * [Appendix](AxAdvToc#user-content-appendix)
 * [Glossary](AxGlossary)
 * [Index](AxAdvIndex)
+
+- - -
+Prev () | [Home](Home) | [Manual](DocMain) | [Index](AxAdvIndex) | [Top](#) | () Next

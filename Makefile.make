@@ -23,7 +23,7 @@
 # - Python 3.6 or better, used Python scripts are not executable and might not have correct shebang lines.
 # - Python package "Pillow" version 3.2.1 or better (to install run: `pip install --upgrade Pillow`)
 # - Python package "Markdown" version 7.0.0 or better (to install run: `pip install --upgrade Markdown`)
-# - qhelpgenerator (from Qt5 installation, use `qcollectiongenerator` if in older versions `qhelpgenerator` is not yet available)
+# - qhelpgenerator (from Qt6 installation, use `qcollectiongenerator` if in older versions `qhelpgenerator` is not yet available)
 # - (Gnu)make 4.1
 # - msys2 for Windows
 # - git
@@ -45,12 +45,12 @@
 #   Qt Collection Generator version 1.0 (Qt 5.9.5)
 #   git 2.17.1
 
-# Software versions used with Windows10 for tests:
+# Software versions used with Windows11 for tests:
 #   make 4.4.1
-#   Qt6.9.1
+#   Qt6.10.0
 #   Python 3.13.5
-#   Qt Help generator version 1.0 (Qt 6.9.1) (`qhelpgenerator`, if not available, use deprecated `qcollectiongenerator`)
-#   git 2.49.0.windows.1
+#   Qt Help generator version 1.0 (Qt 6.10.0) (`qhelpgenerator`, if not available, use deprecated `qcollectiongenerator`)
+#   git 2.52.0.windows.1
 #   GNU bash, version 5.2.37(2)-release (x86_64-pc-cygwin)
 
 # Used files:
@@ -95,10 +95,10 @@ VERBOSE ::=
 
 # Example of OS-specific setup:
 ifeq ($(OS),Windows_NT)
-    PYTHON        ::= c:/uti/Python313/python.exe
-    HELPGENERATOR ::= d:/Qt/5.12.3/6.9.1/msvc2022_64/bin/qhelpgenerator.exe
-    ASSISTANT     ::= d:/Qt/5.12.3/6.9.1/msvc2022_64/bin/assistant.exe
-    GIT           ::= d:/uti/Git/cmd/git.exe
+    PYTHON        ::= c:/uti/Python314/python.exe
+    HELPGENERATOR ::= c:/Qt/6.10.0/msvc2022_64/bin/qhelpgenerator.exe
+    ASSISTANT     ::= c:/Qt/6.10.0/msvc2022_64/bin/assistant.exe
+    GIT           ::= "C:/Program Files/Git/cmd\git.exe"
 else
     PYTHON        ::= python3
 

@@ -1,3 +1,5 @@
+[Prev](AxGlossary) (Glossary) | [Home](Home) | [Manual](DocMain) | [Index](AxAdvIndex) | () Next
+- - -
 
 # Index
 
@@ -722,7 +724,7 @@ _The symbol_ " ⊞ " _is used as a separator in the case that several links belo
 :  [Linux Mint 20.1](BuildLinuxMintPROJ8 "Linux Mint 20.1")
 
 **Install, on Ubuntu**
-:  [Ubuntu version 22.04](BuildUbuntu22-04 "Ubuntu version 22.04") ⊞ [Ubuntu version < 22.04](BuildUbuntuPROJ8 "Ubuntu version < 22.04")
+:  [Ubuntu 24.04.3](Build-Ubuntu-24-04-3 "Ubuntu 24.04.3") ⊞ [Ubuntu version 22.04](BuildUbuntu22-04 "Ubuntu version 22.04") ⊞ [Ubuntu version < 22.04](BuildUbuntuPROJ8 "Ubuntu version < 22.04")
 
 **Installation, language selection and change**
 :  [How to change the GUI language?](DocFaqConfig#user-content-how-to-change-the-gui-language "How to change the GUI language?")
@@ -984,6 +986,9 @@ _The symbol_ " ⊞ " _is used as a separator in the case that several links belo
 
 **Mapsforge map, convert to raster map**
 :  [Which raster map formats are supported?](DocFaqMaps#user-content-which-raster-map-formats-are-supported "Which raster map formats are supported?")
+
+**Mapsforge, Convert Mapsforge format**
+:  [How to convert a Mapsforge POI format version 3 file to POI format version 2?](DocFaqHandling#user-content-how-to-convert-a-mapsforge-poi-format-version-3-file-to-poi-format-version-2 "How to convert a Mapsforge POI format version 3 file to POI format version 2?")
 
 **Mapsforge, map**
 :  [Mapsforge Maps](DocBasicsMapDem#user-content-mapsforge-maps "Mapsforge Maps")
@@ -1854,6 +1859,9 @@ _The symbol_ " ⊞ " _is used as a separator in the case that several links belo
 **Ubuntu-22.04, install QMS**
 :  [Ubuntu version 22.04](BuildUbuntu22-04 "Ubuntu version 22.04")
 
+**Ubuntu-24.04, install QMS**
+:  [Ubuntu 24.04.3](Build-Ubuntu-24-04-3 "Ubuntu 24.04.3")
+
 **Undo, edit**
 :  [Undo/redo](DocGisItemsEditMultiple#user-content-undoredo "Undo/redo")
 
@@ -2059,3 +2067,6 @@ _The symbol_ " ⊞ " _is used as a separator in the case that several links belo
 
 **Workspace, setup**
 :  [Workspace setup](AdvSetup#user-content-workspace-setup "Workspace setup")
+
+- - -
+[Prev](AxGlossary) (Glossary) | [Home](Home) | [Manual](DocMain) | [Index](AxAdvIndex) | [Top](#) | () Next
