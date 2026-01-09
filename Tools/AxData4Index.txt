@@ -245,7 +245,7 @@ ___Basic usage___
         * [Additional packages installation](Build-Ubuntu-24-04-3#user-content-additional-packages-installation)
         * [Unpack source code and prepare build directory](Build-Ubuntu-24-04-3#user-content-unpack-source-code-and-prepare-build-directory)
         * [Configure, build then install](Build-Ubuntu-24-04-3#user-content-configure-build-then-install)
-        * [Run](Build-Ubuntu-24-04-3#user-content-run)
+        * [Run QMapShack](Build-Ubuntu-24-04-3#user-content-run-qmapshack)
         * [Remarks](Build-Ubuntu-24-04-3#user-content-remarks)    
     
     

@@ -1,3 +1,6 @@
+[Prev](AxMenuStructure) (Main and context menu overview) | [Home](Home) | [Manual](DocMain) | [Index](AxAdvIndex) | (Glossary) [Next](AxGlossary)
+- - -
+
 # Complete table of contents
 
 ___Do not edit - automatically created from DocMain!___
@@ -202,7 +205,7 @@ ___Do not edit - automatically created from DocMain!___
                 * [Additional packages installation](Build-Ubuntu-24-04-3#user-content-additional-packages-installation)
                 * [Unpack source code and prepare build directory](Build-Ubuntu-24-04-3#user-content-unpack-source-code-and-prepare-build-directory)
                 * [Configure, build then install](Build-Ubuntu-24-04-3#user-content-configure-build-then-install)
-                * [Run](Build-Ubuntu-24-04-3#user-content-run)
+                * [Run QMapShack](Build-Ubuntu-24-04-3#user-content-run-qmapshack)
                 * [Remarks](Build-Ubuntu-24-04-3#user-content-remarks)
         * [OSX](BuildOSX)
     * [QMapShack AppImages for some Linux versions](DocQMSAppImage)    
@@ -770,3 +773,6 @@ ___Do not edit - automatically created from DocMain!___
     * [U](AxAdvIndex#user-content-u)
     * [V](AxAdvIndex#user-content-v)
     * [W](AxAdvIndex#user-content-w)
+
+- - -
+[Prev](AxMenuStructure) (Main and context menu overview) | [Home](Home) | [Manual](DocMain) | [Index](AxAdvIndex) | [Top](#) | (Glossary) [Next](AxGlossary)

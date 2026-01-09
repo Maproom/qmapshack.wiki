@@ -32,20 +32,17 @@
 * Register for a Qt Account and download the Qt Maintenance Tool at https://doc.qt.io/qt-6/qt-online-installation.html
 * Make the Qt Maintenance Tool executable: 
 
-    ~~~
-    chmod u+x qt-online-installer-linux-x64-4.10.0.run
-    ~~~
+    
+        chmod u+x qt-online-installer-linux-x64-4.10.0.run
+    
 * Install following packages required by the installer: 
 
-    ~~~
-    sudo apt install libxcb-cursor0 libxcb-cursor-dev
-    ~~~
+        sudo apt install libxcb-cursor0 libxcb-cursor-dev
     
 * Start the `Qt Maintenance Tool`: 
 
-    ~~~
-    ./qt-online-installer-linux-x64-4.10.0.run
-    ~~~
+        ./qt-online-installer-linux-x64-4.10.0.run
+
     
 * Select QT install directory at `/opt/QT`
 * Select the `Custom Installation`, because in addition to the standard installation, the following objects are needed:
@@ -58,69 +55,58 @@
     
 ## Additional packages installation
 
-~~~
-sudo apt install default-libmysqlclient-dev sqlite3 libsqlite3-dev libtiff-dev libghc-bzlib-dev libgdal-dev libroutino-dev libalglib-dev libquazip1-qt6-dev libcups2-dev  
-~~~
+
+    sudo apt install default-libmysqlclient-dev sqlite3 libsqlite3-dev libtiff-dev libghc-bzlib-dev libgdal-dev libroutino-dev libalglib-dev libquazip1-qt6-dev libcups2-dev  
+
  
 ## Unpack source code and prepare build directory
 
-~~~
-cd ~/QMS
-unzip -x ~/qmapshack-dev.zip
-mkdir build_QMapShack
-cd build_QMapShack
-~~~
+    cd ~/QMS
+    unzip -x ~/qmapshack-dev.zip
+    mkdir build_QMapShack
+    cd build_QMapShack
+
     
 ## Configure, build then install
 
-~~~
-cmake ../qmapshack-dev -DCMAKE_PREFIX_PATH=/opt/QT/6.10.1/gcc_64/ -DCMAKE_INSTALL_PREFIX=/usr 
-make -j6   #here 6 processors are used
-sudo make install
-~~~    
+    cmake ../qmapshack-dev -DCMAKE_PREFIX_PATH=/opt/QT/6.10.1/gcc_64/ -DCMAKE_INSTALL_PREFIX=/usr 
+    make -j6   #here 6 processors are used
+    sudo make install
+   
     
 ## Run QMapShack
 
-~~~
-bin/qmapshack
-~~~
+    bin/qmapshack
+
 
 ## Remarks
 
 * The used QT version (6.10) is different to the one which comes with Ubuntu 24.04.3 (6.4)
 * `./bin/qmapshack` is using the correct QT libraries, e.g.:   
      
-    ~~~ 
-    $ ldd ./bin/qmapshack | egrep 'Qt6Core.so|quazip'
-    libquazip1-qt6.so.1 => /lib/x86_64-linux-gnu/libquazip1-qt6.so.1 (0x00007ecca2b25000)
-    libQt6Core.so.6 => /opt/QT/6.10.1/gcc_64/lib/libQt6Core.so.6 (0x00007ecc91c00000)
-    ~~~
+        $ ldd ./bin/qmapshack | egrep 'Qt6Core.so|quazip'
+        libquazip1-qt6.so.1 => /lib/x86_64-linux-gnu/libquazip1-qt6.so.1 (0x00007ecca2b25000)
+        libQt6Core.so.6 => /opt/QT/6.10.1/gcc_64/lib/libQt6Core.so.6 (0x00007ecc91c00000)
     
     But system libraries, e.g. `libquazip` are linked against the QT libraries from the system
     
-    ~~~
-    $ ldd /usr/lib/x86_64-linux-gnu/libquazip1-qt6.so | grep libQt6Core.so
-    libQt6Core.so.6 => /lib/x86_64-linux-gnu/libQt6Core.so.6 (0x000073e611a00000)
-    ~~~
+        $ ldd /usr/lib/x86_64-linux-gnu/libquazip1-qt6.so | grep libQt6Core.so
+        libQt6Core.so.6 => /lib/x86_64-linux-gnu/libQt6Core.so.6 (0x000073e611a00000)
+        
 * It is possible to use the script below to indicate what libraries to use:
   
-    ~~~
-    sudo tee /usr/local/bin/qmapshack-qt610 >/dev/null <<'EOF' 
-    #!/usr/bin/env bash
-    export LD_LIBRARY_PATH=/opt/QT/6.10.1/gcc_64/lib
-    export QT_PLUGIN_PATH=/opt/QT/6.10.1/gcc_64/plugins
-    export QML2_IMPORT_PATH=/opt/QT/6.10.1/gcc_64/qml 
-    exec /usr/bin/qmapshack "$@"
-    EOF
+        sudo tee /usr/local/bin/qmapshack-qt610 >/dev/null <<'EOF' 
+        #!/usr/bin/env bash
+        export LD_LIBRARY_PATH=/opt/QT/6.10.1/gcc_64/lib
+        export QT_PLUGIN_PATH=/opt/QT/6.10.1/gcc_64/plugins
+        export QML2_IMPORT_PATH=/opt/QT/6.10.1/gcc_64/qml 
+        exec /usr/bin/qmapshack "$@"
+        EOF
+        sudo chmod +x /usr/local/bin/qmapshack-qt610
     
-    sudo chmod +x /usr/local/bin/qmapshack-qt610
-    ~~~
+    Then run QMapShack using
     
-    Then run using
-    
-    ~~~    
-    qmapshack-qt610
-    ~~~
+        qmapshack-qt610
 
 - - -
 [Prev](BuildFedora) (Fedora) | [Home](Home) | [Manual](DocMain) | [Index](AxAdvIndex) | [Top](#) | (OSX) [Next](BuildOSX)
