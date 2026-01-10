@@ -44,7 +44,7 @@ cfg["QMS"] = {
 # configuration for QMT part
 cfg["QMT"] = {
 # define folder to be considered
-"filedir": r"..\QMapTool", 
+"filedir": r"../QMapTool", 
 
 # name of complete table of contents file
 "outf": r"../QMapTool/QMTAxAdvToc.md",
