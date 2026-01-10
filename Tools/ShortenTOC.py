@@ -15,8 +15,8 @@ index = "* [Index](AxAdvIndex)"                                      # identify 
 
 dontcopy = True                                                      # don't copy line if True (used to drop navbar)
 
-toc = r"..\AxAdvToc.md"                                              # complete TOC
-otoc = r"d:..\AxAdvTocAbbr.md"                                       # abbreviated TOC
+toc = r"../AxAdvToc.md"                                              # complete TOC
+otoc = r"../AxAdvTocAbbr.md"                                       # abbreviated TOC
 
 
 inpf = open(toc, "r", encoding="utf-8")
