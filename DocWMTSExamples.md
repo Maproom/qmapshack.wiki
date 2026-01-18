@@ -136,7 +136,6 @@ In this template replace
 ## Examples
 
 
----
 
 * **Layer:** web
 

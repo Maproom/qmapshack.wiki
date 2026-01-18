@@ -380,7 +380,7 @@ Here is an example of route optimization:
 [NoGo]:          DocGisItemsRouting#user-content-using-no-go-areas-and-lines                 "Handling no-go areas"
 [Routing]:       DocGisItemsRouting#user-content-description-of-routing-methods-in-qmapshack "Routing options in toolbar"
 [EditMultiPts]:  DocGisItemsEditMultiple#user-content-edit-line-points                       "Edit multi-point objects"    
-[LineEdit]:      DocGisItemsEditMultiple#user-content-line-edit-mode                         "Line edit mode"    
+
 [Tags]:          DocDataSearch#user-content-tagging-data                                     "Add tags to data"    
 [CreateWpt]:     DocGisItemsWpt#user-content-create-waypoint                                 "Create waypoint"
 [CreateMultiPt]: DocGisItemsEditMultiple#user-content-create-new-data                        "Create multi-point object"

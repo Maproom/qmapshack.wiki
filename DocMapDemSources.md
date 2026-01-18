@@ -49,7 +49,7 @@ Maps listed in the following table cover the whole world.
 | **Elevation (DEM) data** |
 | ViewFinder | [ViewFinder](http://viewfinderpanoramas.org/dem3.html) | offline | select data precision and region | |
 | SRTM | [SRTM](https://earthexplorer.usgs.gov/)  | offline | select data precision and region | Registration required! |
-| ~~Worldwide online DEM~~ | ~~[World-wide online DEM](Downloads/World_Online_SRTM900.wcs)~~ | ~~online~~ | save the WCS (Web Coverage Service) file shown in the link and activate it. <br>_Remark for Windows users:_ needs special supplementary [installation](DocMapsTipsRasterDEM#user-content-dem-data-from-wcs-web-coverage-service-servers). | Service no longer online! |
+| *Worldwide online DEM* | *[World-wide online DEM](Downloads/World_Online_SRTM900.wcs)* | *online* | save the WCS (Web Coverage Service) file shown in the link and activate it. <br>_Remark for Windows users:_ needs special supplementary [installation](DocMapsTipsRasterDEM#user-content-dem-data-from-wcs-web-coverage-service-servers). | ***Service no longer online!*** |
 
 Some more maps can be found in the [package online.zip](https://www.mtb-touring.net/wp-content/uploads/Onlinemaps.zip) maintained by Emi (www.mtb-touring.net).
 

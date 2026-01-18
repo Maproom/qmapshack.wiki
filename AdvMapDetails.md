@@ -464,7 +464,7 @@ This synchronization of maps in different map views can be switched on with the 
 [hillshadinghigh]:     images/DocAdv/Hillshading_High.jpg
 [hillshadingmixed]:    images/DocAdv/Hillshading_Mixed.jpg
 [hillshadingmap]:      images/DocAdv/Hillshading_WithMap.jpg
-[hillshadingreduced]:  images/DocAdv/Hillshading_reduced.jpg
+
 [slopeshading]:        images/DocAdv/Slopeshading.jpg
 [elevationlimit]:      images/DocAdv/ElevationLimit.jpg
 [hillslopeshading]:    images/DocAdv/HillSlopeShading.jpg

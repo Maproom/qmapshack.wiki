@@ -882,7 +882,7 @@ Since most servers support the world-wide coordinate reference systems EPSG:4326
 
 The TMS file for the CRS `EPSG:4326` has the form
 
-```xml
+```
 <TMS>
 <Layer idx="0">
 <Title>TITLE</Title>
@@ -908,7 +908,7 @@ The TMS file for the CRS `EPSG:4326` has the form
 
 The TMS file for the CRS `EPSG:3857` has the form
 
-```xml
+```
 <TMS>
 <Layer idx="0">
 <Title>TITLE</Title>
@@ -932,7 +932,7 @@ In both cases the term `TITLE` resp. `COPYRIGHT` is to be replaced by a descript
 The placeholder `URL` is to be replaced by a complete URL. All values required for building this URL can be found in the WMS capabilities file for the given WMS server. The capabilities file can be downloaded from the homepage of the server. Details are explained using the following extract of a WMS capabilities file for a [Spanish WMS server][ign.es] as an example.
 
 
-```xml
+```
     <?xml version="1.0" encoding="UTF-8"?>
 1   <WMS_Capabilities ... version="1.3.0" ...>
       <Service>

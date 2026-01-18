@@ -1,7 +1,6 @@
 [Prev](BuildWindowsGdalWithAdditionalFormats) (GDAL support for additional map formats) | [Home](Home) | [Manual](DocMain) | [Index](AxAdvIndex) | (Ubuntu-14.04) [Next](Ubuntu-14.04-HowTo)
 - - -
 
-# Build QMapShack for Windows using GISInternals
 
 ***Table of contents***
 
@@ -15,6 +14,8 @@
 
 * * * * * * * * * *
  
+ 
+# Build QMapShack for Windows using GISInternals 
 
 
 ## Introduction

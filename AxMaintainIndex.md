@@ -246,7 +246,7 @@ These steps are required to remove inconsistencies of this type:
     * An index entry "__Track|select range in edit mode__" was added ("__+__" marker!) to the raw index.
     * There is index entry "__Tratck|select range in edit mode__"  not found in the raw index ("__-__" marker! This line is found in the index).
     * Necessary steps:
-        * Find the "[...](...)" strings in the raw index, i.e. find the subsections where the index entries are defined.
+        * Find the `\[...\]\(...\)` strings in the raw index, i.e. find the subsections where the index entries are defined.
         * Decide about the necessary index changes for the given subsection. In the given case: nothing to do - a spelling error was corrected in the raw index file.
 
 ## Updating the index
@@ -301,11 +301,11 @@ This is a recommended sequence of steps when editing the index in a local copy o
 
 * No index entries are inserted for the following manual pages:
 
-    * [Playground - start your new Wiki page](DocPlayground)
+    * Playground - start your new Wiki page
     * [Hotkeys](AxHotkeys)
-    * [Complete table of contents](AxAdvToc)
+    * Complete table of contents
     * [Glossary](AxGlossary)
-    * [Index](AxAdvIndex)
+    * Index
 
 * Running the scripts mentioned on this page requires a local copy of the Wiki on your computer.
 
