@@ -545,8 +545,7 @@ xcopy %QMSI_GIS_PATH%\bin\proj9\share share\proj /s /i
 [updmsys2]:      https://www.msys2.org/docs/updating          "Update MSYS2"
 
 [examples]:      #user-content-configuration-examples
-[copyfiles]:     #user-content-example-of-file-copy-script
-
+[copyfiles]:     #user-content-example-of-copy-files-batch-script
 
 - - -
 [Prev](BuildWindowsGdalWithAdditionalFormats) (GDAL support for additional map formats) | [Home](Home) | [Manual](DocMain) | [Index](AxAdvIndex) | [Top](#) | (Ubuntu-14.04) [Next](Ubuntu-14.04-HowTo)
