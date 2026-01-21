@@ -10,7 +10,7 @@
     * [Build QMS](#user-content-build-qms)
     * [Configuration examples](#user-content-configuration-examples)
         * [Common configuration file `Common.cfg`](#user-content-common-configuration-file-commoncfg)
-        * [Quazip configuration file `Quazip_only.cfg`](#user-content-quazip-configuration-file quazip_onlycfg)
+        * [Quazip configuration file `Quazip_only.cfg`](#user-content-quazip-configuration-file-quazip_onlycfg)
         * [QMS configuration file `QMS_only.cfg`](#user-content-qms-configuration-file-qms_onlycfg)
     * [Example of copy files batch script](#user-content-example-of-copy-files-batch-script)
     
