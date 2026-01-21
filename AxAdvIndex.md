@@ -105,11 +105,17 @@ _The symbol_ " ⊞ " _is used as a separator in the case that several links belo
 **Clone, data**
 :  [What is the difference between a clone and a copy of a QMS GIS object?](DocFaqHandling#user-content-what-is-the-difference-between-a-clone-and-a-copy-of-a-qms-gis-object "What is the difference between a clone and a copy of a QMS GIS object?")
 
+**CMake, Windows compilation**
+:  [Get required packages](BuildWindowsGisinternals#user-content-get-required-packages "Get required packages")
+
 **Commandline, parameters**
 :  [Commandline parameters](DocCmdOptions "Commandline parameters")
 
 **CompeGPS, map**
 :  [Raster Maps](DocBasicsMapDem#user-content-raster-maps "Raster Maps")
+
+**Compilation, CMake**
+:  [Get required packages](BuildWindowsGisinternals#user-content-get-required-packages "Get required packages")
 
 **Compilation, Linux Mint**
 :  [Linux Mint 19.x](BuildLinuxMint19 "Linux Mint 19.x")
@@ -1035,6 +1041,9 @@ _The symbol_ " ⊞ " _is used as a separator in the case that several links belo
 **MrSID, use for maps**
 :  [ECW, MBTILES and MrSID maps](DocMapsTipsRasterDEM#user-content-ecw-mbtiles-and-mrsid-maps "ECW, MBTILES and MrSID maps")
 
+**msys2, Windows**
+:  [Get required packages](BuildWindowsGisinternals#user-content-get-required-packages "Get required packages")
+
 **Multi-point data, create**
 :  [Create new data](DocGisItemsEditMultiple#user-content-create-new-data "Create new data")
 
@@ -1236,6 +1245,9 @@ _The symbol_ " ⊞ " _is used as a separator in the case that several links belo
 
 **QMS, load file**
 :  [Load GPX Files](DocHandleGpxFiles#user-content-load-gpx-files "Load GPX Files")
+
+**Qt6, Windows**
+:  [Get required packages](BuildWindowsGisinternals#user-content-get-required-packages "Get required packages")
 
 **Quickstart help, English**
 :  [Quickstart English](DocQuickStartEnglish "Quickstart English")
@@ -1992,6 +2004,21 @@ _The symbol_ " ⊞ " _is used as a separator in the case that several links belo
 
 **Windows registry, use**
 :  [Commandline parameters](DocCmdOptions "Commandline parameters")
+
+**Windows, Microsoft Visual Studio**
+:  [Get required packages](BuildWindowsGisinternals#user-content-get-required-packages "Get required packages")
+
+**Windows, MSVC**
+:  [Get required packages](BuildWindowsGisinternals#user-content-get-required-packages "Get required packages")
+
+**Windows, msys2**
+:  [Get required packages](BuildWindowsGisinternals#user-content-get-required-packages "Get required packages")
+
+**Windows, Qt6**
+:  [Get required packages](BuildWindowsGisinternals#user-content-get-required-packages "Get required packages")
+
+**Windows, QuaZip**
+:  [Get required packages](BuildWindowsGisinternals#user-content-get-required-packages "Get required packages")
 
 **WMS, accessed with TMS**
 :  [Use WMS server as TMS server](DocMapsTipsOnline#user-content-use-wms-server-as-tms-server "Use WMS server as TMS server")

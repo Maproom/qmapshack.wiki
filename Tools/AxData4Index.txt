@@ -127,12 +127,26 @@ ___Basic usage___
         * [Additional binaries needed to compile PROJ.4 version 6](BuildWindowsGdalWithAdditionalFormats#user-content-additional-binaries-needed-to-compile-proj4-version-6)  
          
     * [Build QMapShack for Windows using GISInternals](BuildWindowsGisinternals)
+   
         * [Introduction](BuildWindowsGisinternals#user-content-introduction)
+        * [Overview of required software](BuildWindowsGisinternals#user-content-overview-of-required-software)
         * [Get required packages](BuildWindowsGisinternals#user-content-get-required-packages)
+            1. Windows|Microsoft Visual Studio
+            1. Windows|MSVC
+            1. Windows|Qt6
+            1. Qt6|Windows
+            1. Compilation|CMake
+            1. CMake|Windows compilation
+            1. Windows|QuaZip
+            1. Windows|msys2
+            1. msys2|Windows
+        
         * [Build QMS](BuildWindowsGisinternals#user-content-build-qms)
         * [Configuration examples](BuildWindowsGisinternals#user-content-configuration-examples)
-            * [CMake configuration file](BuildWindowsGisinternals#user-content-cmake-configuration-file)
-            * [Adapted file `copyfiles.bat`](BuildWindowsGisinternals#user-content-adapted-file-copyfilesbat)
+            * [Common configuration file `Common.cfg`](BuildWindowsGisinternals#user-content-common-configuration-file-commoncfg)
+            * [Quazip configuration file `Quazip_only.cfg`](BuildWindowsGisinternals#user-content-quazip-configuration-file-quazip_onlycfg)
+            * [QMS configuration file `QMS_only.cfg`](BuildWindowsGisinternals#user-content-qms-configuration-file-qms_onlycfg)
+            * [Example of copy files batch script](BuildWindowsGisinternals#user-content-example-of-copy-files-batch-script)
          
     * [Ubuntu-14.04](Ubuntu-14.04-HowTo)
         * [Build](Ubuntu-14.04-HowTo#user-content-build)
