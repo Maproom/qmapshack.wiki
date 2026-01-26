@@ -79,6 +79,43 @@ The following software packages (dependencies) are used during the QMS build pro
         * Qt WebChannel
     1. From the extensions branch, select Qt WebEngine for the selected Qt and MSVC versions   
     1. Follow the next steps to download the selected components (this includes the necessary library and header files)
+    1. Check the installed libraries by looking at the XML part of the output of the command
+    
+        ~~~
+        maintenancetool list
+        ~~~
+    
+        XML part of output:
+        
+        ~~~
+        <?xml version="1.0"?>
+        <localpackages>
+            ...
+            <package name="extensions.qtwebengine" displayname="Qt WebEngine" version="1.0.1-202503311052"/>
+            ...
+            <package name="qt.qt6.6100.addons.qt5compat.win64_msvc2022_64" displayname="Qt 5 Compatibility module for MSVC 2022 64-bit" version="6.10.0-0-202510021201"/>
+            ...
+        </localpackages>
+        ~~~
+        
+        For more information compare the [Qt6 documentation](https://doc.qt.io/qtinstallerframework/ifw-use-cases-cli.html).
+    1. Check for library updates by looking at the XML part of the output of the command
+
+        ~~~
+        maintenancetool.exe check-updates
+        ~~~        
+    
+        XML part of output:
+        
+        ~~~
+        <?xml version="1.0"?>
+        <updates>
+            ...
+            <update name="Qt WebEngine" version="10.0.0-202512021138" size="0" id="extensions.qtwebengine"/>
+            ...
+        </updates>        
+        ~~~
+    
 1. If a MySQL database is to be used in QMS: Install Qt6 MySQL driver/plugin (Qt6 doesn't provide this driver anymore):
     1. Download MySQL binaries from https://github.com/thecodemonkey86/qt_mysql_driver/releases
         1. Select `QMYSQL driver 6.10.0` (the installed Qt6 version) 
