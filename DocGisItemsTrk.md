@@ -174,6 +174,7 @@ The meaning of the toolbar options is shown in the following table:
 |  ![SetEle.png](images/icons/SetEle.png) | Replace elevation by the view's DEM data. |
 |  ![CopyTrkWithWpt.png](images/icons/CopyTrkWithWpt.png) | Copy track together with all attached waypoints into another project. |
 |  ![Route.png](images/icons/Route.png) | Convert track to route. |
+|  ![Area.png](images/icons/Area.png) | Convert track to area. |
 |  ![NoGo.png](images/icons/NoGo.png) | Toggle Nogo-Line |
 
 When clicking the `View details ...` icon the track info and edit window opens:
