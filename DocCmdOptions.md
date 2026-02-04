@@ -15,7 +15,7 @@
 |*-f*    |            | enable debug output and write it to the file *%temp%\org.qlandkarte.QMapShack.log* (Windows only) |
 |*-c*    |*<filename>*| read/write the configuration from/to a configuration file|
 |*-n*    |            | do not show splash screen|
-|*-v*    |            | display version on the console<sup>1</sup> and exit (QMapShack version > 1.19.0)|
+|*-v*    |            | display version on the console<sup>1</sup> (QMapShack version > 1.19.0)|
 |*-h*    |            | display help on commandline options on the console<sup>1</sup>|
 
 <sup>1</sup>&emsp;When started from Windows _cmd_ console, no QMapShack output is written to console.  
