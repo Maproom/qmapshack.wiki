@@ -9,8 +9,7 @@
         * [BRouter](#brouter)
         * [Routino](#routino)
             * [Create Routino database](#create-routino-database)
-        * [MapQuest](#mapquest)
-    * [Comparison of routing engines](#comparison-of-routing-engines)
+        * [Comparison of routing engines](#comparison-of-routing-engines)
     * [Other routing information](#other-routing-information)
     * [Using no-go areas and lines](#using-no-go-areas-and-lines)
         * [Purpose of no-go areas and lines](#purpose-of-no-go-areas-and-lines)
@@ -123,9 +122,8 @@ The selection and configuration of a routing engine for automatic routing takes 
 
 The following routing engines (routers) can be selected in the scrollbox on the top of this window::
 
-* BRouter (online or offline),
-* Routino (offline),
-* MapQuest (online),
+* BRouter (online or offline)
+* Routino (offline)
 
 Offline routers use special routing databases. The preparation of these databases is part of the router setup (compare page [Overview of setup and configuration options][AdvSetup]). Typically, the data source for a routing database is [OpenStreetMap](https://www.openstreetmap.org/) data.
 
@@ -192,40 +190,26 @@ Add one or more *.pbf files to the input list. Select an output path and name pr
 compile a new database.
 
 *Attention:* PBF files can be rather big. Their conversion into Routino databases can take a long time!
-
-
-### MapQuest
-
-MapQuest is an online router. It will answer to up to 15.000 requests each month without a charge. If that limit is exceeded, the requests from all QMapShack users will stop working until the end of the month. MapQuest is better for car routes compared to Routino or BRouter. For hike and bike tours Routino or BRouter are to be prefered. 
-
-
-![maproom1.png](images/DocGisItemsRte/qms6.png)
-
-In the router configuration window select
-
-* a profile (a vehicle type),
-* a language used for route instructions,
-* road types which should be avoided.
     
 ## Comparison of routing engines
 
 (for a general comparison of routers in general see also [OSM router comparison matrix](https://wiki.openstreetmap.org/wiki/Routing/online_routers))
 
-_Feature_| _BRouter_ | _Routino_ | _MapQuest_ | _Off-road_ | _Vector_ |
----------|-----------|-----------|------------|----------|:----------:|
-choose in QMS with| Routing window / CTRL-A | Routing window / CTRL-A | Routing window / CTRL-A | CTRL-O | CTRL-V
+_Feature_| _BRouter_ | _Routino_ | _Off-road_ | _Vector_ |
+---------|-----------|-----------|------------|:----------:|
+choose in QMS with| Routing window / CTRL-A | Routing window / CTRL-A | CTRL-O | CTRL-V
 Internet used | yes or no | no | yes | no | no
-create route from list of routing points | yes | yes | yes | no | no
-route instructions | no | yes | yes | no | no
-use of elevation data in route calculation | yes | no | no | no | no
-requires installation of routing database | yes (for offline router, download necessary tiles, no further data preparation required) | yes (download necessary regional data and run special database preparation tool) | no | no | no
-requires vector map | no | no | no | no | yes
-off-road routing | (yes) | no | no | yes | no
-road class preferences | yes, in configuration files | yes, in configuration files | partially | no | manually
-user configuration | in additional configuration files | in default configuration files | no | no | no |
-cross-border routing | yes | within the region of a routing database | yes | yes | if map covers several countries
-no-go areas | yes | no | no | yes - manually | yes - manually
-on-the-fly routing | online: no, offline: yes, if switched on | yes | no | no | (yes)
+create route from list of routing points | yes | yes | no | no
+route instructions | yes | yes | no | no
+use of elevation data in route calculation | yes | no | no | no
+requires installation of routing database | yes (for offline router, download necessary tiles, no further data preparation required) | yes (download necessary regional data and run special database preparation tool) | no | no
+requires vector map | no | no | no | yes
+off-road routing | (yes) | no | yes | no
+road class preferences | yes, in configuration files | yes, in configuration files | no | manually
+user configuration | in additional configuration files | in default configuration files | no | no |
+cross-border routing | yes | within the region of a routing database | yes | if map covers several countries
+no-go areas | yes | no | yes - manually | yes - manually
+on-the-fly routing | online: no, offline: yes | yes | no | (yes)
 
 
 ## Other routing information
