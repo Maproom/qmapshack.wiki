@@ -109,8 +109,8 @@ If you want to use your own icons, then there are 2 ways to do this:
 * _Use default icon directory:_
     * Add icon files to
         * `~/.config/QLandkarte/WaypointIcons` (*nix-type systems)
-        * `c:\Users\my_user_name\.config\QLandkarte\WaypointIcons` (Windows)
-        * `???` (OSX)
+        * `C:\Users\my_user_name\.config\QLandkarte\WaypointIcons` (Windows)
+        * `~/Library/Application Support/QLandkarte/QMapShack/WaypointIcons` (macOS)
 * _Use other icon directory:_
     * Put your icons in some directory.
     * Start QMapShack.
