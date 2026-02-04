@@ -26,6 +26,7 @@ Areas are multi-point data items and share the [common features][DataMultiplePts
 
 The creation of a new area is similar to the creation of a track or a route and is described [here][MultiPt]. The essential difference is that the last point created and the first one are joined by a line segment to get a closed line as border of the area.
 
+In addition, an existing track can be converted into an area.
 
 The previous image shows some areas created without using a routing engine (toolbar option `O`). Here, the border of the area consists of straight line segments joining the clicked points. The following image was obtained using a [routing engine][Routing] (toolbar option `A`). The clicked points are joined by road segments found by the router (the meaning of the various black points on the area border is explained [here][TrkPts].
 
