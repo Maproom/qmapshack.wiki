@@ -1,6 +1,8 @@
 [Prev](DocGisItemsRouting) (Routing in QMapShack) | [Home](Home) | [Manual](DocMain) | [Index](AxAdvIndex) | (Points of interest (POI)) [Next](DocGisItemsPOI)
 - - -
 
+- - -
+
 ***Table of contents***
 
 * [Waypoints](#waypoints)
@@ -50,10 +52,20 @@ To create a new waypoint proceed as follows:
     * a proximity distance (used by a GPS device to warn when approaching the waypoint or used as radius of a waypoint-based [no-go area][NoGo]),
     * the position shown is the one clicked when opening the map window context menu. If necessary, click to edit it.
     
-* Choose waypoint icon by a click on the icon symbol at the upper left corner of the window. Choose one from the list which pops-up:
-
-    ![Select waypoint icon][WptIcon]
-    
+* Choose waypoint icon by a click on the icon symbol at the upper left corner of the window. Choose one from the icon history list which pops up:  
+   
+    ![Select waypoint icon from history][WptMore]  
+   
+    or select `More...` to choose one from all available icons:  
+   
+    ![Select waypoint icon][WptIcons]  
+   
+    Waypoint icons are structured into _categories_ and _tags_. Table of visible icons can be limited by choosing one of the available categories:  
+   
+    ![Select waypoint category][WptCategory]  
+   
+    Waypoint icon names and tags can be searched. Searching is case-insensitive. To search, `start typing...`  
+   
 * Insert images linked to the waypoint by clicking the `Add image` icon ![Add image][AddImg] near the bottom of the left window border.    
     
 If a vector map is used, then a waypoint can be created from a point of interest (POI) in the map:
@@ -110,17 +122,21 @@ If you want to use your own icons, then there are 2 ways to do this:
     * Add icon files to
         * `~/.config/QLandkarte/WaypointIcons` (*nix-type systems)
         * `C:\Users\my_user_name\.config\QLandkarte\WaypointIcons` (Windows)
-        * `~/Library/Application Support/QLandkarte/QMapShack/WaypointIcons` (macOS)
-* _Use other icon directory:_
+        * `~/Library/Application Support/QLandkarte/QMapShack/WaypointIcons` (OS X/macOS)
+* _Use custom icon directory:_
     * Put your icons in some directory.
     * Start QMapShack.
-    * Go to menu entry  `Workspace - Setup waypoint icons`.
-    * In the pop-up windows click the `Open` icon and define your directory path where QMapShack can find the additional user-defined waypoint icons.
+    * Create a new waypoint or edit an existing one.
+    * Hit `More...` in window popping up.
+    * In the icon selection window click the `Open folder` icon and define your directory path where QMapShack can find the additional user-defined waypoint icons.
     * _Remark:_ As soon as a path is defined in this way, the default directory mentioned in the previous point isn't used anymore for loading icons.
     
-Icon files must be in PNG or BMP format. When creating a waypoint from icon, icon's longer side is scaled to a size of 22 pixels while maintaining the aspect ratio.
+While built-in icons already have _categories_ and _tags_ assigned, custom icons can also be assigned _categories_ and _tags_. All custom icons by default belong to category `external`. Custom directory tree is recursively searched for custom icon files. _Categories_ are assigned from custom directory's 1st level subfolder names, _tags_ are assigned from 2nd level subfolder names. Subfolder name is split into keys by separator comma. Each key becomes a category or tag.  
+Example: 2nd level subfolder name `accomodation,building` assigns tags `accomodation` and `building` to all icons in that folder.  
 
-By default, the center of the icon is mapped to the waypoint. With QMapShack versions _after_ version 1.17.1, icons in PNG format can be mapped with a user defined offset. This is especially useful for pin or needle style icons. To use this feature, the offset must be defined as PNG file's _Image Offset (oFFs)_ extension. GUI tool [_TweakPNG_](https://entropymine.com/jason/tweakpng) allows adding or editing _oFFs_ extension with arbitrary offset values, python script [_pngoffset_](https://github.com/dmahurin/pngoffset) allows setting or modifying an offset from command line. Offset is measured from icon's upper left corner. To preserve compatibility, an icon's offset value (0,0) is ignored.
+Icon files must be in PNG or BMP format. When creating a waypoint from icon, icon's longer side by default is scaled to a size of 22 pixels while maintaining the aspect ratio. Dialog `Setup Map Icon Sizes` allows to globally increase or reduce size of icons on map.
+
+By default, the center of an icon is mapped to the waypoint. With QMapShack versions _after_ version 1.17.1, icons in PNG format can be mapped with a user defined offset. This is especially useful for pin or needle style icons. To use this feature, the offset must be defined as PNG file's _Image Offset (oFFs)_ extension. GUI tool [_TweakPNG_](https://entropymine.com/jason/tweakpng) allows adding or editing _oFFs_ extension with arbitrary offset values, python script [_pngoffset_](https://github.com/dmahurin/pngoffset) allows setting or modifying an offset from command line. Offset is measured from icon's upper left corner. To preserve compatibility, an icon's offset value (0,0) is ignored.
 
 When adding an icon `Photo.png`, the icon will be listed as `Photo` in QMapShack.
 
@@ -201,14 +217,18 @@ _Remarks:_
 [WptDflt]:    images/DocGisItemsWpt/WPTNormal.jpg   "Default waypoint layout"
 [WptBubble]:  images/DocGisItemsWpt/WPTBubble1.jpg  "Waypoint bubble layout"
 [AddImg]:     images/icons/AddImage.png             "Add image"
-[WptIcon]:    images/DocGisItemsWpt/WptIcons.jpg    "Select waypoint icon"
-[WptProject]: images/DocGisItemsWpt/WptProject.jpg  "Select project for waypoint"
+[WptMore]:    images/DocGisItemsWpt/WptMore.png     "Select waypoint icon from history"
+[WptIcons]:   images/DocGisItemsWpt/WptIcons.png    "Select waypoint icon"
+[WptCategory]: images/DocGisItemsWpt/WptCategory.png "Select waypoint category"
+[WptProject]: images/DocGisItemsWpt/WptProject.png  "Select project for waypoint"
 
 [TrkCreate]:  DocGisItemsTrk#user-content-create-track           "Create a track"
 [RteCreate]:  DocGisItemsRte#user-content-create-route           "Create a route"
 [WebServ]:    DocFaqMaps#user-content-how-to-find-information-about-a-position-a-poi-on-the-web "Get location information from web service"
 [NoGo]:       DocGisItemsRouting#user-content-using-no-go-areas-and-lines  "Handling no-go areas"
 
+
+- - -
 
 - - -
 [Prev](DocGisItemsRouting) (Routing in QMapShack) | [Home](Home) | [Manual](DocMain) | [Index](AxAdvIndex) | [Top](#) | (Points of interest (POI)) [Next](DocGisItemsPOI)
