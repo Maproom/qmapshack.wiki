@@ -11,15 +11,16 @@
 
 | Switch | Parameter  | Comment                                        |
 |:------:|:----------:|------------------------------------------------|
-|*-d*    |            | enable debug output on the console<sup>1</sup> |
+|*-d*    |            | enable debug output on the console¹ |
 |*-f*    |            | enable debug output and write it to the file *%temp%\org.qlandkarte.QMapShack.log* (Windows only) |
 |*-c*    |*<filename>*| read/write the configuration from/to a configuration file|
 |*-n*    |            | do not show splash screen|
-|*-v*    |            | display version on the console<sup>1</sup> (QMapShack version > 1.19.0)|
-|*-h*    |            | display help on commandline options on the console<sup>1</sup>|
+|*-v*    |            | display version on the console¹ (QMapShack version > 1.19.0)|
+|*-h*    |            | display help on commandline options on the console¹|
 
-<sup>1</sup>&emsp;When started from Windows _cmd_ console, no QMapShack output is written to console.  
-&emsp; To see console output even with Windows, start QMapShack from Windows _powershell_ console  
+¹&emsp;Debug, version and help output goes to channel _stdout_.  
+&emsp; When started from Windows _cmd_ console, _stdout_ is not attached to console and no output is written to console.   
+&emsp; To see console output however with Windows, start QMapShack from Windows _powershell_ console  
 &emsp; by command `<QMS installation folder>\qmapshack.exe <commandline parameters> 2>&1 | write-output`
 
 If you start the application without the *-c* option the configuration will be stored wherever your system stores application configurations otherwise it is stored in *<filename>* at the end of a QMapShack run.
