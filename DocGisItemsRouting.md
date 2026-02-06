@@ -9,7 +9,7 @@
         * [BRouter](#brouter)
         * [Routino](#routino)
             * [Create Routino database](#create-routino-database)
-        * [Comparison of routing engines](#comparison-of-routing-engines)
+    * [Comparison of routing engines](#comparison-of-routing-engines)
     * [Other routing information](#other-routing-information)
     * [Using no-go areas and lines](#using-no-go-areas-and-lines)
         * [Purpose of no-go areas and lines](#purpose-of-no-go-areas-and-lines)
