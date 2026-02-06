@@ -1,8 +1,6 @@
 [Prev](DocGisItemsRouting) (Routing in QMapShack) | [Home](Home) | [Manual](DocMain) | [Index](AxAdvIndex) | (Points of interest (POI)) [Next](DocGisItemsPOI)
 - - -
 
-- - -
-
 ***Table of contents***
 
 * [Waypoints](#waypoints)
@@ -226,9 +224,6 @@ _Remarks:_
 [RteCreate]:  DocGisItemsRte#user-content-create-route           "Create a route"
 [WebServ]:    DocFaqMaps#user-content-how-to-find-information-about-a-position-a-poi-on-the-web "Get location information from web service"
 [NoGo]:       DocGisItemsRouting#user-content-using-no-go-areas-and-lines  "Handling no-go areas"
-
-
-- - -
 
 - - -
 [Prev](DocGisItemsRouting) (Routing in QMapShack) | [Home](Home) | [Manual](DocMain) | [Index](AxAdvIndex) | [Top](#) | (Points of interest (POI)) [Next](DocGisItemsPOI)
