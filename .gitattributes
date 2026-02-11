@@ -1,0 +1,18 @@
+#
+# https://help.github.com/articles/dealing-with-line-endings/
+#
+# Linux scripts should use lf
+*.sh   text eol=lf
+#
+# Windows scripts should use cllf
+*.bat  text eol=crlf
+*.cmd  text eol=crlf
+#
+# Markdown files should use lf
+*.md   text eol=lf
+#
+# Denote images that are truly binary and should never be modified
+*.bmp  binary
+*.jpg  binary
+*.png  binary
+*.svg  binary
