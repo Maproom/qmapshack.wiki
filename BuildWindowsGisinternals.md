@@ -72,10 +72,10 @@ The following software packages (dependencies) are used during the QMS build pro
     1. Open the `Qt` branch
     1. Select a Qt version with an MSVC branch compatible with the installed MSVC version (e.g. `Qt 6.10.1 - MSVC 2022 64-bit`
     1. Select at least the following additional libraries for the selected Qt version:
-        * Qt5 Compatibility Module
+        * Qt 5 Compatibility Module
         * Qt Image Formats
         * Qt Positioning
-        * Qt SerialPort
+        * Qt Serial Port
         * Qt WebChannel
     1. From the extensions branch, select Qt WebEngine for the selected Qt and MSVC versions   
     1. Follow the next steps to download the selected components (this includes the necessary library and header files)
@@ -133,7 +133,9 @@ The following software packages (dependencies) are used during the QMS build pro
         1. Install make: `pacman -S make`
         1. Install bzip2: `pacman -S mingw-w64-ucrt-x86_64-bzip2`
     1. For updating MSYS2, follow [these instructions][updmsys2].
-1. Download the latest Routino version from https://www.routino.org/download and unpack it.
+1. Download the latest Routino version from https://www.routino.org/download and unpack it to C:\msys64\home\currentUser
+
+.
 1. Goto the [GISInternals Development Kits page][gisdev]
 
     1. Select an MSVC version for the `x64` architecture compatible with the installed MSVC version.
@@ -379,7 +381,7 @@ set(Qt6_DIR			 "C:/Qt/6.10.0/msvc2022_64/lib/cmake/Qt6"			 CACHE	 PATH "" FORCE)
 set(QuaZip-Qt6_DIR			 "d:/QtProjects/QMS/quazip/quazip-1.5/install/lib/cmake/Quazip-Qt6-1.5"			 CACHE	 PATH "" FORCE)
 set(ROUT			 "routino/routino-3.4.3"			 CACHE	 STRING "" FORCE)
 set(ROUTINO_DEV_PATH			 "d:/QtProjects/QMS/routino/routino-3.4.3/install"			 CACHE	 PATH "" FORCE)
-set(ROUTINO_INCLUDE_DIR			 "d:/QtProjects/QMS/routino/routino-3.4.3/install/include"			 CACHE	 PATH "" FORCE)
+set(ROUTINO_INCLUDE_DIR			 "d:/QtProjects/QMS/routino/routino-3.4.3/install"			 CACHE	 PATH "" FORCE)
 set(ROUTINO_XML_PATH			 "d:/QtProjects/QMS/routino/routino-3.4.3/install/xml"			 CACHE	 PATH "" FORCE)
 set(UPDATE_TRANSLATIONS			 "OFF"			 CACHE	 BOOL "" FORCE)
 set(UPDATE_TRANSLATIONS_PURGE_OBSOLETE			 "OFF"			 CACHE	 BOOL "" FORCE)
