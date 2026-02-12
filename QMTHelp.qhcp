@@ -9,7 +9,7 @@
         <enableFilterFunctionality visible="true">true</enableFilterFunctionality>
         <enableFullTextSearchFallback>true</enableFullTextSearchFallback>
         <applicationIcon>doc/QMapTool.png</applicationIcon>
-        <cacheDirectory base="default">QLandkarte/HelpCache</cacheDirectory>
+        <cacheDirectory base="collection">.</cacheDirectory> 
         <aboutMenuText>
             <text>About QMT</text>
             <text language="de">Über QMT</text>

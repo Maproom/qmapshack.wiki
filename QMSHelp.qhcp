@@ -9,7 +9,7 @@
         <enableFilterFunctionality visible="true">true</enableFilterFunctionality>
         <enableFullTextSearchFallback>true</enableFullTextSearchFallback>
         <applicationIcon>doc/QMapShack.png</applicationIcon>
-        <cacheDirectory base="default">QLandkarte/HelpCache</cacheDirectory>
+        <cacheDirectory base="collection">.</cacheDirectory> 
         <aboutMenuText>
             <text>About QMS</text>
             <text language="de">Über QMS</text>
