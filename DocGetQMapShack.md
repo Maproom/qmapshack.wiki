@@ -77,7 +77,7 @@ To compile QMapShack, you need to have installed:
 
 * [Qt6](https://www.qt.io/) (>= 6.8)
 * [GDAL](https://gdal.org/) (>= 3.0)
-* [Proj4](https://proj.org/) (>= 9.0.0)
+* [PROJ](https://proj.org/) (>= 9.1.0)
 * [Routino](http://www.routino.org/) (at least 3.1)
 * [QuaZip](https://github.com/stachenov/quazip) (for Qt6)
 * CMake/Make
