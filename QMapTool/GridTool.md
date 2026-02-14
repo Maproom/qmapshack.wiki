@@ -29,7 +29,7 @@ To work with the QMT grid tool proceed as follows (compare the images in the [ex
 1. Select the menu entry `Window - Shell` to open a shell window (docked window, can be moved on the desktop).
 1. Click the `Reference tool` button in the QMT `Tools` window (docked window, can be moved on the desktop).
 1. Click the `Open` (`Add map files to list`) icon (![](QMapTool/images/PathBlue.png)) and select a raster map with a grid and known coordinate system for the grid (this means: some
-   form of the Proj.4 description of the coordinate system should be known). 
+   form of the proj description of the coordinate system should be known). 
    The raster map is loaded into the QMT map window.
 1. Click the grid tool icon (![](QMapTool/images/GridTool.png)) in the reference tool to open the grid tool (docked window, can be moved on the desktop).
 1. Zoom the map with the mouse wheel so that 1 complete grid square is displayed in the window (make it as large as reasonable).
@@ -83,9 +83,9 @@ To work with the QMT grid tool proceed as follows (compare the images in the [ex
 
     ![Set grid to World Mercator (OSM) - WGS84](QMapTool/images/ETH_GridSetting.jpg "Set grid to World Mercator (OSM) - WGS84")
 
-    ![Set proj.4 to World Mercator (OSM) - WGS84](QMapTool/images/ETH_GridSetting1.jpg "Set proj.4 to World Mercator (OSM) - WGS84")
+    ![Set proj to World Mercator (OSM) - WGS84](QMapTool/images/ETH_GridSetting1.jpg "Set proj to World Mercator (OSM) - WGS84")
 
-* Proj.4 parameters: `+proj=merc +a=6378137 +b=6378137 +lat_ts=0.001 +lon_0=0.0 +x_0=0.0 +y_0=0 +k=1.0 +units=m +nadgrids=@null +no_defs` 
+* Proj parameters: `+proj=merc +a=6378137 +b=6378137 +lat_ts=0.001 +lon_0=0.0 +x_0=0.0 +y_0=0 +k=1.0 +units=m +nadgrids=@null +no_defs` 
 * Open grid tool for referencing
 * Upper left grid corner used as first grid point and then then 3 immediate neighbors (orange points in upper left corner)
 * Coordinates of first point: Easting: 4312000 (m), Northing: 1009000 (m), horiz./vert. spacing: 1000 (m) (grid unit is km, square size is 1km by 1 km)
@@ -107,7 +107,7 @@ To work with the QMT grid tool proceed as follows (compare the images in the [ex
 
      ![Set grid to EPSG 4326](QMapTool/images/ETH_ReferenceMap1.jpg "Set grid to EPSG:4326")
 
-* Proj.4 parameters: `+init=epsg:4326`
+* Proj parameters: `+init=epsg:4326`
 * Coordinates of first point N9.035°, E38.74 (easting: longitude, northing: latitude, spacing in degrees)
 * no additional refinement of automatically created reference points
 
