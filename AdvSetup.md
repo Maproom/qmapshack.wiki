@@ -156,7 +156,7 @@ The following setup options change the layout of all map windows:
     * _Expert mode_: Define projection and datum (coordinate system) used for rendering of maps
     * _Remarks:_ 
         * Each view has its own settings!
-        * Projections using lat/lon coordinates are not supported. Don't use Proj.4 settings with `+proj=longlat`!
+        * Projections using lat/lon coordinates are not supported. Don't use proj settings with `+proj=longlat`!
         
 * Menu `View - Setup coord. format`: Select one out of 3 supported geographical coordinate formats
 
