@@ -519,7 +519,7 @@ Examples:
 
         +init=epsg:4326
         
-    more detailed proj.4 setting of this coordinate system:
+    more detailed PROJ setting of this coordinate system:
   
         +proj=longlat +datum=WGS84 +no_defs
     
@@ -527,7 +527,7 @@ Examples:
 
         +init=epsg:3857
     
-    more detailed proj.4 setting of this coordinate system:
+    more detailed PROJ setting of this coordinate system:
 
         +proj=merc +a=6378137 +b=6378137 +lat_ts=0.0 +lon_0=0.0 +x_0=0.0 +y_0=0 +k=1.0 +units=m +nadgrids=@null +wktext +no_defs  
 
@@ -540,8 +540,8 @@ The [WMTS specification][WMTSSpec] offers a wide range of possibilities to descr
 * The filename extension of a WMTS capabilities file must be `wmts`.
 * The WMTS server must support RESTful `Get` operations.
 * A `ResourceURL` entry can be found for each layer in the WMTS capabilities file. QMS can't display a map without such a piece of information. WMTS services with the support of RESTful operations provide this information whereas services that support only KVP operations in most cases don't provide it explicitly.
-* The coordinate reference systems (CRS) of all tile matrix sets in the WMTS capabilities file must be known to the Proj.4 version used in QMS.
-* The CRS of the first tile matrix set linked to a layer must have coordinate axes measured in meters. EPSG:3857 and EPSG:25830 - EPSG:25833 are examples of such coordinate systems (check the proj.4 description of the CRS for `+units=m`). 
+* The coordinate reference systems (CRS) of all tile matrix sets in the WMTS capabilities file must be known to the PROJ version used in QMS.
+* The CRS of the first tile matrix set linked to a layer must have coordinate axes measured in meters. EPSG:3857 and EPSG:25830 - EPSG:25833 are examples of such coordinate systems (check the PROJ description of the CRS for `+units=m`). 
 * The tile size of each tile matrix in the first tile matrix set of a layer must be 256 * 256. 
 * WMTS server access should be without user authentication (username/password).
 
@@ -581,7 +581,7 @@ The [WMTS standard][WMTSSpec] specifies several exchange mechanisms between clie
 If a WMTS file fulfills some [QMS-specific requirements][WMTSRequ] it can be used immediately. In some other cases, it is still possible to render the maps defined in a WMTS file:
 
 * In the case that `Restful` operations are not supported, a missing `ResourceURL` can be built from other pieces of information in the WMTS file and inserted into the WMTS file. In many cases, QMS can successfully load online maps with such an updated WMTS file. 
-* A layer can have several linked tile matrix sets. If the CRS of the first one can't be handled by QMS/Proj.4, but another one can, then put the link to this tile matrix set to the first position in the WMTS file.
+* A layer can have several linked tile matrix sets. If the CRS of the first one can't be handled by QMS/PROJ, but another one can, then put the link to this tile matrix set to the first position in the WMTS file.
 * If the server requires user authentication, then insert the authentication data manually into the resource URL in the WMTS file. An example is shown in the section ["How to build the URL when using WMS via TMS"][TMS4WMS1].
 * Instead of modifying the WMTS file, it is possible to build a TMS file with the necessary resource URL and load the online map with the help of this TMS wrapper. This approach is described in this section for layers that support CRS EPSG:3857. The resource URL in a TMS file is bound to one layer and one of the tile matrix sets linked to the layer. Authentication information can be included in the resource URL, too. 
 
