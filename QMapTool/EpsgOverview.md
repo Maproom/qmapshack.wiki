@@ -11,14 +11,14 @@
 
 QMapTool (QMT) offers a list of predefined coordinate systems for referencing raster maps. This list is taken from the GDAL sources. Some commonly used coordinate systems
 (especially some used in Germany) are not contained in this list. The purpose of this page is to provide basic information
-about some of these coordinate systems. The Proj.4 settings can then be used directly in the QMT reference tool.
+about some of these coordinate systems. The proj settings can then be used directly in the QMT reference tool.
 
 The information collected on this page is taken from the following sources:
 
 * [epsg.io](https://epsg.io)
 * [EPSG Geodetic Parameter Dataset](https://epsg.org/home.html)
 
-and from files in the `nad` subdirectory of the [Proj.4](https://proj.org/download.html#current-release) source distribution.
+and from files in the `nad` subdirectory of the [PROJ](https://proj.org/download.html#current-release) source distribution.
 
 For a known EPSG code its features can be obtained by calling
 
@@ -41,7 +41,7 @@ __EPSG 4326: WGS84, geographic__
 * __Area of use:__ World
 * __Alias names:__ 
 * __Comments:__ 
-* __Proj.4:__ `+proj=longlat +datum=WGS84 +no_defs`
+* __Proj:__ `+proj=longlat +datum=WGS84 +no_defs`
 
 __EPSG 4178: Pulkovo 42/83 (Krassowski), geographic__
 
@@ -53,7 +53,7 @@ __EPSG 4178: Pulkovo 42/83 (Krassowski), geographic__
 * __Area:__ Onshore Bulgaria, Czech Republic, Germany (former GDR), Hungary and Slovakia
 * __Alias names:__ Pulkovo 1942(83)
 * __Comments:__ In Brandenburg replaced by ETRS89. In Sachsen and Thuringen replaced by RD83 and PD83 which for practical purposes may be considered to be the same as DHDN. 
-* __Proj.4:__ `+proj=longlat +ellps=krass +towgs84=26,-121,-78,0,0,0,0 +no_defs`
+* __Proj:__ `+proj=longlat +ellps=krass +towgs84=26,-121,-78,0,0,0,0 +no_defs`
 
 **EPSG 4258: ETRS 89 (GRS80), geographic**
 
@@ -65,7 +65,7 @@ __EPSG 4178: Pulkovo 42/83 (Krassowski), geographic__
 * __Area:__ Europe
 * __Alias names:__ 
 * __Comments:__  
-* __Proj.4:__  `+proj=longlat +ellps=GRS80 +towgs84=0,0,0,0,0,0,0 +no_defs`
+* __Proj:__  `+proj=longlat +ellps=GRS80 +towgs84=0,0,0,0,0,0,0 +no_defs`
 
 **EPSG 4314: DHDN**
 
@@ -77,7 +77,7 @@ __EPSG 4178: Pulkovo 42/83 (Krassowski), geographic__
 * __Area:__ Germany
 * __Alias names:__ 
 * __Comments:__  used by EPSG:5678 DHDN / 3-degree Gauss-Kruger zone 4 (E-N) (map) and similar systems
-* __Proj.4:__ `+proj=longlat +datum=potsdam +no_defs`
+* __Proj:__ `+proj=longlat +datum=potsdam +no_defs`
 
     also:
 
@@ -93,7 +93,7 @@ __EPSG 4178: Pulkovo 42/83 (Krassowski), geographic__
 * __Area:__ Sachsen
 * __Alias names:__ 
 * __Comments:__  same as DHDN
-* __Proj.4:__  `+proj=longlat +ellps=bessel +no_defs`
+* __Proj:__  `+proj=longlat +ellps=bessel +no_defs`
 
 **EPSG 4746: PD83**
 
@@ -105,7 +105,7 @@ __EPSG 4178: Pulkovo 42/83 (Krassowski), geographic__
 * __Area:__ Thüringen
 * __Alias names:__ 
 * __Comments:__  same as DHDN
-* __Proj.4:__  `+proj=longlat +ellps=bessel +no_defs`
+* __Proj:__  `+proj=longlat +ellps=bessel +no_defs`
                                   
 **EPSG 5678: DHDN / 3-degree Gauss-Kruger zone 4 (E-N)**
 
@@ -117,7 +117,7 @@ __EPSG 4178: Pulkovo 42/83 (Krassowski), geographic__
 * __Area:__ Germany
 * __Alias names:__ DHDN / 3GK zone 4  
 * __Comments:__  10° 30' - 13° 30', used in German Meßtischblatt, Einheitsblatt 1:100000, ...
-* __Proj.4:__  `+proj=tmerc +lat_0=0 +lon_0=12 +k=1 +x_0=4500000 +y_0=0 +ellps=bessel +towgs84=598.1,73.7,418.2,0.202,0.045,-2.455,6.7 +units=m +no_defs`
+* __Proj:__  `+proj=tmerc +lat_0=0 +lon_0=12 +k=1 +x_0=4500000 +y_0=0 +ellps=bessel +towgs84=598.1,73.7,418.2,0.202,0.045,-2.455,6.7 +units=m +no_defs`
 
 **EPSG: 5679: DHDN / 3-degree Gauss-Kruger zone 5 (E-N)**
 
@@ -129,7 +129,7 @@ __EPSG 4178: Pulkovo 42/83 (Krassowski), geographic__
 * __Area:__ Germany
 * __Alias names:__ DHDN / 3GK zone 5
 * __Comments:__ 13° 30' - 16° 30'
-* __Proj.4:__  `+proj=tmerc +lat_0=0 +lon_0=15 +k=1 +x_0=5500000 +y_0=0 +ellps=bessel +towgs84=598.1,73.7,418.2,0.202,0.045,-2.455,6.7 +units=m +no_defs`
+* __Proj:__  `+proj=tmerc +lat_0=0 +lon_0=15 +k=1 +x_0=5500000 +y_0=0 +ellps=bessel +towgs84=598.1,73.7,418.2,0.202,0.045,-2.455,6.7 +units=m +no_defs`
                 
 **EPSG 32632: WGS 84 / UTM zone 32N**
 
@@ -141,7 +141,7 @@ __EPSG 4178: Pulkovo 42/83 (Krassowski), geographic__
 * __Area:__ 6° - 12° E 
 * __Alias names:__ 
 * __Comments:__ 6° strips. Zone counting starts at 177° W
-* __Prj.4:__  `+proj=utm +zone=32 +datum=WGS84 +units=m +no_defs`
+* __Proj:__  `+proj=utm +zone=32 +datum=WGS84 +units=m +no_defs`
 
 **EPSG 2398: Pulkovo 1942(83) / 3-degree Gauss-Kruger zone 4**
 
@@ -154,7 +154,7 @@ __EPSG 4178: Pulkovo 42/83 (Krassowski), geographic__
   Mecklenburg-Vorpommern; Sachsen; Sachsen-Anhalt; Thuringen.
 * __Alias names:__ 
 * __Comments:__  
-* __Proj.4:__  `+proj=tmerc +lat_0=0 +lon_0=12 +k=1 +x_0=4500000 +y_0=0 +ellps=krass +towgs84=26,-121,-78,0,0,0,0 +units=m +no_defs`
+* __Proj:__  `+proj=tmerc +lat_0=0 +lon_0=12 +k=1 +x_0=4500000 +y_0=0 +ellps=krass +towgs84=26,-121,-78,0,0,0,0 +units=m +no_defs`
          
 **EPSG 3857: WGS 84 / Pseudo-Mercator**
 
@@ -172,7 +172,7 @@ __EPSG 4178: Pulkovo 42/83 (Krassowski), geographic__
   
     Choose World Mercator (OSM) projection and WGS84 datum in QMS/QMT to get this coordinate system.
     
-* __Proj.4:__  `+proj=merc +a=6378137 +b=6378137 +lat_ts=0.0 +lon_0=0.0 +x_0=0.0 +y_0=0 +k=1.0 +units=m +nadgrids=@null +wktext  +no_defs`
+* __Proj:__  `+proj=merc +a=6378137 +b=6378137 +lat_ts=0.0 +lon_0=0.0 +x_0=0.0 +y_0=0 +k=1.0 +units=m +nadgrids=@null +wktext  +no_defs`
 
 **EPSG 3395: WGS 84 / World Mercator**
 
@@ -185,7 +185,7 @@ __EPSG 4178: Pulkovo 42/83 (Krassowski), geographic__
 * __Alias names:__ 
 * __Comments:__ Euro-centric view of world excluding polar areas. Choose Mercator projection and WGS84 datum in QMS/QMT to get this coordinate system.
     
-* __Proj.4:__  `+proj=merc +a=6378137.0000 +b=6356752.3142 +towgs84=0,0,0,0,0,0,0,0 +units=m  +no_defs`
+* __Proj:__  `+proj=merc +a=6378137.0000 +b=6356752.3142 +towgs84=0,0,0,0,0,0,0,0 +units=m  +no_defs`
 
     or also:
     
