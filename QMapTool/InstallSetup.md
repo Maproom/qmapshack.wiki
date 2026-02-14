@@ -25,7 +25,7 @@ The Windows installer makes the following changes to environment variables:
 
 * add the installation path to the `PATH` variable,
 * set the environment variable `GDAL_DATA` to the `data` subdirectory of the installation directory (contains various `GDAL` files),
-* set the environment variable `PROJ_LIB` to the `share` subdirectory of the installation directory (contains various `Proj.4` configuration files).
+* set the environment variable `PROJ_DATA` to the `share` subdirectory of the installation directory (contains various `PROJ` configuration files).
 
 32-bit Windows systems are not supported.
 
@@ -35,9 +35,9 @@ Download, unpack and compile the [latest stable release from the download page](
 
 To compile QMapTool, you need to have installed:
 
-* [Qt5](https://www.qt.io/) (at least 5.4)
+* [Qt6](https://www.qt.io/) (at least 6.8)
 * [GDAL](https://gdal.org/)
-* [Proj4](https://github.com/OSGeo/PROJ/wiki)
+* [PROJ](https://proj.org)
 * CMake/Make
 * a C++ compiler (supporting C++11)
 
