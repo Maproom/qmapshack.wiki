@@ -519,7 +519,7 @@ Examples:
 
         +init=epsg:4326
         
-    more detailed PROJ setting of this coordinate system:
+    more detailed proj setting of this coordinate system:
   
         +proj=longlat +datum=WGS84 +no_defs
     
@@ -527,7 +527,7 @@ Examples:
 
         +init=epsg:3857
     
-    more detailed PROJ setting of this coordinate system:
+    more detailed proj setting of this coordinate system:
 
         +proj=merc +a=6378137 +b=6378137 +lat_ts=0.0 +lon_0=0.0 +x_0=0.0 +y_0=0 +k=1.0 +units=m +nadgrids=@null +wktext +no_defs  
 
@@ -541,7 +541,7 @@ The [WMTS specification][WMTSSpec] offers a wide range of possibilities to descr
 * The WMTS server must support RESTful `Get` operations.
 * A `ResourceURL` entry can be found for each layer in the WMTS capabilities file. QMS can't display a map without such a piece of information. WMTS services with the support of RESTful operations provide this information whereas services that support only KVP operations in most cases don't provide it explicitly.
 * The coordinate reference systems (CRS) of all tile matrix sets in the WMTS capabilities file must be known to the PROJ version used in QMS.
-* The CRS of the first tile matrix set linked to a layer must have coordinate axes measured in meters. EPSG:3857 and EPSG:25830 - EPSG:25833 are examples of such coordinate systems (check the PROJ description of the CRS for `+units=m`). 
+* The CRS of the first tile matrix set linked to a layer must have coordinate axes measured in meters. EPSG:3857 and EPSG:25830 - EPSG:25833 are examples of such coordinate systems (check the proj description of the CRS for `+units=m`). 
 * The tile size of each tile matrix in the first tile matrix set of a layer must be 256 * 256. 
 * WMTS server access should be without user authentication (username/password).
 
