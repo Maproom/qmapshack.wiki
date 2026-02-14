@@ -267,17 +267,17 @@ can be defined separately for each view. To do this, use the menu entries `View 
 
 Recommended (default) settings are:
 
-* _for map rendering:_ projection: Mercator, datum: WGS_1984, used setup string (`PROJ` format):
+* _for map rendering:_ projection: Mercator, datum: WGS_1984, used setup string (`proj` format):
 
         +proj=merc +a=6378137.0000 +b=6356752.3142 +towgs84=0,0,0,0,0,0,0 +units=m +no_defs
         
-* _for grid display:_  projection: lon/lat (geographical coordinates), datum: WGS_1984, used setup string (`PROJ` format):
+* _for grid display:_  projection: lon/lat (geographical coordinates), datum: WGS_1984, used setup string (`proj` format):
 
         +proj=longlat +datum=WGS84 +no_defs
 
 These settings use the format of the `PROJ` project. For details see the project documentation which can be downloaded from [here](https://proj.org/index.html).       
         
-_Remark:_ For map rendering projections using lat/lon coordinates are not supported. Don't use PROJ settings with `+proj=longlat`!
+_Remark:_ For map rendering projections using lat/lon coordinates are not supported. Don't use proj settings with `+proj=longlat`!
         
 The status line at the bottom of the QMS window shows always the geographical coordinates of the mouse location on the
 map. The map is rendered so that the edges of the map view have constant first resp. second coordinate as defined with the coordinate system for the map. 
