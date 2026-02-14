@@ -77,13 +77,13 @@ or not.
 
 ### Qt comes without SSL support
 
-Qt5 binaries are delivered without SSL support due to legal restrictions in
-some countries. See [qt-5-ssl](https://doc.qt.io/qt-5/ssl.html).
+Qt6 binaries are delivered without SSL support due to legal restrictions in
+some countries. See [qt-6-ssl](https://doc.qt.io/qt-6/ssl.html).
 This may hinder some kinds of web maps (TMS, WMTS) to be downloaded properly.
 As a workaround, you could download a compatible Windows SSL package
-and copy the 2 DLLs libeay32.dll and ssleay32.dll to QMS home directory.
+and copy the 2 DLLs libssl-3-x64.dll and libcrypto-3-x64.dll to QMS home directory. 
 The DLLs from the following 2 sources have been reported to work:
-[indy](https://indy.fulgan.com/SSL/) (download latest file `openssl-x.y.z-x64_86-win64.zip`) or
+[FireDaemon](https://www.firedaemon.com/download-firedaemon-openssl) (download latest file `openssl-3.6.x.zip`) or
 [gisinternals](https://www.gisinternals.com/query.html?content=filelist&file=release-1800-x64-gdal-1-11-4-mapserver-6-4-3.zip).
 Please judge by yourself whether those sources are trustable for you and
 whether they fit your actual installation.
