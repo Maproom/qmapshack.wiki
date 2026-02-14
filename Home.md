@@ -92,5 +92,5 @@ System:
 * GUI has been translated to Czech, Dutch, French, German, Russian, Spanish and Catalan
 * Wiki documentation is English 
 * Quickstart guide in English, German and Russian
-* Needs Qt6.8 or later, GDAL, Proj9, Quazip6 and Routino installed
+* Needs Qt6.8 or later, GDAL, PROJ, Quazip6 and Routino installed
 * For device support on Linux DBus and UDisk2 must be installed
