@@ -13,7 +13,8 @@
 |:------:|:----------:|------------------------------------------------|
 |*-d*    |            | enable debug output on the console¹ |
 |*-f*    |            | enable debug output and write it to the file *%temp%\org.qlandkarte.QMapShack.log* (Windows only) |
-|*-c*    |*<filename>*| read/write the configuration from/to a configuration file|
+|*-c*    |*\<filename>*| read/write the configuration from/to a configuration file|
+|*-l*    |*\<code>*| QMapShack application locale (QMapShack version >= 1.20.0) |
 |*-n*    |            | do not show splash screen|
 |*-v*    |            | display version on the console¹ (QMapShack version > 1.19.0)|
 |*-h*    |            | display help on commandline options on the console¹|
