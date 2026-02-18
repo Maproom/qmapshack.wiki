@@ -12,9 +12,9 @@
 | Switch | Parameter  | Comment                                        |
 |:------:|:----------:|------------------------------------------------|
 |*-d*    |            | enable debug output on the console¹ |
-|*-f*    |            | enable debug output and write it to the file *%temp%\org.qlandkarte.QMapShack.log* (Windows only) |
-|*-c*    |*\<filename>*| read/write the configuration from/to a configuration file|
-|*-l*    |*\<code>*| QMapShack application locale (QMapShack version >= 1.20.0) |
+|*-f*    |            | enable debug output and write it to file² |
+|*-c*    |*&lt;filename&gt;*| read/write the configuration from/to a configuration file|
+|*-l*    |*&lt;code&gt;*| QMapShack application locale (QMapShack version >= 1.20.0) |
 |*-n*    |            | do not show splash screen|
 |*-v*    |            | display version on the console¹ (QMapShack version > 1.19.0)|
 |*-h*    |            | display help on commandline options on the console¹|
@@ -24,16 +24,20 @@
 &emsp; To see console output however with Windows, start QMapShack from Windows _powershell_ console  
 &emsp; by command `<QMS installation folder>\qmapshack.exe <commandline parameters> 2>&1 | write-output`
 
-If you start the application without the *-c* option the configuration will be stored wherever your system stores application configurations otherwise it is stored in *<filename>* at the end of a QMapShack run.
+²&emsp;Debug output filename  
+&emsp; Windows: %temp%\org.qlandkarte.QMapShack.log  
+&emsp; Linux: /tmp/org.qlandkarte.QMapShack.log  
+&emsp; macOS: ~/Library/Logs/org.qlandkarte.QMapShack.log  
+
+If you start the application without the *-c* option, the configuration will be stored wherever your system stores application configurations. Otherwise it is stored in *&lt;filename&gt;* during the QMapShack run.
 
 Remark for Windows users:
 
-There is no default configuration file. Instead, the default configuration is saved in the registry branch
-"HKCU\Software\QLandkarte\QMapShack".
+There is no default configuration file. Instead, the default configuration is saved in the registry branch `HKCU\Software\QLandkarte\QMapShack`.
 
-If the configuration file does not yet exist then QMapShack is started with its default layout (configuration) shown at the top of this page and the configuration is written to the file at the end of the QMapShack run.
+If the configuration does not yet exist, then QMapShack uses it's default configuration location mentioned above and the configuration is written to that location during the QMapShack run.
 
-The configuration file keeps information about
+The configuration location keeps information about
 
 * the databases used,
 
