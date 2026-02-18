@@ -63,9 +63,9 @@ The following options are available when starting QMT from the commandline:
 | Switch | Parameter  | Comment                                        |
 |:------:|:----------:|------------------------------------------------|
 |*-d*    |            | enable debug output on the console¹ |
-|*-f*    |            | enable debug output and write it to the file *%temp%\org.qlandkarte.QMapTool.log* (Windows only) |
-|*-c*    |*\<filename>*| read/write the configuration from/to a configuration file|
-|*-l*    |*\<code>*| QMapTool application locale (QMapTool version >= 1.20.0) |
+|*-f*    |            | enable debug output and write it to file² |
+|*-c*    |*&lt;filename&gt;*| read/write the configuration from/to a configuration file|
+|*-l*    |*&lt;code&gt;*| QMapTool application locale (QMapTool version >= 1.20.0) |
 |*-n*    |            | do not show splash screen|
 |*-v*    |            | display version on the console¹ (QMapTool version > 1.19.0)|
 |*-h*    |            | display help on commandline options on the console¹|
@@ -75,18 +75,23 @@ The following options are available when starting QMT from the commandline:
 &emsp; To see console output however with Windows, start QMapShack from Windows _powershell_ console  
 &emsp; by command `<QMS installation folder>\qmapshack.exe <commandline parameters> 2>&1 | write-output`
 
-If you start the application without the *-c* option the configuration will be stored wherever your system stores application configurations 
-otherwise it is stored in *<filename>* at the end of a QMapTool run.
+²&emsp;Debug output filename  
+&emsp; Windows: %temp%\org.qlandkarte.QMapTool.log  
+&emsp; Linux: /tmp/org.qlandkarte.QMapTool.log  
+&emsp; macOS: ~/Library/Logs/org.qlandkarte.QMapTool.log  
 
-_Remark for Windows users:_
+If you start the application without the *-c* option, the configuration will be stored wherever your system stores application configurations. 
+Otherwise it is stored in *&lt;filename&gt;* during the QMapTool run.
+
+Remark for Windows users:
 
 There is no default configuration file. Instead, the default configuration is saved in the registry branch
 `HKCU\Software\QLandkarte\QMapTool`.
 
-If the configuration file does not yet exist, then QMapTool is started with its default layout (configuration) shown at the top of this page and the 
-configuration is written to the file at the end of the QMapTool run.
+If the configuration does not yet exist, then QMapTool uses it's default configuration location as mentioned above and the 
+configuration is written to that location during the QMapTool run.
 
-The configuration file keeps information about the
+The configuration location keeps information about the
 
 * setup of the user interface,
 * setup of each of the available tools,
