@@ -180,6 +180,14 @@ This action is triggered by click on the `Clone waypoint ...` icon ![WptProj](im
 
 ![Project Waypoint](images/DocGisItemsWpt/Projection.png)
 
+
+### Set waypoints icon size
+
+
+To change default icon size 22 pixels, select `View -> Setup Map Icon Sizes` or click icon ![IconSize](images/icons/IconSize.png). It allows increasing or decreasing size of waypoint and/or POI icons on map. 
+
+![Set Map Icon Sizes](images/DocGisItemsWpt/WptIconSize.png)
+
 ### Remarks on other actions
 
 * _Show content as static bubble:_ Replace the default waypoint layout in a map window

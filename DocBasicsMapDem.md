@@ -243,7 +243,7 @@ mapfiles=Map_folder/Alps_oam.osm.map
 ```
 Note:  
 URL to request tiles from tile server is `scheme://address:port/zoom/x/y.format?task=name`, where
-* _scheme_ is protocol either _http_ or _https_
+* _scheme_ is protocol either _http_ or _https_
 * _address_ is tile server's IP address
 * _port_ is tcp port to request tiles
 * _zoom_ is zoom level of requested tile
@@ -329,7 +329,9 @@ style=elv-city
 
 For detailed tile server configuration requirements and options see tile server's [README](https://github.com/telemaxx/mapsforgesrv).
 
-Alternatively, a wrapper script with graphical user interface based on above information makes Mapsforge maps available in QMapShack, amongst others OpenAndroMaps maps. Wrapper script lets the user interactively and conveniently select from locally stored Mapsforge maps and themes as well as pass further options to tile server. It allows for easily switching map(s) and theme while QMapShack keeps running. In addition, option settings automatically get saved and restored. Tile server and QMapShack get started/restarted by script using these settings. Script _Mapsforge-for-QMapShack.tcl_ is written in Tcl/Tk command language and is executable on Microsoft Windows and Linux operating system. For more information, downloads, installation, usage and example see [Mapsforge-for-QMapShack](https://github.com/JFritzle/Mapsforge-for-QMapShack) git repository.
+Alternatively, a wrapper script with graphical user interface based on above information makes Mapsforge maps available in QMapShack, amongst others OpenAndroMaps maps. Wrapper script lets the user interactively and conveniently select from locally stored Mapsforge maps and themes as well as pass further options to tile server and QMapShack. It allows for easily switching map(s) and theme while QMapShack keeps running. In addition, option settings automatically get saved and restored. Tile server and QMapShack get started/restarted by script using these settings. Script _Mapsforge-for-QMapShack.tcl_ is written in Tcl/Tk command language and is executable on Microsoft Windows, Linux and macOS operating systems. For more information, downloads, installation, usage and example see [Mapsforge-for-QMapShack](https://github.com/JFritzle/Mapsforge-for-QMapShack) git repository:
+
+![Mapsforge-for-QMapShack](images/DocBasicsMapDem/Mapsforge-for-QMapShack.png)
 
 
 - - -
