@@ -18,7 +18,7 @@ ___Do not edit - automatically created from DocMain!___
 * Installing QMapShack
     * [Install QMapShack](DocGetQMapShack)
         * [Windows](DocGetQMapShack#user-content-windows)
-        * [OS X](DocGetQMapShack#user-content-os-x)
+        * [macOS](DocGetQMapShack#user-content-os-x)
         * [Linux](DocGetQMapShack#user-content-linux)
     * Compile instructions
         * Windows
