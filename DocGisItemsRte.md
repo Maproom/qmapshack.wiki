@@ -112,7 +112,7 @@ To check if autorouting is active or to activate it proceed as follows:
 
 While creating a route bubble boxes provide additional information about the meaning of an option or possible next steps.
 
-If an online router is used, then the selected routing points are first connected by straight lines. After saving the new route (more precisely: the list of its routing points), left-click on the route in the map window. In the toolbox shown select `Calculate route` (wheel icon). After a short time interval, the online router returns its result and the final route is shown in the map window. The same procedure should be used if the on-the-fly option for the BRouter (offline) is not selected.
+If an online router is used, then the selected routing points are first connected by straight lines. After saving the new route (more precisely: the list of its routing points), left-click on the route in the map window. In the toolbox shown select `Calculate route` (wheel icon). After a short time interval, the online router returns its result and the final route is shown in the map window.
 
 _Remark:_ The router may fail for various reasons to find a route between 2 adjacent routing points. In the case of BRouter an infobox informs about such an event:
 
