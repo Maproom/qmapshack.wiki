@@ -108,27 +108,33 @@ The language used in the QMapShack user interface (GUI) is defined using the fol
     * Find the abbreviation of the operating system language (the so-called locale, e.g. `hu` for Hungarian).
     * Find in the QMS installation directory or its subdirectories the language files `qmapshack_*.qm` 
       (Windows: go to subdirectory `translations`).
-    * Select one of the supported languages (e.g. `de` for German).
-    * Copy the file `qmapshack_de.qm` to `qmapshack_hu.qm`.
-    * After the next start of QMS the GUI language will be the selected language (German in the example).
+    * Select one of the supported languages (e.g. `de` for German) or `en` for English.
+    * Start QMS with optional parameter `-l <code>` where \<code> is one of these supported languages or `en` for English, e.g. `qmapshack -l de`. 
     * _Remarks:_ 
         * The (default) English language file is `qmapshack.qm`, not `qmapshack_en.qm`! 
-        * Both the locale (en, de, fr, ...) and the language file used with its full path can be  found in the [QMS logfile (debug output)](DocCmdOptions "Use of QMS logfile"). Check for lines of the form
+        * Both the locale (en, de, fr, ...) and the language file used with its full path can be found in the [QMS logfile (debug output)](DocCmdOptions "Use of QMS logfile"). Check for lines of the form
     
                  2017-01-31 13:24:30.594 [debug] locale "de"    
-                 2017-01-31 13:24:30.594 [debug] "using file 'c:...\\translations/qmapshack_de.qm' for translations."
+                 2017-01-31 13:24:30.594 [debug] "using file 'C:...\\translations/qmapshack_de.qm' for translations."
      
             If the language of the operating system is not supported by QMS, then these lines have the form
      
-                 2017-01-31 13:26:00.785 [debug] locale "de"
-                 2017-01-31 13:26:00.785 [warning] "no file found for translations 'c:...\\translations/qmapshack_de' (using default)."
+                 2017-01-31 13:26:00.785 [debug] locale "de" not found (using default).
+                 2017-01-31 13:26:00.785 [warning] "no translations found for file 'C:...\\translations/qmapshack_de.qm' (using default)."
                  
-* When running QMS under Windows the GUI language can be changed by starting QMS with a batch file of the form:
+* When running QMS under Windows, the GUI language can also be changed by starting QMS with a batch file of the form:
     
         set LANG=de
         qmapshack.exe
       
-    In this example, German will be used as GUI language even if the Windows system language is different.    
+    In this example, German will be used as GUI language even if the Windows system language is different.
+
+* When running QMS under Linux, the GUI language can also be changed by starting QMS with a shell script file of the form:
+    
+        export LANG=de_DE.UTF8
+        qmapshack
+      
+    In this example, German will be used as GUI language even if the Linux system language is different.    
     
 ## Where does QMS save setup, configuration, and other information?
 
@@ -137,35 +143,41 @@ The following list gives an overview of the locations used for saving setup, con
 * **Logfile (`org.qlandkarte.QMapShack.log`)**
     * *Purpose:* Provide various information about QMS run
     * *Commandline:* `qmapshack.exe -f`
-    * *Location (Windows):* `c:\Users\user_name\AppData\Local\Temp\`
+    * *Location (Windows):* `C:\Users\user_name\AppData\Local\Temp\`
     * *Location (Linux):* `/tmp/`
-* **Console debug output (Linux only)**
+    * *Location (macOS):* `~/Library/Logs/`
+* **Console debug output**
     * *Purpose:* Provide various information about QMS run (same information as in logfile)
-    * *Commandline:* `qmapshack.exe -d`
-    * *Location (Linux):* output on console
+    * *Commandline (Linux & macOS):* `qmapshack -d`
+    * *Commandline (Windows powershell):* `<QMS installation folder>\qmapshack.exe -d 2>&1 | write-output`
+    * *Location:* output on console
 * **`workspace.db`**
     * *Purpose:* Save various information for restoring QMS workspace at restart. Proprietary file structure.
     * *Location (Windows):* `c:\Users\user_name\.config\QLandkarte\`
     * *Location (Linux):* `~/.config/QLandkarte/` 
+    * *Location (macOS):* `~/Library/Application Support/QLandkarte/QMapShack/`
 * **INI file**
     * *Purpose:* Save most of the QMS setup and configuration information in a usual INI file structure
     * *Commandline:* `qmapshack.exe -c my_inifile.ini`
-    * *Location (Windows):* defined with INI filename, if necessary, `my_inifile.ini` should include complete path
-    * *Location (Linux):* defined with INI filename, if necessary, `my_inifile.ini` should include complete path
+    * *Location:* defined with INI filename, if necessary, `my_inifile.ini` should include complete path
 * **Registry (Windows only)** 
     * *Purpose:* Save most of the QMS setup and configuration information in a structure similar to the one used in QMS INI file. Registry is used, if no INI file is given on commandline.
-    * *Location (Windows):* `HKCU\Software\QLandkarte\QMapShack`
+    * *Location:* `HKCU\Software\QLandkarte\QMapShack`
 * **`QMapShack.conf` (Linux only)**
     * *Purpose:* Save most of the QMS setup and configuration information in a usual INI file structure. File is used, if no QMS INI file is given on commandline.
-    * *Location (Linux):* `~/.config/QLandkarte/`
+    * *Location:* `~/.config/QLandkarte/`
+* **`org.qlandkarte.QMapShack.plist` (macOS only)**
+    * *Purpose:* Save most of the QMS setup and configuration information in a usual INI file structure. File is used, if no QMS INI file is given on commandline.
+    * *Location:* `~/Library/Preferences/`
 * **User-defined waypoint icons**
     * *Purpose:* Default path for adding user-defined waypoint icons (user can change this path!) 
     * *Location (Windows):* `c:\Users\user_name\.config\QLandkarte\WaypointIcons\`
-    * *Location (Linux):* `~/.config/QLandkarte/WaypointIcons/` 
+    * *Location (Linux):* `~/.config/QLandkarte/WaypointIcons/`
+    * *Location (macOS):* `~/Library/Application Support/QLandkarte/QMapShack/WaypointIcons/`  
     
 *Remark:*
 
-* The commandline parameters `-f` and `-d` for Linux can be used simultaneously. In this case, debug output is written to the logfile and to the console.
+* The commandline parameters `-f` and `-d` can be used simultaneously. In this case, debug output is written to the logfile and to the console.
 
  
 ## What to do if QMS doesn't start?
