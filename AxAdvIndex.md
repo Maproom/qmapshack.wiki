@@ -123,8 +123,8 @@ _The symbol_ " ⊞ " _is used as a separator in the case that several links belo
 **Compilation, Linux**
 :  [Compiling and Installing](DocGetQMapShack#user-content-compiling-and-installing "Compiling and Installing")
 
-**Compilation, OSX**
-:  [OSX](BuildOSX "OSX")
+**Compilation, macOS**
+:  [macOS](BuildOSX "macOS")
 
 **Compilation, Ubuntu-18.04**
 :  [Ubuntu-18, Ubuntu-20](Ubuntu-HowTo "Ubuntu-18, Ubuntu-20")
