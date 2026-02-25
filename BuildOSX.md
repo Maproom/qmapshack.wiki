@@ -3,11 +3,11 @@
 
 ***Table of contents***
 
-* [Build QMapShack on OSX](#build-qmapshack-on-osx)
+* [Build QMapShack on macOS](#build-qmapshack-on-osx)
 
 * * * * * * * * * *
  
-# Build QMapShack on OSX
+# Build QMapShack on macOS
 
 ***For information about building QMapSack on OSX refer to the file `MacOSX/README.md` in the QMapShack sources.***
 
