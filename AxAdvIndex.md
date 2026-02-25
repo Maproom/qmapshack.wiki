@@ -798,8 +798,8 @@ _The symbol_ " ⊞ " _is used as a separator in the case that several links belo
 ## M
 
 
-**Mac OSX, compilation**
-:  [OSX](BuildOSX "OSX")
+**MacOS, compilation**
+:  [macOS](BuildOSX "macOS")
 
 **Main window, layout**
 :  [Getting started](DocGettingStarted "Getting started")
