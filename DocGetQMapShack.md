@@ -29,7 +29,7 @@ If you want to compile QMapShack for Windows have a look at ["Compiling and Buil
 ## macOS
 
 A binary bundle is available [in the download section](https://github.com/Maproom/qmapshack/releases).
-The binary is built for plarform Intel with compatibility for macOS 14 (Sonoma) and later. 
+The binary is built for platform Intel with compatibility for macOS 14 (Sonoma) and later. 
 
 Additional instructions about how to install can be found [here](BuildOSX)    
 
