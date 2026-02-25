@@ -20,7 +20,6 @@
     * [Routing setup](#routing-setup)
         * [Routino setup](#routino-setup)
         * [BRouter setup](#brouter-setup)
-        * [MapQuest setup](#mapquest-setup)
     * [Further setup and configuration options](#further-setup-and-configuration-options)
 
 * * * * * * * * * *
@@ -326,21 +325,8 @@ Assume, QMapShack is correctly installed. Then the Routino routing engine is in 
     * Close the download window after the end of the download.
     
 * Select one of the available routing profiles
-* Select, if wanted, an alternative to the original route
-* In the case of offline routing, select the `on the fly routing` checkbox, if the next route segment should be calculated
-   immediately after selecting the next route point.
+* If desired, select an alternative to the original route
     
-
-### MapQuest setup
-
-* Go to the `Routing` tab (docked window, if not visible, then open it with the menu entry `Window - Routing`)
-* In the combobox on the top of the window, select `MapQuest (online)` 
-* Select 
-    * Profile (vehicle type)
-    * Language (for routing instructions)
-    * Road types to avoid
-* _Hint:_ When creating a new track, create first a new route, select - if necessary - `Calculate route` from the route context menu,
-  and after the route has been completely constructed, convert it to a track with the help of the route context menu.
 
 ## Further setup and configuration options
 
