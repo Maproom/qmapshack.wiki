@@ -63,7 +63,7 @@ QMS offers tools to create and edit both routes and tracks.
 
 After the installation and the [setup][RouterSetup] of routers for automatic routing, 2 different approaches are offered for route creation:
 
-* Create route from a list of routing points (waypoints). This approach is supported by the BRouter, Routino and MapQuest routers.
+* Create route from a list of routing points (waypoints). This approach is supported by the BRouter and Routino routers.
 * Define routing points one after the other in a map window. This approach is supported by all routing engines.
 
 ### Select autorouting
@@ -261,7 +261,7 @@ An existing route in a project selected in the workspace can be modified and edi
        
 ## Get route instructions
 
-If the route was constructed with the Routino or the MapQuest router, then route instructions are available. To get them, proceed as follows:
+If the route was constructed with the BRouter or Routino router, then route instructions are available. To get them, proceed as follows:
 
 1. Open some map view that can display the route under consideration.
 1. Double-click the route name in the workspace to see the route on the map.
