@@ -380,7 +380,6 @@ ___Do not edit - automatically created from DocMain!___
                     * [BRouter](DocGisItemsRouting#user-content-brouter)
                     * [Routino](DocGisItemsRouting#user-content-routino)
                         * [Create Routino database](DocGisItemsRouting#user-content-create-routino-database)
-                    * [MapQuest](DocGisItemsRouting#user-content-mapquest)
                 * [Comparison of routing engines](DocGisItemsRouting#user-content-comparison-of-routing-engines)
                 * [Other routing information](DocGisItemsRouting#user-content-other-routing-information)
                 * [Using no-go areas and lines](DocGisItemsRouting#user-content-using-no-go-areas-and-lines)
@@ -545,7 +544,6 @@ ___Do not edit - automatically created from DocMain!___
     * [Routing setup](AdvSetup#user-content-routing-setup)
         * [Routino setup](AdvSetup#user-content-routino-setup)
         * [BRouter setup](AdvSetup#user-content-brouter-setup)
-        * [MapQuest setup](AdvSetup#user-content-mapquest-setup)
     * [Further setup and configuration options](AdvSetup#user-content-further-setup-and-configuration-options)
 * [Overview of toolbar actions](AdvToolbarAct)  
 
