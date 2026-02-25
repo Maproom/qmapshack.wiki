@@ -138,9 +138,6 @@ _The symbol_ " ⊞ " _is used as a separator in the case that several links belo
 **Configuration, BRouter**
 :  [BRouter](DocGisItemsRouting#user-content-brouter "BRouter")
 
-**Configuration, MapQuest**
-:  [MapQuest](DocGisItemsRouting#user-content-mapquest "MapQuest")
-
 **Configuration, of routers**
 :  [Configuration of routing engines](DocGisItemsRouting#user-content-configuration-of-routing-engines "Configuration of routing engines")
 
@@ -984,12 +981,6 @@ _The symbol_ " ⊞ " _is used as a separator in the case that several links belo
 **MapProxy, Use to access online maps**
 :  [Use MapProxy to access many maps as TMS](DocMapsTipsOnline#user-content-use-mapproxy-to-access-many-maps-as-tms "Use MapProxy to access many maps as TMS")
 
-**MapQuest, configuration**
-:  [MapQuest](DocGisItemsRouting#user-content-mapquest "MapQuest")
-
-**MapQuest, router**
-:  [MapQuest](DocGisItemsRouting#user-content-mapquest "MapQuest")
-
 **Mapsforge map, convert to raster map**
 :  [Which raster map formats are supported?](DocFaqMaps#user-content-which-raster-map-formats-are-supported "Which raster map formats are supported?")
 
@@ -1099,9 +1090,6 @@ _The symbol_ " ⊞ " _is used as a separator in the case that several links belo
 
 **Online maps, Access with MapProxy**
 :  [Use MapProxy to access many maps as TMS](DocMapsTipsOnline#user-content-use-mapproxy-to-access-many-maps-as-tms "Use MapProxy to access many maps as TMS")
-
-**Online routing, MapQuest**
-:  [MapQuest](DocGisItemsRouting#user-content-mapquest "MapQuest")
 
 **OpenSky, realtime data**
 :  [OpenSky flight data](DocRealtime#user-content-opensky-flight-data "OpenSky flight data")
@@ -1411,9 +1399,6 @@ _The symbol_ " ⊞ " _is used as a separator in the case that several links belo
 
 **Router, configuration**
 :  [Configuration of routing engines](DocGisItemsRouting#user-content-configuration-of-routing-engines "Configuration of routing engines")
-
-**Router, MapQuest**
-:  [MapQuest](DocGisItemsRouting#user-content-mapquest "MapQuest")
 
 **Routing options, in line edit mode**
 :  [Routing options](DocGisItemsEditMultiple#user-content-routing-options "Routing options")
