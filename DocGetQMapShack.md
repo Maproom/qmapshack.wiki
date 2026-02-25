@@ -5,7 +5,7 @@
 
 * [Install QMapShack](#user-content-install-qmapshack)
     * [Windows](#user-content-windows)
-    * [OS X](#user-content-os-x)
+    * [macOS](#user-content-os-x)
     * [Linux](#user-content-linux)
         * [From distribution's package system](#user-content-from-distributions-package-system)
         * [From Source](#user-content-from-source)
@@ -26,25 +26,11 @@ There is also an outdated version for 32-bit Windows. To get up-to-date 32-bit b
 
 If you want to compile QMapShack for Windows have a look at ["Compiling and Building QMapShack for Windows"](BuildWindowsVisualStudio) in the source tree.
 
-## OS X
+## macOS
 
 A binary bundle is available [in the download section](https://github.com/Maproom/qmapshack/releases).
-The binary is built with compatibility for Mac OS X 10.14 and later. 
+The binary is built for plarform Intel with compatibility for macOS 14 (Sonoma) and later. 
 
-The application can also be installed through cask (homebrew addition).
-Installing homebrew and cask, if not already done:
-
-    ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
-    brew install caskroom/cask/brew-cask
-
-Installing QMapShack (latest provided version):
-
-    brew cask install qmapshack
-
-Update QMapShack to the latest version:
-
-    brew cask install qmapshack --force
-    
 Additional instructions about how to install can be found [here](BuildOSX)    
 
 ## Linux
