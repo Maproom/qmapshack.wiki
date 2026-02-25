@@ -125,7 +125,7 @@ Sources of tracks are the ones described for [GIS items][TrkSource] in general.
 
 After the installation and the [setup of routers][RouterSetup] for automatic routing, 2 different approaches are offered for track creation:
 
-* Create track from a list of  trackpoints (waypoints). To do so, first [create a route][CreateRte4Wpts] from the list of waypoints and then [convert the new route to a track][Rte2Trk]. This approach is supported by the BRouter, Routino and MapQuest routers.
+* Create track from a list of  trackpoints (waypoints). To do so, first [create a route][CreateRte4Wpts] from the list of waypoints and then [convert the new route to a track][Rte2Trk]. This approach is supported by the BRouter and Routino routers.
 * Define trackpoints one after the other in a map window. This approach is supported by all routing engines and is the same as for routes. It is described in detail [here][RteCreate].
  
 
