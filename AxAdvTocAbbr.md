@@ -133,7 +133,6 @@ ___Do not edit - automatically created from DocMain!___
     * [Routing setup](AdvSetup#user-content-routing-setup)
         * [Routino setup](AdvSetup#user-content-routino-setup)
         * [BRouter setup](AdvSetup#user-content-brouter-setup)
-        * [MapQuest setup](AdvSetup#user-content-mapquest-setup)
     * [Further setup and configuration options](AdvSetup#user-content-further-setup-and-configuration-options)
 * [Overview of toolbar actions](AdvToolbarAct)  
 
