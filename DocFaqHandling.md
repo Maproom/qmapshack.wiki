@@ -98,8 +98,6 @@ edited (compare section ["Edit items with multiple points"](DocGisItemsEditMulti
 
 ## How to access data from legacy Garmin devices?
 
-_(inspired by [newsgroup discussion](https://sourceforge.net/p/qlandkartegt/mailman/message/35994128))_
-
 The internal memory of legacy Garmin devices (e.g. the well-known Garmin GPS 60Csx) can't be connected as a USB drive to the computer even if they are connected 
 via USB to the computer.. Thus, data in the internal
 memory (e.g. the so-called ActiveLogs or waypoints saved in the device) can't be accessed directly from QMS.
@@ -138,9 +136,6 @@ Compare also section
 
 ## How to remove DEM info from elevation graph?
 
-_(inspired by newsgroup discussion ["Option to disable DEM plot in track profile view"](https://sourceforge.net/p/qlandkartegt/mailman/message/35962352))_ 
-
-
 Assume
 
 * a (recorded) track has elevation information,
@@ -162,8 +157,6 @@ Now, the track profile shows only the elevation data of the track.
 _Hint:_ Use the track profile in the map view, not the one in the track edit window!
 
 ## How to edit tracks without losing track data?
-
-_(inspired by newsgroup discussion [How to edit this track?](https://sourceforge.net/p/qlandkartegt/mailman/message/35965052))_
 
 Trackpoint data of tracks recorded by a GPS device consists not only of a position and a timestamp. Modern devices record different amounts of other (fitness) information
 such as elevation, cadence, pulse rate, temperature ...
