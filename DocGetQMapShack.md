@@ -67,7 +67,7 @@ To compile QMapShack, you need to have installed:
 * [Routino](http://www.routino.org/) (at least 3.1)
 * [QuaZip](https://github.com/stachenov/quazip) (for Qt6)
 * CMake/Make
-* a C++ compiler (supporting C++11)
+* a C++ compiler (supporting C++20)
 
 Prefer installing those dependencies via the distribution's package system.
 You also need to **install the development packages** to build QMapShack
