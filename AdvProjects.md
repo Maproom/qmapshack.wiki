@@ -14,8 +14,6 @@
 
 ## Organization of QMapShack data
 
-_(inspired by and partially copied from [QMS newsgroup](http://article.gmane.org/gmane.comp.gis.qlandkartegt.user/2744))_
-
 In the following, **data item** means **waypoint**, **track**, **route**, or **area**.
 
 There are 3 physical storage types used in QMS for saving data items:
