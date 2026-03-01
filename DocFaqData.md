@@ -19,8 +19,6 @@
 
 ## Why does QMapShack use a separate workspace.db to save data?
 
-**Source:** [Newsgroup discussion about QMS INI information](https://sourceforge.net/p/qlandkartegt/mailman/message/35276035)
-
 The philosophy of the QMS workspace concept is to support handling of temporary project data which exists only for a short time
 period and for which there is no need to save it permanently into a user-defined database
 (shown in the  "Database" dock widget).
