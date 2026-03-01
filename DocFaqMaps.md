@@ -70,8 +70,6 @@ __Remarks:__
 
 ## Why are waypoints shown with a blue dot icon?
 
-**Source:** [Newsgroup discussion](https://sourceforge.net/p/qlandkartegt/mailman/message/35441910/)
-
 _Example:_
 
 ![Blue dot waypoint icon](images/DocFaq/BlueDots.jpg "Blue dot waypoint icon")
@@ -341,8 +339,6 @@ built for the given vector map. As a result, even the motorway is not displayed 
 
 ## Why is Google Terrain map a black-and-white map?
 
-**Source:** [Discussion at https://sourceforge.net](https://sourceforge.net/p/qlandkartegt/mailman/message/36769269)
-
 [Google maps](https://www.google.com/maps) offers different map layers as overlays to some basic map. Among the overlay layers is a *Terrain* layer. 
 
 Using various [TMS files](http://www.mtb-touring.net/qms/onlinekarten-einbinden/) these maps and their layers can be visualized in QMS. The next image shows in its upper part a map of some mountainous area without any overlays.
@@ -383,8 +379,6 @@ installation directory. Thus, a change of the `GDAL` related environment variabl
 
 ## How to use Russian military and similar raster maps with QMapShack?
 
-**Source:** Newsgroup thread [sourceforge.net/p/qlandkartegt](https://sourceforge.net/p/qlandkartegt/mailman/message/34518807/)
-
 * Calibrated Russian military and other raster maps can be downloaded from various locations.
 Some servers are
     * [loadmap.net](http://loadmap.net)
@@ -418,8 +412,6 @@ georeference data can't be found within the MAP files.
    ["Raster maps"](DocMapsTipsRasterDEM#user-content-russian-army-maps)
 
 ## Why is a raster map not displayed?
-
-**Source:** [http://article.gmane.org/gmane.comp.gis.qlandkartegt.user/2624](http://article.gmane.org/gmane.comp.gis.qlandkartegt.user/2624)
 
 Consider the following hints:
 
@@ -507,8 +499,6 @@ _Remark:_ The VRT file obtained from `GDALWarp` has a more complicated structure
     
 
 ## Is it possible to use EPSG codes for the coordinate system setup?
-
-_(inspired by [newsgroup discussion](https://sourceforge.net/p/qlandkartegt/mailman/message/36169806))_
 
 Geodetic coordinate systems can be identified by a so-called EPSG code. If this code is known for a coordinate system, then it can be used
 for the setup of the coordinate system used for the map or the map grid.
