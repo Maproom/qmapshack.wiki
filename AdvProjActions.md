@@ -57,8 +57,6 @@ If a subfolder (project or group) of a database is saved then this rule is appli
 
 ### Merge projects
 
-**Source:** [gmane.comp.gis.qlandkartegt](http://article.gmane.org/gmane.comp.gis.qlandkartegt.user/2612)
-
 With QMapShack version 1.6.1 or later:
 
 * Load all stuff you want to have in a single project into the workspace (possibly resulting in several new projects).
@@ -77,8 +75,6 @@ In the same way all the contents of one project can be dragged into another proj
 
 
 ### Copy project
-
-**Source:** [QMS newsgroup thread](https://sourceforge.net/p/qlandkartegt/mailman/message/35527720/)
 
 To move a project from the workspace into a group in a database and keep the workspace project name proceed as follows:
 
