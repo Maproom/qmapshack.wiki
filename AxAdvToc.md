@@ -210,7 +210,7 @@ ___Do not edit - automatically created from DocMain!___
                 * [Configure, build then install](Build-Ubuntu-24-04-3#user-content-configure-build-then-install)
                 * [Run QMapShack](Build-Ubuntu-24-04-3#user-content-run-qmapshack)
                 * [Remarks](Build-Ubuntu-24-04-3#user-content-remarks)
-        * [OSX](BuildOSX)
+        * [macOS](BuildOSX)
     * [QMapShack AppImages for some Linux versions](DocQMSAppImage)    
         * [Install QMapShack.AppImage](DocQMSAppImage#user-content-install-qmapshackappimage)
         * [Build QMapShack.AppImage](DocQMSAppImage#user-content-build-qmapshackappimage)
