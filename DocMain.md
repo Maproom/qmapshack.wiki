@@ -41,7 +41,7 @@ Users can find short quickstart help here:
         * Linux with QMapShack versions >= 1.18.0
             * [Fedora](BuildFedora)
             * [Ubuntu 24.04.3](Build-Ubuntu-24-04-3)
-        * [OSX](BuildOSX)
+        * [macOS](BuildOSX)
     * [QMapShack AppImages for some Linux versions](DocQMSAppImage)    
     * [Create Offline Documentation](OfflineDocumentation)
 
