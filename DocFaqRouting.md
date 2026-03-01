@@ -37,7 +37,6 @@ The language for the routing algorithm was set by the user to Russian within QMS
 
 * [www.naviboard.de](https://www.naviboard.de/thread/59418-qmapshack-und-tourenplanung/)
 * [www.naviboard.de](https://www.naviboard.de/thread/61373-neues-routino-profil-erstellen/)
-* [gmane.comp.gis.qlandkartegt.user](http://article.gmane.org/gmane.comp.gis.qlandkartegt.user/2626)
 
 The Routino router in QMapShack depends on the [Routino](http://routino.org) package and this package does not offer an option to select a preferred road type.
 
@@ -54,8 +53,6 @@ the local `profiles.xml` file.
 * QMS doesn't support adding new profiles.
 
 ## Does QMapShack/Routino support cross-border routing?
-
-**Source:** Inspired by [newsgroup thread](https://sourceforge.net/p/qlandkartegt/mailman/qlandkartegt-users/thread/1450466213.2419.8.camel%40knibb.myzen.co.uk/#msg34706080)
 
 Offline routing in QMapShack needs special routing databases. The easiest way to create these databases is with QMS itself
 as described in the [Routes](DocGisItemsRte) section of the QMS Wiki. The required `*.pbf` input files can be downloaded per country/region.
