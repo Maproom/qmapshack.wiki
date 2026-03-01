@@ -5,7 +5,7 @@
 
 * [Compile and build QMapShack for Ubuntu 24.04.03](#user-content-compile-and-build-qmapshack-for-ubuntu-240403)
     * [System preparation](#user-content-system-preparation)
-    * [QT 6.10 installation](#user-content-QT-610-installation)
+    * [Qt 6.10 installation](#user-content-QT-610-installation)
     * [Additional packages installation](#user-content-additional-packages-installation)
     * [Unpack source code and prepare build directory](#user-content-unpack-source-code-and-prepare-build-directory)
     * [Configure, Build then Install](#user-content-configure-build-then-install)
@@ -27,7 +27,7 @@
     sudo apt install g++ make cmake cmake-curses-gui git
     sudo reboot
         
-## QT 6.10 installation
+## Qt 6.10 installation
 
 * Register for a Qt Account and download the Qt Maintenance Tool at https://doc.qt.io/qt-6/qt-online-installation.html
 * Make the Qt Maintenance Tool executable: 
