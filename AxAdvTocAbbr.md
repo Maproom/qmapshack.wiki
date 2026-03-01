@@ -25,7 +25,7 @@ ___Do not edit - automatically created from DocMain!___
         * Linux with QMapShack versions < 1.16.0
         * Linux with QMapShack versions >= 1.16.0
         * Linux with QMapShack versions >= 1.18.0
-        * [OSX](BuildOSX)
+        * [macOS](BuildOSX)
     * [QMapShack AppImages for some Linux versions](DocQMSAppImage)    
         * [Install QMapShack.AppImage](DocQMSAppImage#user-content-install-qmapshackappimage)
         * [Build QMapShack.AppImage](DocQMSAppImage#user-content-build-qmapshackappimage)
