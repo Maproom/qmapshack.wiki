@@ -85,7 +85,7 @@ Some more maps can be found in the [package online.zip](https://www.mtb-touring.
 _Remarks:_
 
 * The [webpage](https://gdz.bkg.bund.de/) of the German _Bundesamt für Kartographie und Geodäsie_ has links to various forms of online and offline maps for Germany. Equivalent institutions for German counties offer similar services.
-* Some more maps and detailed DEMs for Spain can be found in the packages [ESP\_QMS\_onlinemaps.zip](https://www.dropbox.com/s/tzxif55vhv49891/ESP_QMS_onlinemaps.zip?dl=1) and [QMS\_onlineDEM\_WCS.zip](https://mega.nz/#!tY8XkAiS!WBMPVFnvBrpyekST1_iGQ-UGYBLy6GS-dvi_6Ewqj5o)  provided by [Mitxel](https://sourceforge.net/p/qlandkartegt/mailman/message/35951444/). You can also have a look at the [list of maps and resources in Mendiak spanish forum.](https://www.mendiak.net/viewtopic.php?f=529&t=59020).
+* Some more maps and detailed DEMs for Spain can be found in the packages [ESP\_QMS\_onlinemaps.zip](https://www.dropbox.com/s/tzxif55vhv49891/ESP_QMS_onlinemaps.zip?dl=1) and [QMS\_onlineDEM\_WCS.zip](https://mega.nz/#!tY8XkAiS!WBMPVFnvBrpyekST1_iGQ-UGYBLy6GS-dvi_6Ewqj5o)  provided by Mitxel. You can also have a look at the [list of maps and resources in Mendiak spanish forum.](https://www.mendiak.net/viewtopic.php?f=529&t=59020).
 
 
 ## Other regions
