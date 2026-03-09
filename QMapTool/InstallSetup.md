@@ -60,17 +60,19 @@ After starting QMapTool, the initial user interface is shown:
 
 The following options are available when starting QMT from the commandline:
 
-| Switch | Parameter  | Comment                                        |
-|:------:|:----------:|------------------------------------------------|
-|*-d*    |            | enable debug output on the console¹ |
-|*-f*    |            | enable debug output and write it to file² |
-|*-c*    |*&lt;filename&gt;*| read/write the configuration from/to a configuration file|
-|*-l*    |*&lt;code&gt;*| QMapTool application locale (QMapTool version >= 1.20.0) |
-|*-n*    |            | do not show splash screen|
-|*-v*    |            | display version on the console¹ (QMapTool version > 1.19.0)|
-|*-h*    |            | display help on commandline options on the console¹|
+| Option | Long option | Parameter  | Comment                                        |
+|:------:|:-----------:|:----------:|------------------------------------------------|
+|*-v*    |*--version*  |            | display version on the console¹ (QMapTool version > 1.19.0)|
+|*-n*    |*--no-splash*|            | do not show splash screen|
+|*-d*    |*--debug*    |            | enable debug output on the console¹ |
+|*-f*    |*--logfile*  |            | enable debug output and write it to file² |
+|*-c*    |*--config*   |*&lt;filename&gt;*| read/write the configuration from/to a configuration file|
+|*-l*    |*--locale*   |*&lt;code&gt;*| Application locale (QMapTool version >= 1.20.0) |
+|        |*--font-family*|*&lt;name&gt;*| Application font family (QMapTool version > 1.20.1) |
+|        |*--font-size*|*&lt;size&gt;*| Application font size (QMapTool version > 1.20.1) |  
+|*-h*    |*--help*     |            | display help on commandline options on the console¹|
 
-¹&emsp;Debug, version and help output goes to channel _stdout_.  
+¹&emsp;Version, debug and help output goes to channel _stdout_.  
 &emsp; When started from Windows _cmd_ console, _stdout_ is not attached to console and no output is written to console.   
 &emsp; To see console output however with Windows, start QMapShack from Windows _powershell_ console  
 &emsp; by command `<QMS installation folder>\qmapshack.exe <commandline parameters> 2>&1 | write-output`
