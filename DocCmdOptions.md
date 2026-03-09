@@ -16,9 +16,9 @@
 |*-d*    |*--debug*    |            | enable debug output on the console¹ |
 |*-f*    |*--logfile*  |            | enable debug output and write it to file² |
 |*-c*    |*--config*   |*&lt;filename&gt;*| read/write the configuration from/to a configuration file|
-|*-l*    |*--locale*   |*&lt;code&gt;*| Application locale (QMapShack version >= 1.20.0) |
-|        |*--font-family*|*&lt;name&gt;*| Application font family (QMapShack version > 1.20.1) |
-|        |*--font-size*|*&lt;size&gt;*| Application font size (QMapShack version > 1.20.1) |  
+|*-l*    |*--locale*   |*&lt;code&gt;*| application locale (QMapShack version >= 1.20.0) |
+|        |*--font-family*|*&lt;name&gt;*| application font family (QMapShack version > 1.20.1) |
+|        |*--font-size*|*&lt;size&gt;*| application font size (QMapShack version > 1.20.1) |  
 |*-h*    |*--help*     |            | display help on commandline options on the console¹|
 
 ¹&emsp;Version, debug and help output goes to channel _stdout_.  
