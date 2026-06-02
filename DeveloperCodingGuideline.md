@@ -11,14 +11,14 @@
 
 No one likes them but it helps to read and maintain the code. Thus please stick to them:
 
-* Indentation is 4 spaces
-* Brackets are on a new line each:
+* Indentation is 2 spaces
+* Blocks behind if, else etc always have brackets. Even if it is just one line.
+* Brackets start behind the statement:
  
 ```c++
   ...
-    if(item == nullptr)
-    {
-        return;
+    if(item == nullptr){
+      return;
     }
   ...
 ```
@@ -44,40 +44,35 @@ No one likes them but it helps to read and maintain the code. Thus please stick 
 
 ```c++
 
-    class IItem
-    {
-        ....
+    class IItem{
+      ....
     };
 
-    class CMyItemX : public IItem
-    {
-        // I think you get the idea.
+    class CMyItemX : public IItem{
+      // I think you get the idea.
     }
 ```
 
 * Structures are lowercase and have a trailing '_t'
 
 ```c++
-   struct my_funny_data_t
-   {
-       ....
+   struct my_funny_data_t{
+     ....
    };
 ```
 
 * Enumerations are lowercase and have a trailing '_e'. Enumeration items start with a 'e' and are camel case. It helps if the enumeration name is repeated in the item.
 ```c++
-   enum my_enum_e
-   {
-        eMyEnumThing1
-       ,eMyEnumThing2
+   enum my_enum_e{
+      eMyEnumThing1
+     ,eMyEnumThing2
    };
 ```
 With introduction of c++11 it's also fine to use `enum stuct|class`. In that case the naming is:
 ```c++
-    enum class MyEnum
-    {
-        eThing1
-       ,eThing2
+    enum class MyEnum{
+       eThing1
+      ,eThing2
     };
 ```
 
