@@ -30,7 +30,6 @@ Problems understanding the documentation? Your requirement is not addressed by t
 
 For all these questions you can get in touch with development.
 
-* The QLandkarte GT [mailing list](https://sourceforge.net/projects/qlandkartegt/lists/qlandkartegt-users) and it's [archive](http://news.gmane.org/gmane.comp.gis.qlandkartegt.user)
 * IRC freenode, channel [#qlandkarte](https://webchat.freenode.net/?channels=#qlandkarte)
 * Reading the [FAQ](DocMain#user-content-getting-help) never hurts.
 
