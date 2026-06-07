@@ -1,4 +1,4 @@
-[Prev](BuildFedora) (Fedora) | [Home](Home) | [Manual](DocMain) | [Index](AxAdvIndex) | (OSX) [Next](BuildOSX)
+[Prev](BuildFedora) (Fedora) | [Home](Home) | [Manual](DocMain) | [Index](AxAdvIndex) | (macOS) [Next](BuildOSX)
 - - -
 
 ***Table of contents***
@@ -109,4 +109,4 @@
         qmapshack-qt610
 
 - - -
-[Prev](BuildFedora) (Fedora) | [Home](Home) | [Manual](DocMain) | [Index](AxAdvIndex) | [Top](#) | (OSX) [Next](BuildOSX)
+[Prev](BuildFedora) (Fedora) | [Home](Home) | [Manual](DocMain) | [Index](AxAdvIndex) | [Top](#) | (macOS) [Next](BuildOSX)

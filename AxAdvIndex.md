@@ -578,7 +578,7 @@ _The symbol_ " ⊞ " _is used as a separator in the case that several links belo
 :  [Vector Maps](DocBasicsMapDem#user-content-vector-maps "Vector Maps")
 
 **Garmin, realtime data**
-:  [Using Garmin devices with Windows 10](DocRealtime#user-content-using-garmin-devices-with-windows-10 "Using Garmin devices with Windows 10") ⊞ [Using Garmin etrex VISTA HCx with Ubuntu 20.04](DocRealtime#user-content-using-garmin-etrex-vista-hcx-with-ubuntu-2004 "Using Garmin etrex VISTA HCx with Ubuntu 20.04")
+:  [Using Garmin devices with Windows 10](DocRealtime#user-content-using-garmin-devices-with-windows-10 "Using Garmin devices with Windows 10")
 
 **Garmin, use of legacy device**
 :  [How to access data from legacy Garmin devices?](DocFaqHandling#user-content-how-to-access-data-from-legacy-garmin-devices "How to access data from legacy Garmin devices?")
@@ -735,11 +735,11 @@ _The symbol_ " ⊞ " _is used as a separator in the case that several links belo
 **Installation, Linux**
 :  [Linux](DocGetQMapShack#user-content-linux "Linux")
 
+**Installation, macOS**
+:  [macOS](DocGetQMapShack#user-content-macos "macOS")
+
 **Installation, map**
 :  [Installing Maps](DocInstallMapDem#user-content-installing-maps "Installing Maps")
-
-**Installation, OS X**
-:  [OS X](DocGetQMapShack#user-content-os-x "OS X")
 
 **Installation, raster map**
 :  [Installing Raster Maps or DEM Data](DocInstallMapDem#user-content-installing-raster-maps-or-dem-data "Installing Raster Maps or DEM Data")
@@ -1309,9 +1309,6 @@ _The symbol_ " ⊞ " _is used as a separator in the case that several links belo
 
 **Realtime data, OpenSky**
 :  [OpenSky flight data](DocRealtime#user-content-opensky-flight-data "OpenSky flight data")
-
-**Realtime data, Ubuntu**
-:  [Using Garmin etrex VISTA HCx with Ubuntu 20.04](DocRealtime#user-content-using-garmin-etrex-vista-hcx-with-ubuntu-2004 "Using Garmin etrex VISTA HCx with Ubuntu 20.04")
 
 **Realtime data, use in QMS**
 :  [Realtime data](DocRealtime "Realtime data")

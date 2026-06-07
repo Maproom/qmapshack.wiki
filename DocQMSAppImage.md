@@ -1,4 +1,4 @@
-[Prev](BuildOSX) (OSX) | [Home](Home) | [Manual](DocMain) | [Index](AxAdvIndex) | (Create Offline Documentation) [Next](OfflineDocumentation)
+[Prev](BuildOSX) (macOS) | [Home](Home) | [Manual](DocMain) | [Index](AxAdvIndex) | (Create Offline Documentation) [Next](OfflineDocumentation)
 - - -
 
 ***Table of contents***
@@ -29,4 +29,4 @@ To be on the safe side, proceed as follows:
 * Experiment with an existing Dockerfile and repeatedly `build` and `run` with Docker.
 
 - - -
-[Prev](BuildOSX) (OSX) | [Home](Home) | [Manual](DocMain) | [Index](AxAdvIndex) | [Top](#) | (Create Offline Documentation) [Next](OfflineDocumentation)
+[Prev](BuildOSX) (macOS) | [Home](Home) | [Manual](DocMain) | [Index](AxAdvIndex) | [Top](#) | (Create Offline Documentation) [Next](OfflineDocumentation)

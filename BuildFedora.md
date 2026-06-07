@@ -3,32 +3,33 @@
 
 ***Table of contents***
 
-* [QMapShack installation for Fedora 42](#qmapshack-installation-for-fedora-42)
+* [QMapShack installation for Fedora 44](#qmapshack-installation-for-fedora-44)
     * [Status](#status)
     * [Installation from official Fedora repository](#installation-from-official-fedora-repository)
     * [Self compiling](#self-compiling)
-        * [Installation of needed packages](#installation-of-needed-packages)
+        * [Installation of package dependencies](#installation-of-package-dependencies)
         * [Compilation of Routino Version 3.4.3](#compilation-of-routino-version-343)
         * [Initial compilation](#initial-compilation)
-           * [Clone the repository](#clone-the-repository)
+           * [Clone repository](#clone-repository)
            * [Optional checkout](#optional-checkout)
-            * [Build and install](#build-and-install)
+           * [Build and install](#build-and-install)
+           * [Run QmapShack](#run-qmapshack)
         * [Update compilation](#update-compilation)
-    * [Setup a development environment using Qt Creator](#setup-a-development-environment-using-qt-creator)
+    * [Setup development environment using Qt Creator](#setup-development-environment-using-qt-creator)
         * [Install Qt Creator](#install-qt-creator)
-        * [Create a project for QMapShack](#create-a-project-for-qmapshack)
-        * [Setup for each build environment](#setup-for-each-build-environment)
+        * [Create project for QMapShack](#create-project-for-qmapshack)
+        * [Setup for each build configuration](#setup-for-each-build-configuration)
         * [Install in system environment](#install-in-system-environment)
 
 * * * * * * * * * * 
 
-# QMapShack installation for Fedora 42
+# QMapShack installation for Fedora 44
 
 ## Status
-* Last update from `2025-07-06`
-* Based on [QMapShack Version V_1.18.0](https://github.com/Maproom/qmapshack/releases/tag/V_1.18.0)
-* Tested with [Fedora Linux 42, GNOME 48, Wayland](https://fedoraproject.org/workstation)
-* Tested with [Fedora Linux 42, KDE Plasma Desktop 6.4.2, Wayland](https://fedoraproject.org/kde)
+* Last update from `2026-06-05`
+* Based on [QMapShack Version V_1.20.2](https://github.com/Maproom/qmapshack/releases/tag/V_1.20.2)
+* Tested with [Fedora Linux 44, GNOME 50, Wayland](https://fedoraproject.org/workstation)
+* Tested with [Fedora Linux 44, KDE Plasma Desktop 6.6.5, Wayland](https://fedoraproject.org/kde)
 
 ## Installation from official Fedora repository
 An official Fedora QMapshack package is available in the Fedora repository.
@@ -39,24 +40,34 @@ An official Fedora QMapshack package is available in the Fedora repository.
 sudo dnf install qmapshack
 ```
 
-**Note:** As status of `2025-07-06` the official release is still `V_1.17.1`. Please give the package maintainer the time they need to update it to `V_1.18.0`.
+**Note:** As status of `2026-06-05` the official release is still `V_1.17.1`. Please give the package maintainer the time they need to update it to `V_1.20.2`.
 
 ## Self compiling
-Use it when:
-* There is something wrong with the official QMapShack Fedora package
-* Or you would like to test or use the latest developments of QMapShack
 
-### Installation of needed packages
+Use it when:
+
+* The official QMapShack Fedora package is out of date
+* Or there is something wrong with the official QMapShack Fedora package
+* Or you would like to test or use the latest developments of QMapShack
+* Or you would like to code your own features
+
+### Installation of package dependencies
+
 ```
 sudo dnf upgrade
 sudo reboot
+```
 
+```
 sudo dnf group install c-development development-tools
 sudo dnf install cmake qt6-qtbase-devel qt6-qttools-devel qt6-qtwebengine-devel gdal-devel proj-devel bzip2-devel quazip-qt6-devel
 sudo reboot
 ```
 
 ### Compilation of Routino Version 3.4.3
+
+See [Routino Webpage](https://www.routino.org/)
+
 ```
 mkdir ~/GPS
 cd ~/GPS
@@ -70,18 +81,18 @@ cd
 ### Initial compilation
 Based on the latest development commits, see [QMapShack dev commits](https://github.com/Maproom/qmapshack/commits/dev/).
 
-#### Clone the repository
+#### Clone repository
 ```
 cd ~/GPS
 git clone https://github.com/Maproom/qmapshack.git
 ```
 
 #### Optional checkout
-To build based on a dedicated commit or tag.
+To build based on a dedicated tag, commit or branch.
 ```
 cd qmapshack
 git log
-git checkout <tag or commit>
+git checkout <tag | commit | branch>
 cd ..
 ```
 
@@ -89,11 +100,11 @@ cd ..
 
 _Compile based on tag_
 ```
-git checkout V_1.18.0
+git checkout V_1.20.2
 ```
 _Compile based on dedicated commit, first 7 digits of hash are sufficient_
 ```
-git checkout 3bb32a7
+git checkout 22bc04f
 ```
 _Compile based on latest commit from development branch `dev`_
 ```
@@ -102,6 +113,7 @@ git checkout dev
 
 #### Build and install
 ```
+cd ~/GPS
 mkdir build
 cd build
 cmake ../qmapshack
@@ -110,6 +122,12 @@ sudo make install
 cd
 ```
 
+#### Run QMapShack
+Open terminal and enter
+`qmapshack`
+or to see debug messages
+`qmapshack -d`
+
 ### Update compilation
 Use it when there are new development commits available, see [QMapShack dev commits](https://github.com/Maproom/qmapshack/commits/dev/).
 
@@ -117,17 +135,18 @@ Use it when there are new development commits available, see [QMapShack dev comm
 cd ~/GPS/qmapshack
 git pull
 ```
-_To checkout based on a dedicated commit or tag, see above_.
+_To checkout based on a dedicated tag, commit or branch, see above_.
 ```
 cd ../build
 make -j$(nproc)
 sudo make install
 cd
-cd ~/GPS/qmapshack
 ```
 
-## Setup a development environment using Qt Creator
+## Setup development environment using Qt Creator
+
 Use it when:
+
 * You would like to extend QMapsShack by coding your own individual features
 * Or you would like to contribute code (bug fixing or new features) to QMapshack, [see DeveloperCommitCode wiki page](https://github.com/Maproom/qmapshack/wiki/DeveloperCommitCode)
 
@@ -140,23 +159,25 @@ sudo dnf install qt-creator
 
 Start Qt Creator by using the GUI or from terminal: `qtcreator`
 
-### Create a project for QMapShack
+### Create project for QMapShack
 The installation process for a QMapShack compilation should already have been carried out as described above.
 
-**`Welcome > Open Project...`**
+**`Welcome > Projects > Open Project...`**
+
 * Open the file: `~/GPS/qmapshack/CMakeLists.txt`
 
-**`Configure Project > Set up two build environments`**
-* Debug
-   * Change Path to: `~/GPS/build_Desktop-Debug`
-* Release with Debug Information
-   * Change Path to: `~GPS/build_Desktop-RelWithDebInfo`
-* Uncheck the build environments that are not required
+**`Configure two build configurations`**
+
+* Build configuration: **Debug**
+    * Change Path to: `~/GPS/build_Desktop-Debug`
+* Build configuration: **Release with Debug Information**
+    * Change Path to: `~GPS/build_Desktop-RelWithDebInfo`
+* Uncheck the build configurations that are not required
 * `Configure`
 
-### Setup for each build environment
+### Setup for each build configuration
 
-**`Projects > Build & Run > Desktop > Build`**
+**`Projects > Build Settings`**
 
 * Section **CMake**
   * QML debugging and profiling: `Disable`
@@ -165,17 +186,17 @@ The installation process for a QMapShack compilation should already have been ca
 * Section **Build Steps**
   * CMake arguments: `j$(nproc)` (or jn, for a specific number "n" of processor to use for compilation, ex. j4) 
 
-**`Build & Run > Desktop > Run`**
+**`Projects > Run Settings`**
 
-* Section **Run**
-  * Command line arguments: `-d`
+Command line arguments: `-d`
+
 * Section **Debugger settings**
   * QML debugger: `Disable`
 
-**Now you can code, build, test and debug...**
+**Now you can code, build, test and debug, ...**
 
 ### Install in system environment
-To install a release build into your system environment.
+To install a release build into your system environment
 ```
 cd ~/GPS/build_Desktop-RelWithDebInfo
 make -j$(nproc)
