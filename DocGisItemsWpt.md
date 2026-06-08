@@ -125,6 +125,7 @@ If you want to use your own icons, then there are 2 ways to do this:
     * Put your icons in some directory.
     * Start QMapShack.
     * Create a new waypoint or edit an existing one.
+    * Click waypoint's icon.
     * Hit `More...` in window popping up.
     * In the icon selection window click the `Open folder` icon and define your directory path where QMapShack can find the additional user-defined waypoint icons.
     * _Remark:_ As soon as a path is defined in this way, the default directory mentioned in the previous point isn't used anymore for loading icons.
