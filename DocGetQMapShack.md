@@ -47,7 +47,7 @@ Installing via the official repository is the preferred way of installing QMapSh
 Below is a (non-exhaustive) list of Linux Distributions shipping QMapShack:
 
 * [Debian](https://packages.debian.org/testing/qmapshack)
-* [Ubuntu](https://packages.ubuntu.com/xenial/qmapshack)
+* [Ubuntu](https://packages.ubuntu.com/noble/qmapshack)
 * [OpenSUSE](https://software.opensuse.org/package/qmapshack)
 * [Downloads for Linux (deb, eopkg, rpm, txz, xz, zst) from pkgs.org](https://pkgs.org/download/qmapshack)
 * [archlinux (official release)](https://archlinux.org/packages/community/x86_64/qmapshack)
