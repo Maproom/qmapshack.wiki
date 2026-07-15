@@ -24,7 +24,9 @@
 ¹&emsp;Version, debug and help output goes to channel _stdout_.  
 &emsp; When started from Windows _cmd_ console, _stdout_ is not attached to console and no output is written to console.   
 &emsp; To see console output however with Windows, start QMapShack from Windows _powershell_ console  
-&emsp; by command `<QMS installation folder>\qmapshack.exe <commandline parameters> 2>&1 | write-output`
+&emsp; by command `<QMS installation folder>\qmapshack.exe <commandline parameters> 2>&1 | write-output`  
+&emsp; If you encounter unreadable characters, switch _powershell_ console to UTF-8 encoding  
+&emsp; by command `[Console]::OutputEncoding = [System.Text.Encoding]::UTF8` before
 
 ²&emsp;Debug output filename  
 &emsp; Windows: %temp%\org.qlandkarte.QMapShack.log  
