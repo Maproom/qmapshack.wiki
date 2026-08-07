@@ -19,6 +19,7 @@
 |*-l*    |*--locale*   |*&lt;code&gt;*| application locale (QMapShack version >= 1.20.0) |
 |        |*--font-family*|*&lt;name&gt;*| application font family (QMapShack version > 1.20.1) |
 |        |*--font-size*|*&lt;size&gt;*| application font size (QMapShack version > 1.20.1) |  
+|        |*--style*|*&lt;name&gt;*| Qt style³ |  
 |*-h*    |*--help*     |            | display help on commandline options on the console¹|
 
 ¹&emsp;Version, debug and help output goes to channel _stdout_.  
@@ -32,6 +33,15 @@
 &emsp; Windows: %temp%\org.qlandkarte.QMapShack.log  
 &emsp; Linux: /tmp/org.qlandkarte.QMapShack.log  
 &emsp; macOS: ~/Library/Logs/org.qlandkarte.QMapShack.log  
+
+³&emsp;Qt style  
+&emsp; Names of all available Qt styles for current platform are shown.  
+&emsp; Default Qt style depends on platform, recommended Qt style is *Fusion*.  
+&emsp; To force Qt style *Fusion*, either start QMapShack from command line ...  
+&emsp; Windows: `<QMS installation folder>\qmapshack.exe --style Fusion`  
+&emsp; Linux: `<QMS installation folder>/qmapshack --style Fusion`  
+&emsp; macOS: `open -a QMapShack --args --style Fusion`  
+&emsp; ... or create a desktop starter supplying application with parameter `--style Fusion`.  
 
 If you start the application without the *-c* option, the configuration will be stored wherever your system stores application configurations. Otherwise it is stored in *&lt;filename&gt;* during the QMapShack run.
 
