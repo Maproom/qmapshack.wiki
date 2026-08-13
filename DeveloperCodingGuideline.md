@@ -103,7 +103,7 @@ Note the type name of an `enum class` is camel case starting with a capital and 
 
 * All slots defined in the project have to start with `slot`, e.g. `slotItemDoubleClicked()`. This applies to the declaration in the `slots:` section, not to the Qt signal you connect it to.
 
-* Use Clang-Tidy and Clazy. All pull requests will be tested with these tools. They won't be merged on warnings unless it's definitely a  false positive. QtCreator has support for these tools. Use `Analyze - Clang-Tidy and Clazy` to check all files you changes. Don't start a full scan as it takes hours.
+* Run Clang-Tidy and Clazy over the files you changed before you open a pull request. There is no CI doing it for you. A pull request with warnings won't be merged unless it's definitely a false positive. QtCreator has support for these tools. Use `Analyze - Clang-Tidy and Clazy`. Don't start a full scan as it takes hours.
 
 * Use Clang-Format to auto-format files you are editing. There is a `.clang-format` definition in the project root.
 
