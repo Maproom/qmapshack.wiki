@@ -57,6 +57,11 @@ Yeah, I know. It's confusing.
 
     What is meant by `logical group`? Ask yourself if the commit could  be cherry picked from another branch without breaking anything. If  it could, it's worth a single commit.
 
+* Format every file you touched with Clang-Format. There is a
+  `.clang-format` definition in the project root. See also:
+  [Coding Guideline](DeveloperCodingGuideline)
+* Add the ticket number and the ticket headline to `changelog.txt` in
+  the topmost release block. Keep the numeric order within the block.
 * Open a pull request. Add the ticket number and the ticket headline
   as pull request headline. e.g: `[QMS-8] Incorrect elevation for fit files from GPSMAP 66s`
 * Use the template questionnaire to describe your pull request and to
@@ -79,12 +84,14 @@ This page will summarize the necessary steps.
 
 ### Fork the repository
 
-based on [Fork a repo](https://docs.github.com/en/github/getting-started-with-github/fork-a-repo)
+based on [Fork a repo](https://docs.github.com/en/pull-requests/how-tos/work-with-forks/fork-a-repo)
 
 1. Go to QMapShack's [code repository page](https://github.com/Maproom/qmapshack).
-2. In the top-right corner of the page, click Fork.
+2. In the top-right corner of the page, click **Fork**.
 
     ![Fork](images/DeveloperCommitCode/ForkRepo.png "Fork")
+
+3. On the **Create a new fork** page keep the defaults and click **Create fork**.
 
 ### Create a local clone of your fork
 
@@ -92,12 +99,11 @@ Right now, you have a fork of the QMapShack repository, but you don't have the f
 
 1. On GitHub, navigate to your fork of the QMapShack repository.
 
-2. Under the repository name, click **Clone or download**.
+2. Above the file list, click the green **Code** button.
 
     ![CloneRepoButton](images/DeveloperCommitCode/CloneRepoButton.png "CloneRepoButton")
 
-
-3. In the Clone with HTTPs section, click to copy the clone URL for the repository.
+3. On the **HTTPS** tab, copy the clone URL for the repository.
 
     ![CloneWithHttps](images/DeveloperCommitCode/CloneWithHttps.png "CloneWithHttps")
 
@@ -119,17 +125,23 @@ Right now, you have a fork of the QMapShack repository, but you don't have the f
 
 Now, you have a local copy of your fork of the QMapShack repository!
 
+**Note:** GitHub does not accept your account password for Git operations. To push to an HTTPS remote
+you need a [personal access token](https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/managing-your-personal-access-tokens)
+in place of the password, ideally kept by a credential helper. Alternatively take the URL from the
+**SSH** tab of the **Code** button — it is only shown while you are signed in — and
+[add an SSH key to your account](https://docs.github.com/en/authentication/connecting-to-github-with-ssh).
+
 ### Configure Git to sync your fork with the original QMapShack repository
 
 When you fork a project in order to propose changes to the original repository, you can configure Git to pull changes from the original, or upstream, repository into the local clone of your fork.
 
 1. On GitHub, navigate to the [Maproom/qmapshack](https://github.com/Maproom/qmapshack) repository.
 
-2. Under the repository name, click Clone or download.
+2. Above the file list, click the green **Code** button.
 
     ![CloneRepoButton](images/DeveloperCommitCode/CloneRepoButton.png "CloneRepoButton")
 
-3. In the Clone with HTTPs section, click to copy the clone URL for the repository.
+3. On the **HTTPS** tab, copy the clone URL for the repository.
 
     ![CloneWithHttps](images/DeveloperCommitCode/CloneWithHttps.png "CloneWithHttps")
 
@@ -139,7 +151,7 @@ When you fork a project in order to propose changes to the original repository, 
     * To go to your home directory, type just `cd` with no other text.
     * To list the files and folders in your current directory, type `ls`.
     * To go into one of your listed directories, type `cd your_listed_directory`.
-    * To go up one directory, type `cd ...`
+    * To go up one directory, type `cd ..`
 
 6. Type `git remote -v` and press Enter. You'll see the current configured remote repository for your fork.
 
@@ -162,7 +174,7 @@ When you fork a project in order to propose changes to the original repository, 
 
 ### Keep your fork synced
 
-You might fork a project in order to propose changes to the upstream, or original, repository. In this case, it's good practice to regularly sync your fork with the upstream repository. To do this, you'll need to use Git on the commandline. You can practice setting the upstream repository using the same Maproom/qmapshack repository you just forked! Based on [Syncing a fork](https://docs.github.com/en/github/collaborating-with-issues-and-pull-requests/syncing-a-fork)
+You might fork a project in order to propose changes to the upstream, or original, repository. In this case, it's good practice to regularly sync your fork with the upstream repository. On GitHub the **Sync fork** button above the file list does this for the branch you are looking at. The command line way is shown below. Based on [Syncing a fork](https://docs.github.com/en/pull-requests/how-tos/work-with-forks/syncing-a-fork)
 
 1. Open Terminal.
 
@@ -282,12 +294,13 @@ Now you can use `git commit` to commit the staged files. Start the commit messag
 ```text
 [QMS-69] Changed the backend
 
-This is a detailed description of the commit. Explain
-what you did and why you did it.
+This is a detailed description of the commit. Explain what you
+did and why you did it.
 
-Please limit your line width to 50 characters each.
+Please wrap the body at 72 characters.
 ```
-And yes, please obey the line limit of 50 characters for readability's sake.
+Keep the headline short enough to read in a `git log --oneline`
+listing. Wrap the body at 72 characters, Git does not do it for you.
 
 #### Change commits
 
@@ -370,10 +383,10 @@ $ git push
 unless you have used `rebase` or `--amend` to change the commit history. In that case you have to do:
 
 ```sh
-$ git push --force
+$ git push --force-with-lease
 ```
 
-It is ok to use `--force` as this is your branch and you do not have to care about breaking the history for someone else.
+It is ok to overwrite the history as this is your branch and you do not have to care about breaking it for someone else. Prefer `--force-with-lease` over a plain `--force`: it refuses the push if the remote branch has moved on since your last fetch.
 
 ### Rebase your branch
 
