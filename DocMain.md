@@ -12,10 +12,11 @@ large changes to the GUI. However, smaller changes will be ignored.
 
 Users can find short quickstart help here:
 
-* ![UK flag](images/DocGettingStarted/FlagUk.jpg)  [__Quick start__](DocQuickStartEnglish "English quickstart description")
-* ![German flag](images/DocGettingStarted/FlagDe.jpg)  [__Schnellstartanleitung__](DocQuickStartGerman "German quickstart description")
+* ![UK flag](images/DocGettingStarted/FlagUk.jpg)  [__Quick start__](https://maproom.github.io/qmapshack/en/pages/quickstart.html "English quick start in the manual")
+* ![German flag](images/DocGettingStarted/FlagDe.jpg)  [__Schnellstart__](https://maproom.github.io/qmapshack/de/pages/quickstart.html "German quick start in the manual")
+* ![Spanish flag](images/DocGettingStarted/FlagEs.jpg)  [__Inicio rápido__](https://maproom.github.io/qmapshack/es/pages/quickstart.html "Spanish quick start in the manual")
+* ![Italian flag](images/DocGettingStarted/FlagIt.jpg)  [__Guida rapida__](https://maproom.github.io/qmapshack/it/pages/quickstart.html "Italian quick start in the manual")
 * ![Russian flag](images/DocGettingStarted/FlagRu.jpg)  [__Быстрый старт__](DocQuickStartRussian "Russian quickstart description")
-* ![Spanish flag](images/DocGettingStarted/FlagEs.jpg)  [__Guía de Inicio__](DocQuickStartSpanish "Spanish quickstart description")
 * ![French flag](images/DocGettingStarted/FlagFr.jpg)  [__Démarrage rapide__](DocQuickStartFrench "French quickstart description")
 
 ## Basic usage

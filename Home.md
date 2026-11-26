@@ -8,10 +8,11 @@ If you want to see **screenshots** or start with QMapShack, visit the [**documen
 
 Users can find a short quickstart description here: 
 
-* ![UK flag](images/DocGettingStarted/FlagUk.jpg)  [__Quick start__](DocQuickStartEnglish "English quickstart description")
-* ![German flag](images/DocGettingStarted/FlagDe.jpg)  [__Schnellstartanleitung__](DocQuickStartGerman "German quickstart description")
+* ![UK flag](images/DocGettingStarted/FlagUk.jpg)  [__Quick start__](https://maproom.github.io/qmapshack/en/pages/quickstart.html "English quick start in the manual")
+* ![German flag](images/DocGettingStarted/FlagDe.jpg)  [__Schnellstart__](https://maproom.github.io/qmapshack/de/pages/quickstart.html "German quick start in the manual")
+* ![Spanish flag](images/DocGettingStarted/FlagEs.jpg)  [__Inicio rápido__](https://maproom.github.io/qmapshack/es/pages/quickstart.html "Spanish quick start in the manual")
+* ![Italian flag](images/DocGettingStarted/FlagIt.jpg)  [__Guida rapida__](https://maproom.github.io/qmapshack/it/pages/quickstart.html "Italian quick start in the manual")
 * ![Russian flag](images/DocGettingStarted/FlagRu.jpg)  [__Быстрый старт__](DocQuickStartRussian "Russian quickstart description")
-* ![Spanish flag](images/DocGettingStarted/FlagEs.jpg)  [__Guía de Inicio__](DocQuickStartSpanish "Spanish quickstart description")
 * ![French flag](images/DocGettingStarted/FlagFr.jpg)  [__Démarrage rapide__](DocQuickStartFrench "French quickstart description")
 
 [**Found a bug?** Read this!](ReportBugs)
@@ -90,6 +91,6 @@ System:
 * Runs on all *nix systems as well as on Windows and OS X.
 * GUI has been translated to Czech, Dutch, French, German, Russian, Spanish and Catalan
 * Wiki documentation is English 
-* Quickstart guide in English, German and Russian
+* Quick start in the manual in English, German, Spanish and Italian; older wiki quick starts in Russian and French
 * Needs Qt6.8 or later, GDAL, PROJ, Quazip6 and Routino installed
 * For device support on Linux DBus and UDisk2 must be installed
